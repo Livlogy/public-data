@@ -344381,28 +344381,101 @@
     "RMTX": [],
     "1821.HK": [],
     "0RD4.L": [],
-    "0M1M.L": []
+    "0M1M.L": [],
+    "0GRO.L": [],
+    "0G99.L": [],
+    "0I26.L": [],
+    "0IRH.L": [],
+    "0EJQ.L": [],
+    "0J9S.L": [],
+    "0L85.L": [],
+    "0LVI.L": [],
+    "0NUR.L": [],
+    "0BMI.L": [
+      {
+        "id": "yahoo:0BMI:2026-05-18",
+        "symbol": "0BMI",
+        "name": "BKS Bank AG",
+        "market": "uk",
+        "declarationDate": null,
+        "exDividendDate": "2026-05-18",
+        "recordDate": null,
+        "paymentDate": "2026-05-18",
+        "amountPerShare": 0.5,
+        "currency": "EUR",
+        "eligibleShares": null,
+        "estimatedHoldingAmount": null,
+        "status": "paid",
+        "source": {
+          "provider": "Yahoo Finance dividend history",
+          "url": "https://finance.yahoo.com/quote/0BMI.L/history/?filter=div"
+        },
+        "retrievedAt": "2026-12-03T21:23:24Z"
+      }
+    ],
+    "0NGR.L": [],
+    "0RIR.L": [],
+    "0QIV.L": [],
+    "0QV2.L": [],
+    "2951.HK": [],
+    "0W19.L": [],
+    "1738.HK": [],
+    "2970.HK": [],
+    "2979.HK": [],
+    "AII.L": [],
+    "AGXI": [],
+    "HTOEU": [],
+    "RACV": [],
+    "POWB": [],
+    "VXI.L": [],
+    "NLST": [],
+    "BA29.L": [
+      {
+        "id": "yahoo:BA29:2026-02-26",
+        "symbol": "BA29",
+        "name": "Morgan Advanced Materials PLC 5 % Cum.2nd Pref.Shs",
+        "market": "uk",
+        "declarationDate": null,
+        "exDividendDate": "2026-02-26",
+        "recordDate": null,
+        "paymentDate": "2026-02-26",
+        "amountPerShare": 2.5,
+        "currency": "GBX",
+        "eligibleShares": null,
+        "estimatedHoldingAmount": null,
+        "status": "paid",
+        "source": {
+          "provider": "Yahoo Finance dividend history",
+          "url": "https://finance.yahoo.com/quote/BA29.L/history/?filter=div"
+        },
+        "retrievedAt": "2026-12-03T21:23:24Z"
+      },
+      {
+        "id": "yahoo:BA29:2026-08-27",
+        "symbol": "BA29",
+        "name": "Morgan Advanced Materials PLC 5 % Cum.2nd Pref.Shs",
+        "market": "uk",
+        "declarationDate": null,
+        "exDividendDate": "2026-08-27",
+        "recordDate": null,
+        "paymentDate": "2026-08-27",
+        "amountPerShare": 2.5,
+        "currency": "GBX",
+        "eligibleShares": null,
+        "estimatedHoldingAmount": null,
+        "status": "paid",
+        "source": {
+          "provider": "Yahoo Finance dividend history",
+          "url": "https://finance.yahoo.com/quote/BA29.L/history/?filter=div"
+        },
+        "retrievedAt": "2026-12-03T21:23:24Z"
+      }
+    ],
+    "SPDE.L": []
   },
   "failed": [
     "0A4G.L",
-    "0BMI.L",
-    "0J9S.L",
-    "0LVI.L",
-    "0NGR.L",
-    "0NUR.L",
-    "0RIR.L",
-    "0W19.L",
-    "1738.HK",
-    "2951.HK",
-    "2970.HK",
-    "2979.HK",
     "AKO/A",
-    "AKO/B",
-    "BA29.L",
-    "HTOEU",
-    "NLST",
-    "POWB",
-    "SPDE.L",
-    "VXI.L"
+    "AKO/B"
   ]
 }
