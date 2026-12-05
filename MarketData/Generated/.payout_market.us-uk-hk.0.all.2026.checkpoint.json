@@ -344471,14 +344471,15 @@
         "retrievedAt": "2026-12-03T21:23:24Z"
       }
     ],
-    "SPDE.L": []
+    "SPDE.L": [],
+    "ELRYW": [],
+    "ELRY": [],
+    "0A4G.L": [],
+    "3275.HK": [],
+    "SUPA": []
   },
   "failed": [
-    "0A4G.L",
-    "AKO/A",
-    "AKO/B",
-    "ELRY",
-    "ELRYW",
-    "SUPA"
+    "0FXT.L",
+    "AKO/B"
   ]
 }
