@@ -344491,13 +344491,17 @@
     "ZYMX": [],
     "OMSW": [],
     "SMDS.L": [],
-    "TSGB": []
+    "TSGB": [],
+    "BHAI": [],
+    "BHAIR": [],
+    "TLWR": [],
+    "AOMC": [],
+    "TRLN": [],
+    "0977.HK": []
   },
   "failed": [
-    "0977.HK",
     "0GJ1.L",
-    "AKO/B",
-    "BHAI",
-    "BHAIR"
+    "AKO/A",
+    "AKO/B"
   ]
 }
