@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "timezone": "UTC",
-  "_lastUpdated": "2026-12-12T11:48:48Z",
+  "_lastUpdated": "2026-12-13T09:35:00Z",
   "data": [
     {
       "id": "yahoo:0113.HK:2026-01-02",
@@ -18664,6 +18664,26 @@
       "retrievedAt": "2026-09-05T04:36:07Z"
     },
     {
+      "id": "yahoo:0UB6:2026-02-09",
+      "symbol": "0UB6",
+      "name": "Lazard Inc",
+      "market": "uk",
+      "declarationDate": null,
+      "exDividendDate": "2026-02-09",
+      "recordDate": null,
+      "paymentDate": "2026-02-09",
+      "amountPerShare": 0.5,
+      "currency": "USD",
+      "eligibleShares": null,
+      "estimatedHoldingAmount": null,
+      "status": "paid",
+      "source": {
+        "provider": "Yahoo Finance dividend history",
+        "url": "https://finance.yahoo.com/quote/0UB6.L/history/?filter=div"
+      },
+      "retrievedAt": "2026-09-05T04:36:07Z"
+    },
+    {
       "id": "yahoo:AAPL:2026-02-09",
       "symbol": "AAPL",
       "name": "Apple Inc. Common Stock",
@@ -31364,26 +31384,6 @@
       "retrievedAt": "2026-09-05T02:53:09Z"
     },
     {
-      "id": "yahoo:0J22:2026-02-20",
-      "symbol": "0J22",
-      "name": "HCI Group, Inc.",
-      "market": "uk",
-      "declarationDate": null,
-      "exDividendDate": "2026-02-20",
-      "recordDate": null,
-      "paymentDate": "2026-02-20",
-      "amountPerShare": 0.4,
-      "currency": "USD",
-      "eligibleShares": null,
-      "estimatedHoldingAmount": null,
-      "status": "paid",
-      "source": {
-        "provider": "Yahoo Finance dividend history",
-        "url": "https://finance.yahoo.com/quote/0J22.L/history/?filter=div"
-      },
-      "retrievedAt": "2026-09-05T02:53:09Z"
-    },
-    {
       "id": "yahoo:0JOI:2026-02-20",
       "symbol": "0JOI",
       "name": "Jacobs Solutions Inc.",
@@ -35420,6 +35420,26 @@
       "source": {
         "provider": "Yahoo Finance dividend history",
         "url": "https://finance.yahoo.com/quote/0QZ4.L/history/?filter=div"
+      },
+      "retrievedAt": "2026-09-05T04:36:07Z"
+    },
+    {
+      "id": "yahoo:0UVO:2026-02-26",
+      "symbol": "0UVO",
+      "name": "Finning International Inc.",
+      "market": "uk",
+      "declarationDate": null,
+      "exDividendDate": "2026-02-26",
+      "recordDate": null,
+      "paymentDate": "2026-02-26",
+      "amountPerShare": 0.3025,
+      "currency": "CAD",
+      "eligibleShares": null,
+      "estimatedHoldingAmount": null,
+      "status": "paid",
+      "source": {
+        "provider": "Yahoo Finance dividend history",
+        "url": "https://finance.yahoo.com/quote/0UVO.L/history/?filter=div"
       },
       "retrievedAt": "2026-09-05T04:36:07Z"
     },
@@ -43720,26 +43740,6 @@
       "source": {
         "provider": "Yahoo Finance dividend history",
         "url": "https://finance.yahoo.com/quote/0K2K.L/history/?filter=div"
-      },
-      "retrievedAt": "2026-09-05T02:53:09Z"
-    },
-    {
-      "id": "yahoo:0K5R:2026-03-06",
-      "symbol": "0K5R",
-      "name": "Navient Corp",
-      "market": "uk",
-      "declarationDate": null,
-      "exDividendDate": "2026-03-06",
-      "recordDate": null,
-      "paymentDate": "2026-03-06",
-      "amountPerShare": 0.16,
-      "currency": "USD",
-      "eligibleShares": null,
-      "estimatedHoldingAmount": null,
-      "status": "paid",
-      "source": {
-        "provider": "Yahoo Finance dividend history",
-        "url": "https://finance.yahoo.com/quote/0K5R.L/history/?filter=div"
       },
       "retrievedAt": "2026-09-05T02:53:09Z"
     },
@@ -73004,26 +73004,6 @@
       "retrievedAt": "2026-09-05T02:53:09Z"
     },
     {
-      "id": "yahoo:0KBY:2026-04-01",
-      "symbol": "0KBY",
-      "name": "RENTA 4 BANCO SA",
-      "market": "uk",
-      "declarationDate": null,
-      "exDividendDate": "2026-04-01",
-      "recordDate": null,
-      "paymentDate": "2026-04-01",
-      "amountPerShare": 0.2025,
-      "currency": "EUR",
-      "eligibleShares": null,
-      "estimatedHoldingAmount": null,
-      "status": "paid",
-      "source": {
-        "provider": "Yahoo Finance dividend history",
-        "url": "https://finance.yahoo.com/quote/0KBY.L/history/?filter=div"
-      },
-      "retrievedAt": "2026-09-05T02:53:09Z"
-    },
-    {
       "id": "yahoo:0KGS:2026-04-01",
       "symbol": "0KGS",
       "name": "Pegasystems Inc.",
@@ -74520,26 +74500,6 @@
       "source": {
         "provider": "Yahoo Finance dividend history",
         "url": "https://finance.yahoo.com/quote/0QF8.L/history/?filter=div"
-      },
-      "retrievedAt": "2026-09-05T04:36:07Z"
-    },
-    {
-      "id": "yahoo:0R6M:2026-04-02",
-      "symbol": "0R6M",
-      "name": "Intershop Holding AG",
-      "market": "uk",
-      "declarationDate": null,
-      "exDividendDate": "2026-04-02",
-      "recordDate": null,
-      "paymentDate": "2026-04-02",
-      "amountPerShare": 6.0,
-      "currency": "CHF",
-      "eligibleShares": null,
-      "estimatedHoldingAmount": null,
-      "status": "paid",
-      "source": {
-        "provider": "Yahoo Finance dividend history",
-        "url": "https://finance.yahoo.com/quote/0R6M.L/history/?filter=div"
       },
       "retrievedAt": "2026-09-05T04:36:07Z"
     },
@@ -80222,6 +80182,26 @@
         "url": "https://finance.yahoo.com/quote/0KEF.L/history/?filter=div"
       },
       "retrievedAt": "2026-09-05T02:53:09Z"
+    },
+    {
+      "id": "yahoo:0O6D:2026-04-14",
+      "symbol": "0O6D",
+      "name": "Miquel y Costas & Miquel, S.A.",
+      "market": "uk",
+      "declarationDate": null,
+      "exDividendDate": "2026-04-14",
+      "recordDate": null,
+      "paymentDate": "2026-04-14",
+      "amountPerShare": 0.099485,
+      "currency": "EUR",
+      "eligibleShares": null,
+      "estimatedHoldingAmount": null,
+      "status": "paid",
+      "source": {
+        "provider": "Yahoo Finance dividend history",
+        "url": "https://finance.yahoo.com/quote/0O6D.L/history/?filter=div"
+      },
+      "retrievedAt": "2026-09-05T04:36:07Z"
     },
     {
       "id": "yahoo:0OPJ:2026-04-14",
@@ -86904,6 +86884,26 @@
       "retrievedAt": "2026-09-05T04:36:07Z"
     },
     {
+      "id": "yahoo:0QKN:2026-04-20",
+      "symbol": "0QKN",
+      "name": "Chocoladefabriken Lindt & Spruengli AG",
+      "market": "uk",
+      "declarationDate": null,
+      "exDividendDate": "2026-04-20",
+      "recordDate": null,
+      "paymentDate": "2026-04-20",
+      "amountPerShare": 1800.0,
+      "currency": "CHF",
+      "eligibleShares": null,
+      "estimatedHoldingAmount": null,
+      "status": "paid",
+      "source": {
+        "provider": "Yahoo Finance dividend history",
+        "url": "https://finance.yahoo.com/quote/0QKN.L/history/?filter=div"
+      },
+      "retrievedAt": "2026-09-05T04:36:07Z"
+    },
+    {
       "id": "yahoo:0QNM:2026-04-20",
       "symbol": "0QNM",
       "name": "Adecco Group AG",
@@ -86920,26 +86920,6 @@
       "source": {
         "provider": "Yahoo Finance dividend history",
         "url": "https://finance.yahoo.com/quote/0QNM.L/history/?filter=div"
-      },
-      "retrievedAt": "2026-09-05T04:36:07Z"
-    },
-    {
-      "id": "yahoo:0QQF:2026-04-20",
-      "symbol": "0QQF",
-      "name": "Mikron Holding AG",
-      "market": "uk",
-      "declarationDate": null,
-      "exDividendDate": "2026-04-20",
-      "recordDate": null,
-      "paymentDate": "2026-04-20",
-      "amountPerShare": 0.6,
-      "currency": "CHF",
-      "eligibleShares": null,
-      "estimatedHoldingAmount": null,
-      "status": "paid",
-      "source": {
-        "provider": "Yahoo Finance dividend history",
-        "url": "https://finance.yahoo.com/quote/0QQF.L/history/?filter=div"
       },
       "retrievedAt": "2026-09-05T04:36:07Z"
     },
@@ -87400,6 +87380,26 @@
       "source": {
         "provider": "Yahoo Finance dividend history",
         "url": "https://finance.yahoo.com/quote/0OHK.L/history/?filter=div"
+      },
+      "retrievedAt": "2026-09-05T04:36:07Z"
+    },
+    {
+      "id": "yahoo:0Q7L:2026-04-21",
+      "symbol": "0Q7L",
+      "name": "AMAG Austria Metall AG",
+      "market": "uk",
+      "declarationDate": null,
+      "exDividendDate": "2026-04-21",
+      "recordDate": null,
+      "paymentDate": "2026-04-21",
+      "amountPerShare": 0.75,
+      "currency": "EUR",
+      "eligibleShares": null,
+      "estimatedHoldingAmount": null,
+      "status": "paid",
+      "source": {
+        "provider": "Yahoo Finance dividend history",
+        "url": "https://finance.yahoo.com/quote/0Q7L.L/history/?filter=div"
       },
       "retrievedAt": "2026-09-05T04:36:07Z"
     },
@@ -90926,6 +90926,26 @@
     {
       "id": "yahoo:PPHC:2026-04-24",
       "symbol": "PPHC",
+      "name": "Public Policy Holding Company Inc. Common Stock",
+      "market": "us",
+      "declarationDate": null,
+      "exDividendDate": "2026-04-24",
+      "recordDate": null,
+      "paymentDate": "2026-04-24",
+      "amountPerShare": 0.24,
+      "currency": "USD",
+      "eligibleShares": null,
+      "estimatedHoldingAmount": null,
+      "status": "paid",
+      "source": {
+        "provider": "Yahoo Finance dividend history",
+        "url": "https://finance.yahoo.com/quote/PPHC/history/?filter=div"
+      },
+      "retrievedAt": "2026-09-09T23:52:50Z"
+    },
+    {
+      "id": "yahoo:PPHC:2026-04-24",
+      "symbol": "PPHC",
       "name": "Public Policy Holding Co., Inc.",
       "market": "uk",
       "declarationDate": null,
@@ -92682,26 +92702,6 @@
         "url": "https://finance.yahoo.com/quote/0LD9.L/history/?filter=div"
       },
       "retrievedAt": "2026-09-05T02:53:09Z"
-    },
-    {
-      "id": "yahoo:0QOB:2026-04-30",
-      "symbol": "0QOB",
-      "name": "Autoneum Holding AG",
-      "market": "uk",
-      "declarationDate": null,
-      "exDividendDate": "2026-04-30",
-      "recordDate": null,
-      "paymentDate": "2026-04-30",
-      "amountPerShare": 3.2,
-      "currency": "CHF",
-      "eligibleShares": null,
-      "estimatedHoldingAmount": null,
-      "status": "paid",
-      "source": {
-        "provider": "Yahoo Finance dividend history",
-        "url": "https://finance.yahoo.com/quote/0QOB.L/history/?filter=div"
-      },
-      "retrievedAt": "2026-09-05T04:36:07Z"
     },
     {
       "id": "yahoo:0QOH:2026-04-30",
@@ -99584,26 +99584,6 @@
       "retrievedAt": "2026-09-08T00:02:02Z"
     },
     {
-      "id": "yahoo:0RBL:2026-05-08",
-      "symbol": "0RBL",
-      "name": "Berentzen-Gruppe AG",
-      "market": "uk",
-      "declarationDate": null,
-      "exDividendDate": "2026-05-08",
-      "recordDate": null,
-      "paymentDate": "2026-05-08",
-      "amountPerShare": 0.11,
-      "currency": "EUR",
-      "eligibleShares": null,
-      "estimatedHoldingAmount": null,
-      "status": "paid",
-      "source": {
-        "provider": "Yahoo Finance dividend history",
-        "url": "https://finance.yahoo.com/quote/0RBL.L/history/?filter=div"
-      },
-      "retrievedAt": "2026-09-05T04:36:07Z"
-    },
-    {
       "id": "yahoo:0TCU:2026-05-08",
       "symbol": "0TCU",
       "name": "Howmet Aerospace Inc.",
@@ -100864,6 +100844,26 @@
       "retrievedAt": "2026-09-05T02:53:09Z"
     },
     {
+      "id": "yahoo:0MT8:2026-05-11",
+      "symbol": "0MT8",
+      "name": "Draegerwerk AG & Co. KGaA",
+      "market": "uk",
+      "declarationDate": null,
+      "exDividendDate": "2026-05-11",
+      "recordDate": null,
+      "paymentDate": "2026-05-11",
+      "amountPerShare": 2.21,
+      "currency": "EUR",
+      "eligibleShares": null,
+      "estimatedHoldingAmount": null,
+      "status": "paid",
+      "source": {
+        "provider": "Yahoo Finance dividend history",
+        "url": "https://finance.yahoo.com/quote/0MT8.L/history/?filter=div"
+      },
+      "retrievedAt": "2026-09-05T04:36:07Z"
+    },
+    {
       "id": "yahoo:0OPA:2026-05-11",
       "symbol": "0OPA",
       "name": "Villeroy & Boch AG Pref",
@@ -100920,6 +100920,26 @@
       "source": {
         "provider": "Yahoo Finance dividend history",
         "url": "https://finance.yahoo.com/quote/0QZA.L/history/?filter=div"
+      },
+      "retrievedAt": "2026-09-05T04:36:07Z"
+    },
+    {
+      "id": "yahoo:0UB6:2026-05-11",
+      "symbol": "0UB6",
+      "name": "Lazard Inc",
+      "market": "uk",
+      "declarationDate": null,
+      "exDividendDate": "2026-05-11",
+      "recordDate": null,
+      "paymentDate": "2026-05-11",
+      "amountPerShare": 0.5,
+      "currency": "USD",
+      "eligibleShares": null,
+      "estimatedHoldingAmount": null,
+      "status": "paid",
+      "source": {
+        "provider": "Yahoo Finance dividend history",
+        "url": "https://finance.yahoo.com/quote/0UB6.L/history/?filter=div"
       },
       "retrievedAt": "2026-09-05T04:36:07Z"
     },
@@ -107384,26 +107404,6 @@
       "retrievedAt": "2026-09-05T02:53:09Z"
     },
     {
-      "id": "yahoo:0J22:2026-05-15",
-      "symbol": "0J22",
-      "name": "HCI Group, Inc.",
-      "market": "uk",
-      "declarationDate": null,
-      "exDividendDate": "2026-05-15",
-      "recordDate": null,
-      "paymentDate": "2026-05-15",
-      "amountPerShare": 0.4,
-      "currency": "USD",
-      "eligibleShares": null,
-      "estimatedHoldingAmount": null,
-      "status": "paid",
-      "source": {
-        "provider": "Yahoo Finance dividend history",
-        "url": "https://finance.yahoo.com/quote/0J22.L/history/?filter=div"
-      },
-      "retrievedAt": "2026-09-05T02:53:09Z"
-    },
-    {
       "id": "yahoo:0J4X:2026-05-15",
       "symbol": "0J4X",
       "name": "Hershey Company",
@@ -113484,46 +113484,6 @@
       "retrievedAt": "2026-09-05T04:36:07Z"
     },
     {
-      "id": "yahoo:0OQ2:2026-05-18",
-      "symbol": "0OQ2",
-      "name": "SOGECLAIR SA",
-      "market": "uk",
-      "declarationDate": null,
-      "exDividendDate": "2026-05-18",
-      "recordDate": null,
-      "paymentDate": "2026-05-18",
-      "amountPerShare": 1.0,
-      "currency": "EUR",
-      "eligibleShares": null,
-      "estimatedHoldingAmount": null,
-      "status": "paid",
-      "source": {
-        "provider": "Yahoo Finance dividend history",
-        "url": "https://finance.yahoo.com/quote/0OQ2.L/history/?filter=div"
-      },
-      "retrievedAt": "2026-09-05T04:36:07Z"
-    },
-    {
-      "id": "yahoo:0Q7U:2026-05-18",
-      "symbol": "0Q7U",
-      "name": "Fluxys Belgium SA Class D",
-      "market": "uk",
-      "declarationDate": null,
-      "exDividendDate": "2026-05-18",
-      "recordDate": null,
-      "paymentDate": "2026-05-18",
-      "amountPerShare": 0.98,
-      "currency": "EUR",
-      "eligibleShares": null,
-      "estimatedHoldingAmount": null,
-      "status": "paid",
-      "source": {
-        "provider": "Yahoo Finance dividend history",
-        "url": "https://finance.yahoo.com/quote/0Q7U.L/history/?filter=div"
-      },
-      "retrievedAt": "2026-09-05T04:36:07Z"
-    },
-    {
       "id": "yahoo:0QPU:2026-05-18",
       "symbol": "0QPU",
       "name": "Valiant Holding AG",
@@ -117844,6 +117804,26 @@
       "retrievedAt": "2026-09-05T04:36:07Z"
     },
     {
+      "id": "yahoo:0RB1:2026-05-21",
+      "symbol": "0RB1",
+      "name": "LABORATORIO REIG JOFRE, S.A.",
+      "market": "uk",
+      "declarationDate": null,
+      "exDividendDate": "2026-05-21",
+      "recordDate": null,
+      "paymentDate": "2026-05-21",
+      "amountPerShare": 0.01944,
+      "currency": "EUR",
+      "eligibleShares": null,
+      "estimatedHoldingAmount": null,
+      "status": "paid",
+      "source": {
+        "provider": "Yahoo Finance dividend history",
+        "url": "https://finance.yahoo.com/quote/0RB1.L/history/?filter=div"
+      },
+      "retrievedAt": "2026-09-05T04:36:07Z"
+    },
+    {
       "id": "yahoo:0RTK:2026-05-21",
       "symbol": "0RTK",
       "name": "Alligo AB Class B",
@@ -120220,26 +120200,6 @@
       "source": {
         "provider": "Yahoo Finance dividend history",
         "url": "https://finance.yahoo.com/quote/0A5S.L/history/?filter=div"
-      },
-      "retrievedAt": "2026-09-05T02:53:09Z"
-    },
-    {
-      "id": "yahoo:0EEV:2026-05-22",
-      "symbol": "0EEV",
-      "name": "EXMAR NV",
-      "market": "uk",
-      "declarationDate": null,
-      "exDividendDate": "2026-05-22",
-      "recordDate": null,
-      "paymentDate": "2026-05-22",
-      "amountPerShare": 0.189,
-      "currency": "EUR",
-      "eligibleShares": null,
-      "estimatedHoldingAmount": null,
-      "status": "paid",
-      "source": {
-        "provider": "Yahoo Finance dividend history",
-        "url": "https://finance.yahoo.com/quote/0EEV.L/history/?filter=div"
       },
       "retrievedAt": "2026-09-05T02:53:09Z"
     },
@@ -124760,6 +124720,26 @@
       "source": {
         "provider": "Yahoo Finance dividend history",
         "url": "https://finance.yahoo.com/quote/0R1T.L/history/?filter=div"
+      },
+      "retrievedAt": "2026-09-05T04:36:07Z"
+    },
+    {
+      "id": "yahoo:0UVO:2026-05-28",
+      "symbol": "0UVO",
+      "name": "Finning International Inc.",
+      "market": "uk",
+      "declarationDate": null,
+      "exDividendDate": "2026-05-28",
+      "recordDate": null,
+      "paymentDate": "2026-05-28",
+      "amountPerShare": 0.325,
+      "currency": "CAD",
+      "eligibleShares": null,
+      "estimatedHoldingAmount": null,
+      "status": "paid",
+      "source": {
+        "provider": "Yahoo Finance dividend history",
+        "url": "https://finance.yahoo.com/quote/0UVO.L/history/?filter=div"
       },
       "retrievedAt": "2026-09-05T04:36:07Z"
     },
@@ -133684,26 +133664,6 @@
       "retrievedAt": "2026-09-05T02:53:09Z"
     },
     {
-      "id": "yahoo:0O1O:2026-06-03",
-      "symbol": "0O1O",
-      "name": "Vetoquinol SA",
-      "market": "uk",
-      "declarationDate": null,
-      "exDividendDate": "2026-06-03",
-      "recordDate": null,
-      "paymentDate": "2026-06-03",
-      "amountPerShare": 0.93,
-      "currency": "EUR",
-      "eligibleShares": null,
-      "estimatedHoldingAmount": null,
-      "status": "paid",
-      "source": {
-        "provider": "Yahoo Finance dividend history",
-        "url": "https://finance.yahoo.com/quote/0O1O.L/history/?filter=div"
-      },
-      "retrievedAt": "2026-09-08T00:02:02Z"
-    },
-    {
       "id": "yahoo:0OQQ:2026-06-03",
       "symbol": "0OQQ",
       "name": "Infotel SA",
@@ -136504,26 +136464,6 @@
       "retrievedAt": "2026-09-05T02:53:09Z"
     },
     {
-      "id": "yahoo:0ERM:2026-06-05",
-      "symbol": "0ERM",
-      "name": "Iberpapel Gestion, S.A.",
-      "market": "uk",
-      "declarationDate": null,
-      "exDividendDate": "2026-06-05",
-      "recordDate": null,
-      "paymentDate": "2026-06-05",
-      "amountPerShare": 0.3958,
-      "currency": "EUR",
-      "eligibleShares": null,
-      "estimatedHoldingAmount": null,
-      "status": "paid",
-      "source": {
-        "provider": "Yahoo Finance dividend history",
-        "url": "https://finance.yahoo.com/quote/0ERM.L/history/?filter=div"
-      },
-      "retrievedAt": "2026-09-05T02:53:09Z"
-    },
-    {
       "id": "yahoo:0HQW:2026-06-05",
       "symbol": "0HQW",
       "name": "C.H. Robinson Worldwide, Inc.",
@@ -136680,26 +136620,6 @@
       "source": {
         "provider": "Yahoo Finance dividend history",
         "url": "https://finance.yahoo.com/quote/0JSC.L/history/?filter=div"
-      },
-      "retrievedAt": "2026-09-05T02:53:09Z"
-    },
-    {
-      "id": "yahoo:0K5R:2026-06-05",
-      "symbol": "0K5R",
-      "name": "Navient Corp",
-      "market": "uk",
-      "declarationDate": null,
-      "exDividendDate": "2026-06-05",
-      "recordDate": null,
-      "paymentDate": "2026-06-05",
-      "amountPerShare": 0.16,
-      "currency": "USD",
-      "eligibleShares": null,
-      "estimatedHoldingAmount": null,
-      "status": "paid",
-      "source": {
-        "provider": "Yahoo Finance dividend history",
-        "url": "https://finance.yahoo.com/quote/0K5R.L/history/?filter=div"
       },
       "retrievedAt": "2026-09-05T02:53:09Z"
     },
@@ -139424,26 +139344,6 @@
       "retrievedAt": "2026-09-05T04:36:07Z"
     },
     {
-      "id": "yahoo:0RHU:2026-06-09",
-      "symbol": "0RHU",
-      "name": "Flughafen Wien AG",
-      "market": "uk",
-      "declarationDate": null,
-      "exDividendDate": "2026-06-09",
-      "recordDate": null,
-      "paymentDate": "2026-06-09",
-      "amountPerShare": 1.65,
-      "currency": "EUR",
-      "eligibleShares": null,
-      "estimatedHoldingAmount": null,
-      "status": "paid",
-      "source": {
-        "provider": "Yahoo Finance dividend history",
-        "url": "https://finance.yahoo.com/quote/0RHU.L/history/?filter=div"
-      },
-      "retrievedAt": "2026-09-08T00:02:02Z"
-    },
-    {
       "id": "yahoo:1357.HK:2026-06-09",
       "symbol": "1357.HK",
       "name": "Meitu, Inc",
@@ -140320,6 +140220,26 @@
       "source": {
         "provider": "Yahoo Finance dividend history",
         "url": "https://finance.yahoo.com/quote/0836.HK/history/?filter=div"
+      },
+      "retrievedAt": "2026-09-05T02:53:09Z"
+    },
+    {
+      "id": "yahoo:0GWJ:2026-06-10",
+      "symbol": "0GWJ",
+      "name": "Clinica Baviera SA",
+      "market": "uk",
+      "declarationDate": null,
+      "exDividendDate": "2026-06-10",
+      "recordDate": null,
+      "paymentDate": "2026-06-10",
+      "amountPerShare": 1.2717,
+      "currency": "EUR",
+      "eligibleShares": null,
+      "estimatedHoldingAmount": null,
+      "status": "paid",
+      "source": {
+        "provider": "Yahoo Finance dividend history",
+        "url": "https://finance.yahoo.com/quote/0GWJ.L/history/?filter=div"
       },
       "retrievedAt": "2026-09-05T02:53:09Z"
     },
@@ -162804,26 +162724,6 @@
       "retrievedAt": "2026-09-05T02:53:09Z"
     },
     {
-      "id": "yahoo:0GLY:2026-06-30",
-      "symbol": "0GLY",
-      "name": "Groupe Samse",
-      "market": "uk",
-      "declarationDate": null,
-      "exDividendDate": "2026-06-30",
-      "recordDate": null,
-      "paymentDate": "2026-06-30",
-      "amountPerShare": 5.0,
-      "currency": "EUR",
-      "eligibleShares": null,
-      "estimatedHoldingAmount": null,
-      "status": "paid",
-      "source": {
-        "provider": "Yahoo Finance dividend history",
-        "url": "https://finance.yahoo.com/quote/0GLY.L/history/?filter=div"
-      },
-      "retrievedAt": "2026-09-08T00:02:02Z"
-    },
-    {
       "id": "yahoo:0H6E:2026-06-30",
       "symbol": "0H6E",
       "name": "AGNC Investment Corp.",
@@ -175984,6 +175884,26 @@
       "retrievedAt": "2026-09-11T23:56:24Z"
     },
     {
+      "id": "yahoo:0O6D:2026-07-14",
+      "symbol": "0O6D",
+      "name": "Miquel y Costas & Miquel, S.A.",
+      "market": "uk",
+      "declarationDate": null,
+      "exDividendDate": "2026-07-14",
+      "recordDate": null,
+      "paymentDate": "2026-07-14",
+      "amountPerShare": 0.115062,
+      "currency": "EUR",
+      "eligibleShares": null,
+      "estimatedHoldingAmount": null,
+      "status": "paid",
+      "source": {
+        "provider": "Yahoo Finance dividend history",
+        "url": "https://finance.yahoo.com/quote/0O6D.L/history/?filter=div"
+      },
+      "retrievedAt": "2026-09-05T04:36:07Z"
+    },
+    {
       "id": "yahoo:1375.HK:2026-07-14",
       "symbol": "1375.HK",
       "name": "Central China Securities Co., Ltd. Class H",
@@ -182944,26 +182864,6 @@
       "retrievedAt": "2026-09-05T02:53:09Z"
     },
     {
-      "id": "yahoo:0MV6:2026-07-22",
-      "symbol": "0MV6",
-      "name": "Laurent-Perrier SA",
-      "market": "uk",
-      "declarationDate": null,
-      "exDividendDate": "2026-07-22",
-      "recordDate": null,
-      "paymentDate": "2026-07-22",
-      "amountPerShare": 2.2,
-      "currency": "EUR",
-      "eligibleShares": null,
-      "estimatedHoldingAmount": null,
-      "status": "paid",
-      "source": {
-        "provider": "Yahoo Finance dividend history",
-        "url": "https://finance.yahoo.com/quote/0MV6.L/history/?filter=div"
-      },
-      "retrievedAt": "2026-09-08T23:57:55Z"
-    },
-    {
       "id": "yahoo:APA:2026-07-22",
       "symbol": "APA",
       "name": "APA Corporation Common Stock",
@@ -188702,6 +188602,26 @@
         "url": "https://finance.yahoo.com/quote/0KIT.L/history/?filter=div"
       },
       "retrievedAt": "2026-09-05T02:53:09Z"
+    },
+    {
+      "id": "yahoo:0UB6:2026-08-03",
+      "symbol": "0UB6",
+      "name": "Lazard Inc",
+      "market": "uk",
+      "declarationDate": null,
+      "exDividendDate": "2026-08-03",
+      "recordDate": null,
+      "paymentDate": "2026-08-03",
+      "amountPerShare": 0.5,
+      "currency": "USD",
+      "eligibleShares": null,
+      "estimatedHoldingAmount": null,
+      "status": "paid",
+      "source": {
+        "provider": "Yahoo Finance dividend history",
+        "url": "https://finance.yahoo.com/quote/0UB6.L/history/?filter=div"
+      },
+      "retrievedAt": "2026-09-05T04:36:07Z"
     },
     {
       "id": "yahoo:0XHL:2026-08-03",
@@ -208904,6 +208824,26 @@
       "retrievedAt": "2026-09-05T04:36:07Z"
     },
     {
+      "id": "yahoo:0UVO:2026-08-20",
+      "symbol": "0UVO",
+      "name": "Finning International Inc.",
+      "market": "uk",
+      "declarationDate": null,
+      "exDividendDate": "2026-08-20",
+      "recordDate": null,
+      "paymentDate": "2026-08-20",
+      "amountPerShare": 0.325,
+      "currency": "CAD",
+      "eligibleShares": null,
+      "estimatedHoldingAmount": null,
+      "status": "paid",
+      "source": {
+        "provider": "Yahoo Finance dividend history",
+        "url": "https://finance.yahoo.com/quote/0UVO.L/history/?filter=div"
+      },
+      "retrievedAt": "2026-09-05T04:36:07Z"
+    },
+    {
       "id": "yahoo:1651.HK:2026-08-20",
       "symbol": "1651.HK",
       "name": "Precision Tsugami (China) Corp. Ltd.",
@@ -210260,26 +210200,6 @@
       "source": {
         "provider": "Yahoo Finance dividend history",
         "url": "https://finance.yahoo.com/quote/0IRN.L/history/?filter=div"
-      },
-      "retrievedAt": "2026-09-05T02:53:09Z"
-    },
-    {
-      "id": "yahoo:0J22:2026-08-21",
-      "symbol": "0J22",
-      "name": "HCI Group, Inc.",
-      "market": "uk",
-      "declarationDate": null,
-      "exDividendDate": "2026-08-21",
-      "recordDate": null,
-      "paymentDate": "2026-08-21",
-      "amountPerShare": 0.4,
-      "currency": "USD",
-      "eligibleShares": null,
-      "estimatedHoldingAmount": null,
-      "status": "paid",
-      "source": {
-        "provider": "Yahoo Finance dividend history",
-        "url": "https://finance.yahoo.com/quote/0J22.L/history/?filter=div"
       },
       "retrievedAt": "2026-09-05T02:53:09Z"
     },
@@ -224744,26 +224664,6 @@
       "retrievedAt": "2026-09-05T02:53:09Z"
     },
     {
-      "id": "yahoo:0K5R:2026-09-04",
-      "symbol": "0K5R",
-      "name": "Navient Corp",
-      "market": "uk",
-      "declarationDate": null,
-      "exDividendDate": "2026-09-04",
-      "recordDate": null,
-      "paymentDate": "2026-09-04",
-      "amountPerShare": 0.16,
-      "currency": "USD",
-      "eligibleShares": null,
-      "estimatedHoldingAmount": null,
-      "status": "paid",
-      "source": {
-        "provider": "Yahoo Finance dividend history",
-        "url": "https://finance.yahoo.com/quote/0K5R.L/history/?filter=div"
-      },
-      "retrievedAt": "2026-09-05T02:53:09Z"
-    },
-    {
       "id": "yahoo:0K91:2026-09-04",
       "symbol": "0K91",
       "name": "Northern Trust Corporation",
@@ -226880,26 +226780,6 @@
       "source": {
         "provider": "Yahoo Finance discovery estimate",
         "url": "https://finance.yahoo.com/quote/0816.HK/history/?filter=div"
-      },
-      "retrievedAt": "2026-09-05T02:53:09Z"
-    },
-    {
-      "id": "yahoo:0KBY:2026-09-07",
-      "symbol": "0KBY",
-      "name": "RENTA 4 BANCO SA",
-      "market": "uk",
-      "declarationDate": null,
-      "exDividendDate": "2026-09-07",
-      "recordDate": null,
-      "paymentDate": "2026-09-07",
-      "amountPerShare": 0.2025,
-      "currency": "EUR",
-      "eligibleShares": null,
-      "estimatedHoldingAmount": null,
-      "status": "estimated",
-      "source": {
-        "provider": "Yahoo Finance discovery estimate",
-        "url": "https://finance.yahoo.com/quote/0KBY.L/history/?filter=div"
       },
       "retrievedAt": "2026-09-05T02:53:09Z"
     },
@@ -264664,6 +264544,26 @@
       "retrievedAt": "2026-09-05T02:53:09Z"
     },
     {
+      "id": "yahoo:0O6D:2026-10-13",
+      "symbol": "0O6D",
+      "name": "Miquel y Costas & Miquel, S.A.",
+      "market": "uk",
+      "declarationDate": null,
+      "exDividendDate": "2026-10-13",
+      "recordDate": null,
+      "paymentDate": "2026-10-13",
+      "amountPerShare": 0.115062,
+      "currency": "EUR",
+      "eligibleShares": null,
+      "estimatedHoldingAmount": null,
+      "status": "estimated",
+      "source": {
+        "provider": "Yahoo Finance discovery estimate",
+        "url": "https://finance.yahoo.com/quote/0O6D.L/history/?filter=div"
+      },
+      "retrievedAt": "2026-09-05T04:36:07Z"
+    },
+    {
       "id": "yahoo:8375.HK:2026-10-13",
       "symbol": "8375.HK",
       "name": "Data Union Capital International Holdings Group Limited",
@@ -274384,6 +274284,26 @@
       "retrievedAt": "2026-09-05T02:53:09Z"
     },
     {
+      "id": "yahoo:0UB6:2026-11-02",
+      "symbol": "0UB6",
+      "name": "Lazard Inc",
+      "market": "uk",
+      "declarationDate": null,
+      "exDividendDate": "2026-11-02",
+      "recordDate": null,
+      "paymentDate": "2026-11-02",
+      "amountPerShare": 0.5,
+      "currency": "USD",
+      "eligibleShares": null,
+      "estimatedHoldingAmount": null,
+      "status": "estimated",
+      "source": {
+        "provider": "Yahoo Finance discovery estimate",
+        "url": "https://finance.yahoo.com/quote/0UB6.L/history/?filter=div"
+      },
+      "retrievedAt": "2026-09-05T04:36:07Z"
+    },
+    {
       "id": "yahoo:1358.HK:2026-11-02",
       "symbol": "1358.HK",
       "name": "PW Medtech Group Ltd.",
@@ -279240,26 +279160,6 @@
       "source": {
         "provider": "Yahoo Finance discovery estimate",
         "url": "https://finance.yahoo.com/quote/0DLI.L/history/?filter=div"
-      },
-      "retrievedAt": "2026-09-05T02:53:09Z"
-    },
-    {
-      "id": "yahoo:0EEV:2026-11-08",
-      "symbol": "0EEV",
-      "name": "EXMAR NV",
-      "market": "uk",
-      "declarationDate": null,
-      "exDividendDate": "2026-11-08",
-      "recordDate": null,
-      "paymentDate": "2026-11-08",
-      "amountPerShare": 0.189,
-      "currency": "EUR",
-      "eligibleShares": null,
-      "estimatedHoldingAmount": null,
-      "status": "estimated",
-      "source": {
-        "provider": "Yahoo Finance discovery estimate",
-        "url": "https://finance.yahoo.com/quote/0EEV.L/history/?filter=div"
       },
       "retrievedAt": "2026-09-05T02:53:09Z"
     },
@@ -290144,6 +290044,26 @@
       "retrievedAt": "2026-09-05T04:36:07Z"
     },
     {
+      "id": "yahoo:0UVO:2026-11-19",
+      "symbol": "0UVO",
+      "name": "Finning International Inc.",
+      "market": "uk",
+      "declarationDate": null,
+      "exDividendDate": "2026-11-19",
+      "recordDate": null,
+      "paymentDate": "2026-11-19",
+      "amountPerShare": 0.325,
+      "currency": "CAD",
+      "eligibleShares": null,
+      "estimatedHoldingAmount": null,
+      "status": "estimated",
+      "source": {
+        "provider": "Yahoo Finance discovery estimate",
+        "url": "https://finance.yahoo.com/quote/0UVO.L/history/?filter=div"
+      },
+      "retrievedAt": "2026-09-05T04:36:07Z"
+    },
+    {
       "id": "yahoo:1345.HK:2026-11-19",
       "symbol": "1345.HK",
       "name": "Shanghai Pioneer Holding Ltd",
@@ -291180,26 +291100,6 @@
       "source": {
         "provider": "Yahoo Finance discovery estimate",
         "url": "https://finance.yahoo.com/quote/0IRN.L/history/?filter=div"
-      },
-      "retrievedAt": "2026-09-05T02:53:09Z"
-    },
-    {
-      "id": "yahoo:0J22:2026-11-20",
-      "symbol": "0J22",
-      "name": "HCI Group, Inc.",
-      "market": "uk",
-      "declarationDate": null,
-      "exDividendDate": "2026-11-20",
-      "recordDate": null,
-      "paymentDate": "2026-11-20",
-      "amountPerShare": 0.4,
-      "currency": "USD",
-      "eligibleShares": null,
-      "estimatedHoldingAmount": null,
-      "status": "estimated",
-      "source": {
-        "provider": "Yahoo Finance discovery estimate",
-        "url": "https://finance.yahoo.com/quote/0J22.L/history/?filter=div"
       },
       "retrievedAt": "2026-09-05T02:53:09Z"
     },
@@ -297984,26 +297884,6 @@
       "retrievedAt": "2026-09-05T02:53:09Z"
     },
     {
-      "id": "yahoo:0ERM:2026-12-01",
-      "symbol": "0ERM",
-      "name": "Iberpapel Gestion, S.A.",
-      "market": "uk",
-      "declarationDate": null,
-      "exDividendDate": "2026-12-01",
-      "recordDate": null,
-      "paymentDate": "2026-12-01",
-      "amountPerShare": 0.3958,
-      "currency": "EUR",
-      "eligibleShares": null,
-      "estimatedHoldingAmount": null,
-      "status": "estimated",
-      "source": {
-        "provider": "Yahoo Finance discovery estimate",
-        "url": "https://finance.yahoo.com/quote/0ERM.L/history/?filter=div"
-      },
-      "retrievedAt": "2026-09-05T02:53:09Z"
-    },
-    {
       "id": "yahoo:0HFN:2026-12-01",
       "symbol": "0HFN",
       "name": "Analog Devices, Inc.",
@@ -301680,26 +301560,6 @@
       "source": {
         "provider": "Yahoo Finance discovery estimate",
         "url": "https://finance.yahoo.com/quote/0JR1.L/history/?filter=div"
-      },
-      "retrievedAt": "2026-09-05T02:53:09Z"
-    },
-    {
-      "id": "yahoo:0K5R:2026-12-04",
-      "symbol": "0K5R",
-      "name": "Navient Corp",
-      "market": "uk",
-      "declarationDate": null,
-      "exDividendDate": "2026-12-04",
-      "recordDate": null,
-      "paymentDate": "2026-12-04",
-      "amountPerShare": 0.16,
-      "currency": "USD",
-      "eligibleShares": null,
-      "estimatedHoldingAmount": null,
-      "status": "estimated",
-      "source": {
-        "provider": "Yahoo Finance discovery estimate",
-        "url": "https://finance.yahoo.com/quote/0K5R.L/history/?filter=div"
       },
       "retrievedAt": "2026-09-05T02:53:09Z"
     },
