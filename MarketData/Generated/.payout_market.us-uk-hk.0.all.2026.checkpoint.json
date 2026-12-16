@@ -344510,10 +344510,519 @@
     "FBLL": [],
     "FBLLW": [],
     "FMND": [],
-    "AVRX": []
+    "AVRX": [],
+    "0EA2.L": [],
+    "7682.HK": [],
+    "AST.L": [],
+    "IBTG": [
+      {
+        "id": "yahoo:IBTG:2026-02-02",
+        "symbol": "IBTG",
+        "name": "iShares iBonds Dec 2026 Term Treasury ETF",
+        "market": "us",
+        "declarationDate": null,
+        "exDividendDate": "2026-02-02",
+        "recordDate": null,
+        "paymentDate": "2026-02-02",
+        "amountPerShare": 0.078,
+        "currency": "USD",
+        "eligibleShares": null,
+        "estimatedHoldingAmount": null,
+        "status": "paid",
+        "source": {
+          "provider": "Yahoo Finance dividend history",
+          "url": "https://finance.yahoo.com/quote/IBTG/history/?filter=div"
+        },
+        "retrievedAt": "2026-12-16T09:49:51Z"
+      },
+      {
+        "id": "yahoo:IBTG:2026-03-02",
+        "symbol": "IBTG",
+        "name": "iShares iBonds Dec 2026 Term Treasury ETF",
+        "market": "us",
+        "declarationDate": null,
+        "exDividendDate": "2026-03-02",
+        "recordDate": null,
+        "paymentDate": "2026-03-02",
+        "amountPerShare": 0.068,
+        "currency": "USD",
+        "eligibleShares": null,
+        "estimatedHoldingAmount": null,
+        "status": "paid",
+        "source": {
+          "provider": "Yahoo Finance dividend history",
+          "url": "https://finance.yahoo.com/quote/IBTG/history/?filter=div"
+        },
+        "retrievedAt": "2026-12-16T09:49:51Z"
+      },
+      {
+        "id": "yahoo:IBTG:2026-04-01",
+        "symbol": "IBTG",
+        "name": "iShares iBonds Dec 2026 Term Treasury ETF",
+        "market": "us",
+        "declarationDate": null,
+        "exDividendDate": "2026-04-01",
+        "recordDate": null,
+        "paymentDate": "2026-04-01",
+        "amountPerShare": 0.076,
+        "currency": "USD",
+        "eligibleShares": null,
+        "estimatedHoldingAmount": null,
+        "status": "paid",
+        "source": {
+          "provider": "Yahoo Finance dividend history",
+          "url": "https://finance.yahoo.com/quote/IBTG/history/?filter=div"
+        },
+        "retrievedAt": "2026-12-16T09:49:51Z"
+      },
+      {
+        "id": "yahoo:IBTG:2026-05-01",
+        "symbol": "IBTG",
+        "name": "iShares iBonds Dec 2026 Term Treasury ETF",
+        "market": "us",
+        "declarationDate": null,
+        "exDividendDate": "2026-05-01",
+        "recordDate": null,
+        "paymentDate": "2026-05-01",
+        "amountPerShare": 0.072,
+        "currency": "USD",
+        "eligibleShares": null,
+        "estimatedHoldingAmount": null,
+        "status": "paid",
+        "source": {
+          "provider": "Yahoo Finance dividend history",
+          "url": "https://finance.yahoo.com/quote/IBTG/history/?filter=div"
+        },
+        "retrievedAt": "2026-12-16T09:49:51Z"
+      },
+      {
+        "id": "yahoo:IBTG:2026-06-01",
+        "symbol": "IBTG",
+        "name": "iShares iBonds Dec 2026 Term Treasury ETF",
+        "market": "us",
+        "declarationDate": null,
+        "exDividendDate": "2026-06-01",
+        "recordDate": null,
+        "paymentDate": "2026-06-01",
+        "amountPerShare": 0.073,
+        "currency": "USD",
+        "eligibleShares": null,
+        "estimatedHoldingAmount": null,
+        "status": "paid",
+        "source": {
+          "provider": "Yahoo Finance dividend history",
+          "url": "https://finance.yahoo.com/quote/IBTG/history/?filter=div"
+        },
+        "retrievedAt": "2026-12-16T09:49:51Z"
+      },
+      {
+        "id": "yahoo:IBTG:2026-07-01",
+        "symbol": "IBTG",
+        "name": "iShares iBonds Dec 2026 Term Treasury ETF",
+        "market": "us",
+        "declarationDate": null,
+        "exDividendDate": "2026-07-01",
+        "recordDate": null,
+        "paymentDate": "2026-07-01",
+        "amountPerShare": 0.07,
+        "currency": "USD",
+        "eligibleShares": null,
+        "estimatedHoldingAmount": null,
+        "status": "paid",
+        "source": {
+          "provider": "Yahoo Finance dividend history",
+          "url": "https://finance.yahoo.com/quote/IBTG/history/?filter=div"
+        },
+        "retrievedAt": "2026-12-16T09:49:51Z"
+      },
+      {
+        "id": "yahoo:IBTG:2026-08-03",
+        "symbol": "IBTG",
+        "name": "iShares iBonds Dec 2026 Term Treasury ETF",
+        "market": "us",
+        "declarationDate": null,
+        "exDividendDate": "2026-08-03",
+        "recordDate": null,
+        "paymentDate": "2026-08-03",
+        "amountPerShare": 0.073,
+        "currency": "USD",
+        "eligibleShares": null,
+        "estimatedHoldingAmount": null,
+        "status": "paid",
+        "source": {
+          "provider": "Yahoo Finance dividend history",
+          "url": "https://finance.yahoo.com/quote/IBTG/history/?filter=div"
+        },
+        "retrievedAt": "2026-12-16T09:49:51Z"
+      },
+      {
+        "id": "yahoo:IBTG:2026-09-01",
+        "symbol": "IBTG",
+        "name": "iShares iBonds Dec 2026 Term Treasury ETF",
+        "market": "us",
+        "declarationDate": null,
+        "exDividendDate": "2026-09-01",
+        "recordDate": null,
+        "paymentDate": "2026-09-01",
+        "amountPerShare": 0.075,
+        "currency": "USD",
+        "eligibleShares": null,
+        "estimatedHoldingAmount": null,
+        "status": "paid",
+        "source": {
+          "provider": "Yahoo Finance dividend history",
+          "url": "https://finance.yahoo.com/quote/IBTG/history/?filter=div"
+        },
+        "retrievedAt": "2026-12-16T09:49:51Z"
+      },
+      {
+        "id": "yahoo:IBTG:2026-10-01",
+        "symbol": "IBTG",
+        "name": "iShares iBonds Dec 2026 Term Treasury ETF",
+        "market": "us",
+        "declarationDate": null,
+        "exDividendDate": "2026-10-01",
+        "recordDate": null,
+        "paymentDate": "2026-10-01",
+        "amountPerShare": 0.07,
+        "currency": "USD",
+        "eligibleShares": null,
+        "estimatedHoldingAmount": null,
+        "status": "paid",
+        "source": {
+          "provider": "Yahoo Finance dividend history",
+          "url": "https://finance.yahoo.com/quote/IBTG/history/?filter=div"
+        },
+        "retrievedAt": "2026-12-16T09:49:51Z"
+      },
+      {
+        "id": "yahoo:IBTG:2026-11-02",
+        "symbol": "IBTG",
+        "name": "iShares iBonds Dec 2026 Term Treasury ETF",
+        "market": "us",
+        "declarationDate": null,
+        "exDividendDate": "2026-11-02",
+        "recordDate": null,
+        "paymentDate": "2026-11-02",
+        "amountPerShare": 0.075,
+        "currency": "USD",
+        "eligibleShares": null,
+        "estimatedHoldingAmount": null,
+        "status": "paid",
+        "source": {
+          "provider": "Yahoo Finance dividend history",
+          "url": "https://finance.yahoo.com/quote/IBTG/history/?filter=div"
+        },
+        "retrievedAt": "2026-12-16T09:49:51Z"
+      },
+      {
+        "id": "yahoo:IBTG:2026-12-01",
+        "symbol": "IBTG",
+        "name": "iShares iBonds Dec 2026 Term Treasury ETF",
+        "market": "us",
+        "declarationDate": null,
+        "exDividendDate": "2026-12-01",
+        "recordDate": null,
+        "paymentDate": "2026-12-01",
+        "amountPerShare": 0.074,
+        "currency": "USD",
+        "eligibleShares": null,
+        "estimatedHoldingAmount": null,
+        "status": "paid",
+        "source": {
+          "provider": "Yahoo Finance dividend history",
+          "url": "https://finance.yahoo.com/quote/IBTG/history/?filter=div"
+        },
+        "retrievedAt": "2026-12-16T09:49:51Z"
+      },
+      {
+        "id": "yahoo:IBTG:2026-12-31",
+        "symbol": "IBTG",
+        "name": "iShares iBonds Dec 2026 Term Treasury ETF",
+        "market": "us",
+        "declarationDate": null,
+        "exDividendDate": "2026-12-31",
+        "recordDate": null,
+        "paymentDate": "2026-12-31",
+        "amountPerShare": 0.074,
+        "currency": "USD",
+        "eligibleShares": null,
+        "estimatedHoldingAmount": null,
+        "status": "estimated",
+        "source": {
+          "provider": "Yahoo Finance discovery estimate",
+          "url": "https://finance.yahoo.com/quote/IBTG/history/?filter=div"
+        },
+        "retrievedAt": "2026-12-16T09:49:51Z"
+      }
+    ],
+    "IBHF": [
+      {
+        "id": "yahoo:IBHF:2026-02-02",
+        "symbol": "IBHF",
+        "name": "iShares iBonds 2026 Term High Yield and Income ETF",
+        "market": "us",
+        "declarationDate": null,
+        "exDividendDate": "2026-02-02",
+        "recordDate": null,
+        "paymentDate": "2026-02-02",
+        "amountPerShare": 0.117,
+        "currency": "USD",
+        "eligibleShares": null,
+        "estimatedHoldingAmount": null,
+        "status": "paid",
+        "source": {
+          "provider": "Yahoo Finance dividend history",
+          "url": "https://finance.yahoo.com/quote/IBHF/history/?filter=div"
+        },
+        "retrievedAt": "2026-12-16T09:49:51Z"
+      },
+      {
+        "id": "yahoo:IBHF:2026-03-02",
+        "symbol": "IBHF",
+        "name": "iShares iBonds 2026 Term High Yield and Income ETF",
+        "market": "us",
+        "declarationDate": null,
+        "exDividendDate": "2026-03-02",
+        "recordDate": null,
+        "paymentDate": "2026-03-02",
+        "amountPerShare": 0.113,
+        "currency": "USD",
+        "eligibleShares": null,
+        "estimatedHoldingAmount": null,
+        "status": "paid",
+        "source": {
+          "provider": "Yahoo Finance dividend history",
+          "url": "https://finance.yahoo.com/quote/IBHF/history/?filter=div"
+        },
+        "retrievedAt": "2026-12-16T09:49:51Z"
+      },
+      {
+        "id": "yahoo:IBHF:2026-04-01",
+        "symbol": "IBHF",
+        "name": "iShares iBonds 2026 Term High Yield and Income ETF",
+        "market": "us",
+        "declarationDate": null,
+        "exDividendDate": "2026-04-01",
+        "recordDate": null,
+        "paymentDate": "2026-04-01",
+        "amountPerShare": 0.115,
+        "currency": "USD",
+        "eligibleShares": null,
+        "estimatedHoldingAmount": null,
+        "status": "paid",
+        "source": {
+          "provider": "Yahoo Finance dividend history",
+          "url": "https://finance.yahoo.com/quote/IBHF/history/?filter=div"
+        },
+        "retrievedAt": "2026-12-16T09:49:51Z"
+      },
+      {
+        "id": "yahoo:IBHF:2026-05-01",
+        "symbol": "IBHF",
+        "name": "iShares iBonds 2026 Term High Yield and Income ETF",
+        "market": "us",
+        "declarationDate": null,
+        "exDividendDate": "2026-05-01",
+        "recordDate": null,
+        "paymentDate": "2026-05-01",
+        "amountPerShare": 0.111,
+        "currency": "USD",
+        "eligibleShares": null,
+        "estimatedHoldingAmount": null,
+        "status": "paid",
+        "source": {
+          "provider": "Yahoo Finance dividend history",
+          "url": "https://finance.yahoo.com/quote/IBHF/history/?filter=div"
+        },
+        "retrievedAt": "2026-12-16T09:49:51Z"
+      },
+      {
+        "id": "yahoo:IBHF:2026-06-01",
+        "symbol": "IBHF",
+        "name": "iShares iBonds 2026 Term High Yield and Income ETF",
+        "market": "us",
+        "declarationDate": null,
+        "exDividendDate": "2026-06-01",
+        "recordDate": null,
+        "paymentDate": "2026-06-01",
+        "amountPerShare": 0.108,
+        "currency": "USD",
+        "eligibleShares": null,
+        "estimatedHoldingAmount": null,
+        "status": "paid",
+        "source": {
+          "provider": "Yahoo Finance dividend history",
+          "url": "https://finance.yahoo.com/quote/IBHF/history/?filter=div"
+        },
+        "retrievedAt": "2026-12-16T09:49:51Z"
+      },
+      {
+        "id": "yahoo:IBHF:2026-07-01",
+        "symbol": "IBHF",
+        "name": "iShares iBonds 2026 Term High Yield and Income ETF",
+        "market": "us",
+        "declarationDate": null,
+        "exDividendDate": "2026-07-01",
+        "recordDate": null,
+        "paymentDate": "2026-07-01",
+        "amountPerShare": 0.083,
+        "currency": "USD",
+        "eligibleShares": null,
+        "estimatedHoldingAmount": null,
+        "status": "paid",
+        "source": {
+          "provider": "Yahoo Finance dividend history",
+          "url": "https://finance.yahoo.com/quote/IBHF/history/?filter=div"
+        },
+        "retrievedAt": "2026-12-16T09:49:51Z"
+      },
+      {
+        "id": "yahoo:IBHF:2026-08-03",
+        "symbol": "IBHF",
+        "name": "iShares iBonds 2026 Term High Yield and Income ETF",
+        "market": "us",
+        "declarationDate": null,
+        "exDividendDate": "2026-08-03",
+        "recordDate": null,
+        "paymentDate": "2026-08-03",
+        "amountPerShare": 0.088,
+        "currency": "USD",
+        "eligibleShares": null,
+        "estimatedHoldingAmount": null,
+        "status": "paid",
+        "source": {
+          "provider": "Yahoo Finance dividend history",
+          "url": "https://finance.yahoo.com/quote/IBHF/history/?filter=div"
+        },
+        "retrievedAt": "2026-12-16T09:49:51Z"
+      },
+      {
+        "id": "yahoo:IBHF:2026-09-01",
+        "symbol": "IBHF",
+        "name": "iShares iBonds 2026 Term High Yield and Income ETF",
+        "market": "us",
+        "declarationDate": null,
+        "exDividendDate": "2026-09-01",
+        "recordDate": null,
+        "paymentDate": "2026-09-01",
+        "amountPerShare": 0.079,
+        "currency": "USD",
+        "eligibleShares": null,
+        "estimatedHoldingAmount": null,
+        "status": "paid",
+        "source": {
+          "provider": "Yahoo Finance dividend history",
+          "url": "https://finance.yahoo.com/quote/IBHF/history/?filter=div"
+        },
+        "retrievedAt": "2026-12-16T09:49:51Z"
+      },
+      {
+        "id": "yahoo:IBHF:2026-10-01",
+        "symbol": "IBHF",
+        "name": "iShares iBonds 2026 Term High Yield and Income ETF",
+        "market": "us",
+        "declarationDate": null,
+        "exDividendDate": "2026-10-01",
+        "recordDate": null,
+        "paymentDate": "2026-10-01",
+        "amountPerShare": 0.073,
+        "currency": "USD",
+        "eligibleShares": null,
+        "estimatedHoldingAmount": null,
+        "status": "paid",
+        "source": {
+          "provider": "Yahoo Finance dividend history",
+          "url": "https://finance.yahoo.com/quote/IBHF/history/?filter=div"
+        },
+        "retrievedAt": "2026-12-16T09:49:51Z"
+      },
+      {
+        "id": "yahoo:IBHF:2026-11-02",
+        "symbol": "IBHF",
+        "name": "iShares iBonds 2026 Term High Yield and Income ETF",
+        "market": "us",
+        "declarationDate": null,
+        "exDividendDate": "2026-11-02",
+        "recordDate": null,
+        "paymentDate": "2026-11-02",
+        "amountPerShare": 0.076,
+        "currency": "USD",
+        "eligibleShares": null,
+        "estimatedHoldingAmount": null,
+        "status": "paid",
+        "source": {
+          "provider": "Yahoo Finance dividend history",
+          "url": "https://finance.yahoo.com/quote/IBHF/history/?filter=div"
+        },
+        "retrievedAt": "2026-12-16T09:49:51Z"
+      },
+      {
+        "id": "yahoo:IBHF:2026-12-01",
+        "symbol": "IBHF",
+        "name": "iShares iBonds 2026 Term High Yield and Income ETF",
+        "market": "us",
+        "declarationDate": null,
+        "exDividendDate": "2026-12-01",
+        "recordDate": null,
+        "paymentDate": "2026-12-01",
+        "amountPerShare": 0.07,
+        "currency": "USD",
+        "eligibleShares": null,
+        "estimatedHoldingAmount": null,
+        "status": "paid",
+        "source": {
+          "provider": "Yahoo Finance dividend history",
+          "url": "https://finance.yahoo.com/quote/IBHF/history/?filter=div"
+        },
+        "retrievedAt": "2026-12-16T09:49:51Z"
+      },
+      {
+        "id": "yahoo:IBHF:2026-12-31",
+        "symbol": "IBHF",
+        "name": "iShares iBonds 2026 Term High Yield and Income ETF",
+        "market": "us",
+        "declarationDate": null,
+        "exDividendDate": "2026-12-31",
+        "recordDate": null,
+        "paymentDate": "2026-12-31",
+        "amountPerShare": 0.07,
+        "currency": "USD",
+        "eligibleShares": null,
+        "estimatedHoldingAmount": null,
+        "status": "estimated",
+        "source": {
+          "provider": "Yahoo Finance discovery estimate",
+          "url": "https://finance.yahoo.com/quote/IBHF/history/?filter=div"
+        },
+        "retrievedAt": "2026-12-16T09:49:51Z"
+      }
+    ],
+    "SLTE": [
+      {
+        "id": "yahoo:SLTE:2026-12-15",
+        "symbol": "SLTE",
+        "name": "Slate Medicines Inc. Common Stock",
+        "market": "us",
+        "declarationDate": null,
+        "exDividendDate": "2026-12-15",
+        "recordDate": null,
+        "paymentDate": "2026-12-15",
+        "amountPerShare": 108.246,
+        "currency": "USD",
+        "eligibleShares": null,
+        "estimatedHoldingAmount": null,
+        "status": "paid",
+        "source": {
+          "provider": "Yahoo Finance dividend history",
+          "url": "https://finance.yahoo.com/quote/SLTE/history/?filter=div"
+        },
+        "retrievedAt": "2026-12-16T09:49:51Z"
+      }
+    ]
   },
   "failed": [
-    "0EA2.L",
+    "2988.HK",
     "AKO/B"
   ]
 }
