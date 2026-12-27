@@ -1,13 +1,13 @@
 {
   "timezone": "Asia/Hong_Kong",
-  "_lastUpdated": "2026-12-26T00:13:34+08:00",
+  "_lastUpdated": "2026-12-26T23:31:06+08:00",
   "metadata": {
     "market": "hk",
     "source": "tradingview_hkex",
     "discoveredCount": 2656,
     "requestedCount": 2656,
-    "stockCount": 32,
-    "failedCount": 2624,
+    "stockCount": 31,
+    "failedCount": 2625,
     "batchSize": 80,
     "batchDelaySeconds": 1.5,
     "limited": false,
@@ -30,8 +30,8 @@
       "dayHigh": 57.65,
       "dayLow": 56.45,
       "marketState": "CLOSED",
-      "updatedAt": "2026-12-26T00:13:34+08:00",
-      "snapshotAt": "2026-12-26T00:13:34+08:00",
+      "updatedAt": "2026-12-26T23:31:06+08:00",
+      "snapshotAt": "2026-12-26T23:31:06+08:00",
       "isStale": false
     },
     {
@@ -48,8 +48,8 @@
       "dayHigh": 6.075,
       "dayLow": 5.7,
       "marketState": "CLOSED",
-      "updatedAt": "2026-12-26T00:13:34+08:00",
-      "snapshotAt": "2026-12-26T00:13:34+08:00",
+      "updatedAt": "2026-12-26T23:31:06+08:00",
+      "snapshotAt": "2026-12-26T23:31:06+08:00",
       "isStale": false
     },
     {
@@ -66,8 +66,8 @@
       "dayHigh": 111.4,
       "dayLow": 105.6,
       "marketState": "CLOSED",
-      "updatedAt": "2026-12-26T00:13:34+08:00",
-      "snapshotAt": "2026-12-26T00:13:34+08:00",
+      "updatedAt": "2026-12-26T23:31:06+08:00",
+      "snapshotAt": "2026-12-26T23:31:06+08:00",
       "isStale": false
     },
     {
@@ -84,26 +84,8 @@
       "dayHigh": 10.05,
       "dayLow": 9.655,
       "marketState": "CLOSED",
-      "updatedAt": "2026-12-26T00:13:34+08:00",
-      "snapshotAt": "2026-12-26T00:13:34+08:00",
-      "isStale": false
-    },
-    {
-      "symbol": "0977.HK",
-      "name": "Hefei Kuxin Microelectronics Co., Ltd. Class H",
-      "price": 321.6,
-      "change": 17.8,
-      "currency": "HKD",
-      "market": "Asia/Hong_Kong",
-      "sector": "Electronic Technology",
-      "exchange": "HKEX",
-      "previousClose": 303.8,
-      "volume": 38850,
-      "dayHigh": 330.6,
-      "dayLow": 303.8,
-      "marketState": "CLOSED",
-      "updatedAt": "2026-12-26T00:13:34+08:00",
-      "snapshotAt": "2026-12-26T00:13:34+08:00",
+      "updatedAt": "2026-12-26T23:31:06+08:00",
+      "snapshotAt": "2026-12-26T23:31:06+08:00",
       "isStale": false
     },
     {
@@ -120,8 +102,8 @@
       "dayHigh": 1.37,
       "dayLow": 1.35,
       "marketState": "CLOSED",
-      "updatedAt": "2026-12-26T00:13:34+08:00",
-      "snapshotAt": "2026-12-26T00:13:34+08:00",
+      "updatedAt": "2026-12-26T23:31:06+08:00",
+      "snapshotAt": "2026-12-26T23:31:06+08:00",
       "isStale": false
     },
     {
@@ -138,8 +120,8 @@
       "dayHigh": 10.52,
       "dayLow": 10.33,
       "marketState": "CLOSED",
-      "updatedAt": "2026-12-26T00:13:34+08:00",
-      "snapshotAt": "2026-12-26T00:13:34+08:00",
+      "updatedAt": "2026-12-26T23:31:06+08:00",
+      "snapshotAt": "2026-12-26T23:31:06+08:00",
       "isStale": false
     },
     {
@@ -156,8 +138,8 @@
       "dayHigh": 0.39,
       "dayLow": 0.36,
       "marketState": "CLOSED",
-      "updatedAt": "2026-12-26T00:13:34+08:00",
-      "snapshotAt": "2026-12-26T00:13:34+08:00",
+      "updatedAt": "2026-12-26T23:31:06+08:00",
+      "snapshotAt": "2026-12-26T23:31:06+08:00",
       "isStale": false
     },
     {
@@ -174,8 +156,8 @@
       "dayHigh": 0.955,
       "dayLow": 0.955,
       "marketState": "CLOSED",
-      "updatedAt": "2026-12-26T00:13:34+08:00",
-      "snapshotAt": "2026-12-26T00:13:34+08:00",
+      "updatedAt": "2026-12-26T23:31:06+08:00",
+      "snapshotAt": "2026-12-26T23:31:06+08:00",
       "isStale": false
     },
     {
@@ -192,8 +174,8 @@
       "dayHigh": 26.5,
       "dayLow": 25.22,
       "marketState": "CLOSED",
-      "updatedAt": "2026-12-26T00:13:34+08:00",
-      "snapshotAt": "2026-12-26T00:13:34+08:00",
+      "updatedAt": "2026-12-26T23:31:06+08:00",
+      "snapshotAt": "2026-12-26T23:31:06+08:00",
       "isStale": false
     },
     {
@@ -210,8 +192,8 @@
       "dayHigh": 6.5,
       "dayLow": 5.57,
       "marketState": "CLOSED",
-      "updatedAt": "2026-12-26T00:13:34+08:00",
-      "snapshotAt": "2026-12-26T00:13:34+08:00",
+      "updatedAt": "2026-12-26T23:31:06+08:00",
+      "snapshotAt": "2026-12-26T23:31:06+08:00",
       "isStale": false
     },
     {
@@ -228,8 +210,8 @@
       "dayHigh": 0.31,
       "dayLow": 0.31,
       "marketState": "CLOSED",
-      "updatedAt": "2026-12-26T00:13:34+08:00",
-      "snapshotAt": "2026-12-26T00:13:34+08:00",
+      "updatedAt": "2026-12-26T23:31:06+08:00",
+      "snapshotAt": "2026-12-26T23:31:06+08:00",
       "isStale": false
     },
     {
@@ -246,8 +228,8 @@
       "dayHigh": 405.0,
       "dayLow": 368.8,
       "marketState": "CLOSED",
-      "updatedAt": "2026-12-26T00:13:34+08:00",
-      "snapshotAt": "2026-12-26T00:13:34+08:00",
+      "updatedAt": "2026-12-26T23:31:06+08:00",
+      "snapshotAt": "2026-12-26T23:31:06+08:00",
       "isStale": false
     },
     {
@@ -264,8 +246,8 @@
       "dayHigh": 1.115,
       "dayLow": 1.08,
       "marketState": "CLOSED",
-      "updatedAt": "2026-12-26T00:13:34+08:00",
-      "snapshotAt": "2026-12-26T00:13:34+08:00",
+      "updatedAt": "2026-12-26T23:31:06+08:00",
+      "snapshotAt": "2026-12-26T23:31:06+08:00",
       "isStale": false
     },
     {
@@ -282,8 +264,8 @@
       "dayHigh": 0.845,
       "dayLow": 0.845,
       "marketState": "CLOSED",
-      "updatedAt": "2026-12-26T00:13:34+08:00",
-      "snapshotAt": "2026-12-26T00:13:34+08:00",
+      "updatedAt": "2026-12-26T23:31:06+08:00",
+      "snapshotAt": "2026-12-26T23:31:06+08:00",
       "isStale": false
     },
     {
@@ -300,8 +282,8 @@
       "dayHigh": 0.068,
       "dayLow": 0.067,
       "marketState": "CLOSED",
-      "updatedAt": "2026-12-26T00:13:34+08:00",
-      "snapshotAt": "2026-12-26T00:13:34+08:00",
+      "updatedAt": "2026-12-26T23:31:06+08:00",
+      "snapshotAt": "2026-12-26T23:31:06+08:00",
       "isStale": false
     },
     {
@@ -318,8 +300,8 @@
       "dayHigh": 308.6,
       "dayLow": 304.6,
       "marketState": "CLOSED",
-      "updatedAt": "2026-12-26T00:13:34+08:00",
-      "snapshotAt": "2026-12-26T00:13:34+08:00",
+      "updatedAt": "2026-12-26T23:31:06+08:00",
+      "snapshotAt": "2026-12-26T23:31:06+08:00",
       "isStale": false
     },
     {
@@ -336,8 +318,8 @@
       "dayHigh": 18.74,
       "dayLow": 18.63,
       "marketState": "CLOSED",
-      "updatedAt": "2026-12-26T00:13:34+08:00",
-      "snapshotAt": "2026-12-26T00:13:34+08:00",
+      "updatedAt": "2026-12-26T23:31:06+08:00",
+      "snapshotAt": "2026-12-26T23:31:06+08:00",
       "isStale": false
     },
     {
@@ -354,8 +336,8 @@
       "dayHigh": 67.8,
       "dayLow": 67.3,
       "marketState": "CLOSED",
-      "updatedAt": "2026-12-26T00:13:34+08:00",
-      "snapshotAt": "2026-12-26T00:13:34+08:00",
+      "updatedAt": "2026-12-26T23:31:06+08:00",
+      "snapshotAt": "2026-12-26T23:31:06+08:00",
       "isStale": false
     },
     {
@@ -372,8 +354,8 @@
       "dayHigh": 16.15,
       "dayLow": 15.96,
       "marketState": "CLOSED",
-      "updatedAt": "2026-12-26T00:13:34+08:00",
-      "snapshotAt": "2026-12-26T00:13:34+08:00",
+      "updatedAt": "2026-12-26T23:31:06+08:00",
+      "snapshotAt": "2026-12-26T23:31:06+08:00",
       "isStale": false
     },
     {
@@ -390,8 +372,8 @@
       "dayHigh": 20.32,
       "dayLow": 20.26,
       "marketState": "CLOSED",
-      "updatedAt": "2026-12-26T00:13:34+08:00",
-      "snapshotAt": "2026-12-26T00:13:34+08:00",
+      "updatedAt": "2026-12-26T23:31:06+08:00",
+      "snapshotAt": "2026-12-26T23:31:06+08:00",
       "isStale": false
     },
     {
@@ -408,8 +390,8 @@
       "dayHigh": 62.4,
       "dayLow": 62.4,
       "marketState": "CLOSED",
-      "updatedAt": "2026-12-26T00:13:34+08:00",
-      "snapshotAt": "2026-12-26T00:13:34+08:00",
+      "updatedAt": "2026-12-26T23:31:06+08:00",
+      "snapshotAt": "2026-12-26T23:31:06+08:00",
       "isStale": false
     },
     {
@@ -426,8 +408,8 @@
       "dayHigh": 21.6,
       "dayLow": 21.1,
       "marketState": "CLOSED",
-      "updatedAt": "2026-12-26T00:13:34+08:00",
-      "snapshotAt": "2026-12-26T00:13:34+08:00",
+      "updatedAt": "2026-12-26T23:31:06+08:00",
+      "snapshotAt": "2026-12-26T23:31:06+08:00",
       "isStale": false
     },
     {
@@ -444,8 +426,8 @@
       "dayHigh": 43.78,
       "dayLow": 43.7,
       "marketState": "CLOSED",
-      "updatedAt": "2026-12-26T00:13:34+08:00",
-      "snapshotAt": "2026-12-26T00:13:34+08:00",
+      "updatedAt": "2026-12-26T23:31:06+08:00",
+      "snapshotAt": "2026-12-26T23:31:06+08:00",
       "isStale": false
     },
     {
@@ -462,8 +444,8 @@
       "dayHigh": 38.26,
       "dayLow": 38.18,
       "marketState": "CLOSED",
-      "updatedAt": "2026-12-26T00:13:34+08:00",
-      "snapshotAt": "2026-12-26T00:13:34+08:00",
+      "updatedAt": "2026-12-26T23:31:06+08:00",
+      "snapshotAt": "2026-12-26T23:31:06+08:00",
       "isStale": false
     },
     {
@@ -480,8 +462,8 @@
       "dayHigh": 60.8,
       "dayLow": 60.8,
       "marketState": "CLOSED",
-      "updatedAt": "2026-12-26T00:13:34+08:00",
-      "snapshotAt": "2026-12-26T00:13:34+08:00",
+      "updatedAt": "2026-12-26T23:31:06+08:00",
+      "snapshotAt": "2026-12-26T23:31:06+08:00",
       "isStale": false
     },
     {
@@ -498,8 +480,8 @@
       "dayHigh": 0.21,
       "dayLow": 0.21,
       "marketState": "CLOSED",
-      "updatedAt": "2026-12-26T00:13:34+08:00",
-      "snapshotAt": "2026-12-26T00:13:34+08:00",
+      "updatedAt": "2026-12-26T23:31:06+08:00",
+      "snapshotAt": "2026-12-26T23:31:06+08:00",
       "isStale": false
     },
     {
@@ -516,8 +498,8 @@
       "dayHigh": 0.4,
       "dayLow": 0.4,
       "marketState": "CLOSED",
-      "updatedAt": "2026-12-26T00:13:34+08:00",
-      "snapshotAt": "2026-12-26T00:13:34+08:00",
+      "updatedAt": "2026-12-26T23:31:06+08:00",
+      "snapshotAt": "2026-12-26T23:31:06+08:00",
       "isStale": false
     },
     {
@@ -534,8 +516,8 @@
       "dayHigh": 91.9,
       "dayLow": 91.9,
       "marketState": "CLOSED",
-      "updatedAt": "2026-12-26T00:13:34+08:00",
-      "snapshotAt": "2026-12-26T00:13:34+08:00",
+      "updatedAt": "2026-12-26T23:31:06+08:00",
+      "snapshotAt": "2026-12-26T23:31:06+08:00",
       "isStale": false
     },
     {
@@ -552,8 +534,8 @@
       "dayHigh": 53.15,
       "dayLow": 52.55,
       "marketState": "CLOSED",
-      "updatedAt": "2026-12-26T00:13:34+08:00",
-      "snapshotAt": "2026-12-26T00:13:34+08:00",
+      "updatedAt": "2026-12-26T23:31:06+08:00",
+      "snapshotAt": "2026-12-26T23:31:06+08:00",
       "isStale": false
     },
     {
@@ -570,8 +552,8 @@
       "dayHigh": 71.35,
       "dayLow": 70.75,
       "marketState": "CLOSED",
-      "updatedAt": "2026-12-26T00:13:34+08:00",
-      "snapshotAt": "2026-12-26T00:13:34+08:00",
+      "updatedAt": "2026-12-26T23:31:06+08:00",
+      "snapshotAt": "2026-12-26T23:31:06+08:00",
       "isStale": false
     },
     {
@@ -588,8 +570,8 @@
       "dayHigh": 42.98,
       "dayLow": 39.88,
       "marketState": "CLOSED",
-      "updatedAt": "2026-12-26T00:13:34+08:00",
-      "snapshotAt": "2026-12-26T00:13:34+08:00",
+      "updatedAt": "2026-12-26T23:31:06+08:00",
+      "snapshotAt": "2026-12-26T23:31:06+08:00",
       "isStale": false
     }
   ]
