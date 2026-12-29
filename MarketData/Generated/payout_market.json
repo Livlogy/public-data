@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "timezone": "UTC",
-  "_lastUpdated": "2026-12-28T02:08:44Z",
+  "_lastUpdated": "2026-12-29T04:21:02Z",
   "data": [
     {
       "id": "yahoo:0HBH:2026-01-02",
@@ -3884,26 +3884,6 @@
       "retrievedAt": "2026-12-25T02:14:50Z"
     },
     {
-      "id": "yahoo:RTAI:2026-01-05",
-      "symbol": "RTAI",
-      "name": "Rareview Tax Advantaged Income ETF",
-      "market": "us",
-      "declarationDate": null,
-      "exDividendDate": "2026-01-05",
-      "recordDate": null,
-      "paymentDate": "2026-01-05",
-      "amountPerShare": 0.085,
-      "currency": "USD",
-      "eligibleShares": null,
-      "estimatedHoldingAmount": null,
-      "status": "paid",
-      "source": {
-        "provider": "Yahoo Finance dividend history",
-        "url": "https://finance.yahoo.com/quote/RTAI/history/?filter=div"
-      },
-      "retrievedAt": "2026-12-25T02:14:50Z"
-    },
-    {
       "id": "yahoo:RVSB:2026-01-05",
       "symbol": "RVSB",
       "name": "Riverview Bancorp Inc Common Stock",
@@ -5120,6 +5100,26 @@
       "source": {
         "provider": "Yahoo Finance dividend history",
         "url": "https://finance.yahoo.com/quote/0JXQ.L/history/?filter=div"
+      },
+      "retrievedAt": "2026-09-05T02:53:09Z"
+    },
+    {
+      "id": "yahoo:0LSO:2026-01-08",
+      "symbol": "0LSO",
+      "name": "Wabash National Corporation",
+      "market": "uk",
+      "declarationDate": null,
+      "exDividendDate": "2026-01-08",
+      "recordDate": null,
+      "paymentDate": "2026-01-08",
+      "amountPerShare": 0.08,
+      "currency": "USD",
+      "eligibleShares": null,
+      "estimatedHoldingAmount": null,
+      "status": "paid",
+      "source": {
+        "provider": "Yahoo Finance dividend history",
+        "url": "https://finance.yahoo.com/quote/0LSO.L/history/?filter=div"
       },
       "retrievedAt": "2026-09-05T02:53:09Z"
     },
@@ -10144,6 +10144,46 @@
       "retrievedAt": "2026-09-08T00:02:02Z"
     },
     {
+      "id": "yahoo:GJO:2026-01-14",
+      "symbol": "GJO",
+      "name": "Synthetic Fixed-Income Securities Inc. on behalf of STRATS(SM) Trust for Wal-Mart Stores Inc. Securities Series 2004-5",
+      "market": "us",
+      "declarationDate": null,
+      "exDividendDate": "2026-01-14",
+      "recordDate": null,
+      "paymentDate": "2026-01-14",
+      "amountPerShare": 0.093,
+      "currency": "USD",
+      "eligibleShares": null,
+      "estimatedHoldingAmount": null,
+      "status": "paid",
+      "source": {
+        "provider": "Yahoo Finance dividend history",
+        "url": "https://finance.yahoo.com/quote/GJO/history/?filter=div"
+      },
+      "retrievedAt": "2026-09-08T23:57:55Z"
+    },
+    {
+      "id": "yahoo:GJR:2026-01-14",
+      "symbol": "GJR",
+      "name": "Synthetic Fixed-Income Securities Inc. STRATS Trust for Procter&Gamble Securities Series 2006-1",
+      "market": "us",
+      "declarationDate": null,
+      "exDividendDate": "2026-01-14",
+      "recordDate": null,
+      "paymentDate": "2026-01-14",
+      "amountPerShare": 0.093,
+      "currency": "USD",
+      "eligibleShares": null,
+      "estimatedHoldingAmount": null,
+      "status": "paid",
+      "source": {
+        "provider": "Yahoo Finance dividend history",
+        "url": "https://finance.yahoo.com/quote/GJR/history/?filter=div"
+      },
+      "retrievedAt": "2026-09-08T00:02:02Z"
+    },
+    {
       "id": "yahoo:GJS:2026-01-14",
       "symbol": "GJS",
       "name": "Goldman Sachs Group Securities STRATS Trust for Goldman Sachs Group Securities Series 2006-2",
@@ -11144,26 +11184,6 @@
       "retrievedAt": "2026-09-06T23:33:32Z"
     },
     {
-      "id": "yahoo:BPOPM:2026-01-15",
-      "symbol": "BPOPM",
-      "name": "Popular Inc. Popular Capital Trust II - 6.125% Cumulative Monthly Income Trust Preferred Securities",
-      "market": "us",
-      "declarationDate": null,
-      "exDividendDate": "2026-01-15",
-      "recordDate": null,
-      "paymentDate": "2026-01-15",
-      "amountPerShare": 0.128,
-      "currency": "USD",
-      "eligibleShares": null,
-      "estimatedHoldingAmount": null,
-      "status": "paid",
-      "source": {
-        "provider": "Yahoo Finance dividend history",
-        "url": "https://finance.yahoo.com/quote/BPOPM/history/?filter=div"
-      },
-      "retrievedAt": "2026-09-05T04:36:07Z"
-    },
-    {
       "id": "yahoo:BRKC:2026-01-15",
       "symbol": "BRKC",
       "name": "YieldMax BRK.B Option Income Strategy ETF",
@@ -11182,6 +11202,26 @@
         "url": "https://finance.yahoo.com/quote/BRKC/history/?filter=div"
       },
       "retrievedAt": "2026-12-19T01:20:55Z"
+    },
+    {
+      "id": "yahoo:BTSGU:2026-01-15",
+      "symbol": "BTSGU",
+      "name": "BrightSpring Health Services Inc. Tangible Equity Unit",
+      "market": "us",
+      "declarationDate": null,
+      "exDividendDate": "2026-01-15",
+      "recordDate": null,
+      "paymentDate": "2026-01-15",
+      "amountPerShare": 0.844,
+      "currency": "USD",
+      "eligibleShares": null,
+      "estimatedHoldingAmount": null,
+      "status": "paid",
+      "source": {
+        "provider": "Yahoo Finance dividend history",
+        "url": "https://finance.yahoo.com/quote/BTSGU/history/?filter=div"
+      },
+      "retrievedAt": "2026-09-06T23:33:32Z"
     },
     {
       "id": "yahoo:CAC:2026-01-15",
@@ -13484,6 +13524,26 @@
       "retrievedAt": "2026-09-08T23:57:55Z"
     },
     {
+      "id": "yahoo:OCCIM:2026-01-15",
+      "symbol": "OCCIM",
+      "name": "OFS Credit Company Inc. 7.875% Series F Term Preferred Stock",
+      "market": "us",
+      "declarationDate": null,
+      "exDividendDate": "2026-01-15",
+      "recordDate": null,
+      "paymentDate": "2026-01-15",
+      "amountPerShare": 0.164,
+      "currency": "USD",
+      "eligibleShares": null,
+      "estimatedHoldingAmount": null,
+      "status": "paid",
+      "source": {
+        "provider": "Yahoo Finance dividend history",
+        "url": "https://finance.yahoo.com/quote/OCCIM/history/?filter=div"
+      },
+      "retrievedAt": "2026-09-08T23:57:55Z"
+    },
+    {
       "id": "yahoo:OCCIN:2026-01-15",
       "symbol": "OCCIN",
       "name": "OFS Credit Company Inc. 5.25% Series E Term Preferred Stock Due 2026",
@@ -13582,6 +13642,26 @@
         "url": "https://finance.yahoo.com/quote/OPP/history/?filter=div"
       },
       "retrievedAt": "2026-09-08T00:02:02Z"
+    },
+    {
+      "id": "yahoo:OXSQG:2026-01-15",
+      "symbol": "OXSQG",
+      "name": "Oxford Square Capital Corp. 5.50% Notes due 2028",
+      "market": "us",
+      "declarationDate": null,
+      "exDividendDate": "2026-01-15",
+      "recordDate": null,
+      "paymentDate": "2026-01-15",
+      "amountPerShare": 0.344,
+      "currency": "USD",
+      "eligibleShares": null,
+      "estimatedHoldingAmount": null,
+      "status": "paid",
+      "source": {
+        "provider": "Yahoo Finance dividend history",
+        "url": "https://finance.yahoo.com/quote/OXSQG/history/?filter=div"
+      },
+      "retrievedAt": "2026-09-10T23:47:18Z"
     },
     {
       "id": "yahoo:OXSQH:2026-01-15",
@@ -16040,6 +16120,26 @@
       "source": {
         "provider": "Yahoo Finance dividend history",
         "url": "https://finance.yahoo.com/quote/REGCO/history/?filter=div"
+      },
+      "retrievedAt": "2026-09-09T23:52:50Z"
+    },
+    {
+      "id": "yahoo:REGCP:2026-01-16",
+      "symbol": "REGCP",
+      "name": "Regency Centers Corporation 6.25% Series A Cumulative Redeemable Preferred Stock",
+      "market": "us",
+      "declarationDate": null,
+      "exDividendDate": "2026-01-16",
+      "recordDate": null,
+      "paymentDate": "2026-01-16",
+      "amountPerShare": 0.391,
+      "currency": "USD",
+      "eligibleShares": null,
+      "estimatedHoldingAmount": null,
+      "status": "paid",
+      "source": {
+        "provider": "Yahoo Finance dividend history",
+        "url": "https://finance.yahoo.com/quote/REGCP/history/?filter=div"
       },
       "retrievedAt": "2026-09-09T23:52:50Z"
     },
@@ -33324,6 +33424,26 @@
       "retrievedAt": "2026-09-05T02:53:09Z"
     },
     {
+      "id": "yahoo:0LD4:2026-01-30",
+      "symbol": "0LD4",
+      "name": "Tanger Inc.",
+      "market": "uk",
+      "declarationDate": null,
+      "exDividendDate": "2026-01-30",
+      "recordDate": null,
+      "paymentDate": "2026-01-30",
+      "amountPerShare": 0.2925,
+      "currency": "USD",
+      "eligibleShares": null,
+      "estimatedHoldingAmount": null,
+      "status": "paid",
+      "source": {
+        "provider": "Yahoo Finance dividend history",
+        "url": "https://finance.yahoo.com/quote/0LD4.L/history/?filter=div"
+      },
+      "retrievedAt": "2026-09-05T02:53:09Z"
+    },
+    {
       "id": "yahoo:0LD9:2026-01-30",
       "symbol": "0LD9",
       "name": "Targa Resources Corp.",
@@ -34762,6 +34882,26 @@
         "url": "https://finance.yahoo.com/quote/GIAX/history/?filter=div"
       },
       "retrievedAt": "2026-12-21T01:05:20Z"
+    },
+    {
+      "id": "yahoo:GJT:2026-01-30",
+      "symbol": "GJT",
+      "name": "Synthetic Fixed-Income Securities Inc. Floating Rate Structured Repackaged Asset-Backed Trust Securities Certificates Series 2006-3",
+      "market": "us",
+      "declarationDate": null,
+      "exDividendDate": "2026-01-30",
+      "recordDate": null,
+      "paymentDate": "2026-01-30",
+      "amountPerShare": 0.093,
+      "currency": "USD",
+      "eligibleShares": null,
+      "estimatedHoldingAmount": null,
+      "status": "paid",
+      "source": {
+        "provider": "Yahoo Finance dividend history",
+        "url": "https://finance.yahoo.com/quote/GJT/history/?filter=div"
+      },
+      "retrievedAt": "2026-09-08T00:02:02Z"
     },
     {
       "id": "yahoo:GMOC:2026-01-30",
@@ -48384,6 +48524,26 @@
       "retrievedAt": "2026-12-20T00:35:16Z"
     },
     {
+      "id": "yahoo:CCEC:2026-02-03",
+      "symbol": "CCEC",
+      "name": "Capital Clean Energy Carriers Corp. Common Share",
+      "market": "us",
+      "declarationDate": null,
+      "exDividendDate": "2026-02-03",
+      "recordDate": null,
+      "paymentDate": "2026-02-03",
+      "amountPerShare": 0.15,
+      "currency": "USD",
+      "eligibleShares": null,
+      "estimatedHoldingAmount": null,
+      "status": "paid",
+      "source": {
+        "provider": "Yahoo Finance dividend history",
+        "url": "https://finance.yahoo.com/quote/CCEC/history/?filter=div"
+      },
+      "retrievedAt": "2026-09-06T23:33:32Z"
+    },
+    {
       "id": "yahoo:CLOX:2026-02-03",
       "symbol": "CLOX",
       "name": "Eldridge AAA CLO ETF",
@@ -49160,26 +49320,6 @@
       "source": {
         "provider": "Yahoo Finance dividend history",
         "url": "https://finance.yahoo.com/quote/RMME/history/?filter=div"
-      },
-      "retrievedAt": "2026-12-25T02:14:50Z"
-    },
-    {
-      "id": "yahoo:RTAI:2026-02-03",
-      "symbol": "RTAI",
-      "name": "Rareview Tax Advantaged Income ETF",
-      "market": "us",
-      "declarationDate": null,
-      "exDividendDate": "2026-02-03",
-      "recordDate": null,
-      "paymentDate": "2026-02-03",
-      "amountPerShare": 0.092,
-      "currency": "USD",
-      "eligibleShares": null,
-      "estimatedHoldingAmount": null,
-      "status": "paid",
-      "source": {
-        "provider": "Yahoo Finance dividend history",
-        "url": "https://finance.yahoo.com/quote/RTAI/history/?filter=div"
       },
       "retrievedAt": "2026-12-25T02:14:50Z"
     },
@@ -52662,6 +52802,26 @@
         "url": "https://finance.yahoo.com/quote/CZWI/history/?filter=div"
       },
       "retrievedAt": "2026-09-05T04:36:07Z"
+    },
+    {
+      "id": "yahoo:DIT:2026-02-06",
+      "symbol": "DIT",
+      "name": "AMCON Distributing Company Common Stock",
+      "market": "us",
+      "declarationDate": null,
+      "exDividendDate": "2026-02-06",
+      "recordDate": null,
+      "paymentDate": "2026-02-06",
+      "amountPerShare": 0.12,
+      "currency": "USD",
+      "eligibleShares": null,
+      "estimatedHoldingAmount": null,
+      "status": "paid",
+      "source": {
+        "provider": "Yahoo Finance dividend history",
+        "url": "https://finance.yahoo.com/quote/DIT/history/?filter=div"
+      },
+      "retrievedAt": "2026-09-08T00:02:02Z"
     },
     {
       "id": "yahoo:ET:2026-02-06",
@@ -61144,26 +61304,6 @@
       "retrievedAt": "2026-09-06T23:33:32Z"
     },
     {
-      "id": "yahoo:BPOPM:2026-02-13",
-      "symbol": "BPOPM",
-      "name": "Popular Inc. Popular Capital Trust II - 6.125% Cumulative Monthly Income Trust Preferred Securities",
-      "market": "us",
-      "declarationDate": null,
-      "exDividendDate": "2026-02-13",
-      "recordDate": null,
-      "paymentDate": "2026-02-13",
-      "amountPerShare": 0.128,
-      "currency": "USD",
-      "eligibleShares": null,
-      "estimatedHoldingAmount": null,
-      "status": "paid",
-      "source": {
-        "provider": "Yahoo Finance dividend history",
-        "url": "https://finance.yahoo.com/quote/BPOPM/history/?filter=div"
-      },
-      "retrievedAt": "2026-09-05T04:36:07Z"
-    },
-    {
       "id": "yahoo:BPRE:2026-02-13",
       "symbol": "BPRE",
       "name": "Bluerock Private Real Estate Fund Common Shares of Beneficial Interest",
@@ -61422,6 +61562,26 @@
         "url": "https://finance.yahoo.com/quote/CCL/history/?filter=div"
       },
       "retrievedAt": "2026-09-05T04:36:07Z"
+    },
+    {
+      "id": "yahoo:CCNEP:2026-02-13",
+      "symbol": "CCNEP",
+      "name": "CNB Financial Corporation Depositary Shares each representing a 1/40th ownership interest in a share of 7.125% Series A Fixed-Rate Non-Cumulative Perpetual Preferred Stock",
+      "market": "us",
+      "declarationDate": null,
+      "exDividendDate": "2026-02-13",
+      "recordDate": null,
+      "paymentDate": "2026-02-13",
+      "amountPerShare": 0.445,
+      "currency": "USD",
+      "eligibleShares": null,
+      "estimatedHoldingAmount": null,
+      "status": "paid",
+      "source": {
+        "provider": "Yahoo Finance dividend history",
+        "url": "https://finance.yahoo.com/quote/CCNEP/history/?filter=div"
+      },
+      "retrievedAt": "2026-09-06T23:33:32Z"
     },
     {
       "id": "yahoo:CEV:2026-02-13",
@@ -61700,6 +61860,26 @@
       "source": {
         "provider": "Yahoo Finance dividend history",
         "url": "https://finance.yahoo.com/quote/CNOB/history/?filter=div"
+      },
+      "retrievedAt": "2026-09-06T23:33:32Z"
+    },
+    {
+      "id": "yahoo:CNOBP:2026-02-13",
+      "symbol": "CNOBP",
+      "name": "ConnectOne Bancorp Inc. Depositary Shares each representing a 1/40th interest in a share of 5.25% Fixed-Rate Reset Non-Cumulative Perpetual Preferred Stock Series A",
+      "market": "us",
+      "declarationDate": null,
+      "exDividendDate": "2026-02-13",
+      "recordDate": null,
+      "paymentDate": "2026-02-13",
+      "amountPerShare": 0.328,
+      "currency": "USD",
+      "eligibleShares": null,
+      "estimatedHoldingAmount": null,
+      "status": "paid",
+      "source": {
+        "provider": "Yahoo Finance dividend history",
+        "url": "https://finance.yahoo.com/quote/CNOBP/history/?filter=div"
       },
       "retrievedAt": "2026-09-06T23:33:32Z"
     },
@@ -62422,6 +62602,46 @@
         "url": "https://finance.yahoo.com/quote/GIAX/history/?filter=div"
       },
       "retrievedAt": "2026-12-21T01:05:20Z"
+    },
+    {
+      "id": "yahoo:GJO:2026-02-13",
+      "symbol": "GJO",
+      "name": "Synthetic Fixed-Income Securities Inc. on behalf of STRATS(SM) Trust for Wal-Mart Stores Inc. Securities Series 2004-5",
+      "market": "us",
+      "declarationDate": null,
+      "exDividendDate": "2026-02-13",
+      "recordDate": null,
+      "paymentDate": "2026-02-13",
+      "amountPerShare": 0.092,
+      "currency": "USD",
+      "eligibleShares": null,
+      "estimatedHoldingAmount": null,
+      "status": "paid",
+      "source": {
+        "provider": "Yahoo Finance dividend history",
+        "url": "https://finance.yahoo.com/quote/GJO/history/?filter=div"
+      },
+      "retrievedAt": "2026-09-08T23:57:55Z"
+    },
+    {
+      "id": "yahoo:GJR:2026-02-13",
+      "symbol": "GJR",
+      "name": "Synthetic Fixed-Income Securities Inc. STRATS Trust for Procter&Gamble Securities Series 2006-1",
+      "market": "us",
+      "declarationDate": null,
+      "exDividendDate": "2026-02-13",
+      "recordDate": null,
+      "paymentDate": "2026-02-13",
+      "amountPerShare": 0.093,
+      "currency": "USD",
+      "eligibleShares": null,
+      "estimatedHoldingAmount": null,
+      "status": "paid",
+      "source": {
+        "provider": "Yahoo Finance dividend history",
+        "url": "https://finance.yahoo.com/quote/GJR/history/?filter=div"
+      },
+      "retrievedAt": "2026-09-08T00:02:02Z"
     },
     {
       "id": "yahoo:GJS:2026-02-13",
@@ -64124,6 +64344,26 @@
       "retrievedAt": "2026-09-08T23:57:55Z"
     },
     {
+      "id": "yahoo:OCCIM:2026-02-13",
+      "symbol": "OCCIM",
+      "name": "OFS Credit Company Inc. 7.875% Series F Term Preferred Stock",
+      "market": "us",
+      "declarationDate": null,
+      "exDividendDate": "2026-02-13",
+      "recordDate": null,
+      "paymentDate": "2026-02-13",
+      "amountPerShare": 0.164,
+      "currency": "USD",
+      "eligibleShares": null,
+      "estimatedHoldingAmount": null,
+      "status": "paid",
+      "source": {
+        "provider": "Yahoo Finance dividend history",
+        "url": "https://finance.yahoo.com/quote/OCCIM/history/?filter=div"
+      },
+      "retrievedAt": "2026-09-08T23:57:55Z"
+    },
+    {
       "id": "yahoo:OCCIN:2026-02-13",
       "symbol": "OCCIN",
       "name": "OFS Credit Company Inc. 5.25% Series E Term Preferred Stock Due 2026",
@@ -64484,6 +64724,26 @@
       "retrievedAt": "2026-09-09T23:52:50Z"
     },
     {
+      "id": "yahoo:PYT:2026-02-13",
+      "symbol": "PYT",
+      "name": "PPlus Tr GSC-2 Tr Ctf Fltg Rate",
+      "market": "us",
+      "declarationDate": null,
+      "exDividendDate": "2026-02-13",
+      "recordDate": null,
+      "paymentDate": "2026-02-13",
+      "amountPerShare": 0.317,
+      "currency": "USD",
+      "eligibleShares": null,
+      "estimatedHoldingAmount": null,
+      "status": "paid",
+      "source": {
+        "provider": "Yahoo Finance dividend history",
+        "url": "https://finance.yahoo.com/quote/PYT/history/?filter=div"
+      },
+      "retrievedAt": "2026-09-09T23:52:50Z"
+    },
+    {
       "id": "yahoo:QBY:2026-02-13",
       "symbol": "QBY",
       "name": "GraniteShares YieldBoost QBTS ETF",
@@ -64740,26 +65000,6 @@
       "source": {
         "provider": "Yahoo Finance dividend history",
         "url": "https://finance.yahoo.com/quote/RWAYI/history/?filter=div"
-      },
-      "retrievedAt": "2026-09-09T23:52:50Z"
-    },
-    {
-      "id": "yahoo:RWAYL:2026-02-13",
-      "symbol": "RWAYL",
-      "name": "Runway Growth Finance Corp. 7.50% Notes due 2027",
-      "market": "us",
-      "declarationDate": null,
-      "exDividendDate": "2026-02-13",
-      "recordDate": null,
-      "paymentDate": "2026-02-13",
-      "amountPerShare": 0.469,
-      "currency": "USD",
-      "eligibleShares": null,
-      "estimatedHoldingAmount": null,
-      "status": "paid",
-      "source": {
-        "provider": "Yahoo Finance dividend history",
-        "url": "https://finance.yahoo.com/quote/RWAYL/history/?filter=div"
       },
       "retrievedAt": "2026-09-09T23:52:50Z"
     },
@@ -72540,6 +72780,26 @@
       "source": {
         "provider": "Yahoo Finance dividend history",
         "url": "https://finance.yahoo.com/quote/0I58.L/history/?filter=div"
+      },
+      "retrievedAt": "2026-09-05T02:53:09Z"
+    },
+    {
+      "id": "yahoo:0IRN:2026-02-20",
+      "symbol": "0IRN",
+      "name": "Fortune Brands Innovations, Inc.",
+      "market": "uk",
+      "declarationDate": null,
+      "exDividendDate": "2026-02-20",
+      "recordDate": null,
+      "paymentDate": "2026-02-20",
+      "amountPerShare": 0.26,
+      "currency": "USD",
+      "eligibleShares": null,
+      "estimatedHoldingAmount": null,
+      "status": "paid",
+      "source": {
+        "provider": "Yahoo Finance dividend history",
+        "url": "https://finance.yahoo.com/quote/0IRN.L/history/?filter=div"
       },
       "retrievedAt": "2026-09-05T02:53:09Z"
     },
@@ -89924,6 +90184,26 @@
       "retrievedAt": "2026-12-21T01:05:20Z"
     },
     {
+      "id": "yahoo:GJT:2026-02-27",
+      "symbol": "GJT",
+      "name": "Synthetic Fixed-Income Securities Inc. Floating Rate Structured Repackaged Asset-Backed Trust Securities Certificates Series 2006-3",
+      "market": "us",
+      "declarationDate": null,
+      "exDividendDate": "2026-02-27",
+      "recordDate": null,
+      "paymentDate": "2026-02-27",
+      "amountPerShare": 0.093,
+      "currency": "USD",
+      "eligibleShares": null,
+      "estimatedHoldingAmount": null,
+      "status": "paid",
+      "source": {
+        "provider": "Yahoo Finance dividend history",
+        "url": "https://finance.yahoo.com/quote/GJT/history/?filter=div"
+      },
+      "retrievedAt": "2026-09-08T00:02:02Z"
+    },
+    {
       "id": "yahoo:GLW:2026-02-27",
       "symbol": "GLW",
       "name": "Corning Incorporated Common Stock",
@@ -91180,6 +91460,26 @@
       "source": {
         "provider": "Yahoo Finance dividend history",
         "url": "https://finance.yahoo.com/quote/NEE/history/?filter=div"
+      },
+      "retrievedAt": "2026-09-08T23:57:55Z"
+    },
+    {
+      "id": "yahoo:NEWTG:2026-02-27",
+      "symbol": "NEWTG",
+      "name": "NewtekOne Inc. 8.50% Fixed Rate Senior Notes due 2029",
+      "market": "us",
+      "declarationDate": null,
+      "exDividendDate": "2026-02-27",
+      "recordDate": null,
+      "paymentDate": "2026-02-27",
+      "amountPerShare": 0.531,
+      "currency": "USD",
+      "eligibleShares": null,
+      "estimatedHoldingAmount": null,
+      "status": "paid",
+      "source": {
+        "provider": "Yahoo Finance dividend history",
+        "url": "https://finance.yahoo.com/quote/NEWTG/history/?filter=div"
       },
       "retrievedAt": "2026-09-08T23:57:55Z"
     },
@@ -106424,26 +106724,6 @@
       "retrievedAt": "2026-12-25T02:14:50Z"
     },
     {
-      "id": "yahoo:RTAI:2026-03-03",
-      "symbol": "RTAI",
-      "name": "Rareview Tax Advantaged Income ETF",
-      "market": "us",
-      "declarationDate": null,
-      "exDividendDate": "2026-03-03",
-      "recordDate": null,
-      "paymentDate": "2026-03-03",
-      "amountPerShare": 0.085,
-      "currency": "USD",
-      "eligibleShares": null,
-      "estimatedHoldingAmount": null,
-      "status": "paid",
-      "source": {
-        "provider": "Yahoo Finance dividend history",
-        "url": "https://finance.yahoo.com/quote/RTAI/history/?filter=div"
-      },
-      "retrievedAt": "2026-12-25T02:14:50Z"
-    },
-    {
       "id": "yahoo:RTRE:2026-03-03",
       "symbol": "RTRE",
       "name": "Rareview Total Return Bond ETF",
@@ -106744,6 +107024,26 @@
       "retrievedAt": "2026-11-25T04:50:30Z"
     },
     {
+      "id": "yahoo:0HJH:2026-03-04",
+      "symbol": "0HJH",
+      "name": "Autoliv Inc.",
+      "market": "uk",
+      "declarationDate": null,
+      "exDividendDate": "2026-03-04",
+      "recordDate": null,
+      "paymentDate": "2026-03-04",
+      "amountPerShare": 0.87,
+      "currency": "USD",
+      "eligibleShares": null,
+      "estimatedHoldingAmount": null,
+      "status": "paid",
+      "source": {
+        "provider": "Yahoo Finance dividend history",
+        "url": "https://finance.yahoo.com/quote/0HJH.L/history/?filter=div"
+      },
+      "retrievedAt": "2026-09-05T02:53:09Z"
+    },
+    {
       "id": "yahoo:0HJR:2026-03-04",
       "symbol": "0HJR",
       "name": "Avery Dennison Corporation",
@@ -106800,6 +107100,26 @@
       "source": {
         "provider": "Yahoo Finance dividend history",
         "url": "https://finance.yahoo.com/quote/0JT5.L/history/?filter=div"
+      },
+      "retrievedAt": "2026-09-05T02:53:09Z"
+    },
+    {
+      "id": "yahoo:0KEC:2026-03-04",
+      "symbol": "0KEC",
+      "name": "PJT Partners, Inc. Class A",
+      "market": "uk",
+      "declarationDate": null,
+      "exDividendDate": "2026-03-04",
+      "recordDate": null,
+      "paymentDate": "2026-03-04",
+      "amountPerShare": 0.25,
+      "currency": "USD",
+      "eligibleShares": null,
+      "estimatedHoldingAmount": null,
+      "status": "paid",
+      "source": {
+        "provider": "Yahoo Finance dividend history",
+        "url": "https://finance.yahoo.com/quote/0KEC.L/history/?filter=div"
       },
       "retrievedAt": "2026-09-05T02:53:09Z"
     },
@@ -118004,6 +118324,26 @@
       "retrievedAt": "2026-09-05T04:36:07Z"
     },
     {
+      "id": "yahoo:80388.HK:2026-03-11",
+      "symbol": "80388.HK",
+      "name": "Hong Kong Exchanges & Clearing Ltd.",
+      "market": "hk",
+      "declarationDate": null,
+      "exDividendDate": "2026-03-11",
+      "recordDate": null,
+      "paymentDate": "2026-03-11",
+      "amountPerShare": 5.729965,
+      "currency": "CNY",
+      "eligibleShares": null,
+      "estimatedHoldingAmount": null,
+      "status": "paid",
+      "source": {
+        "provider": "Yahoo Finance dividend history",
+        "url": "https://finance.yahoo.com/quote/80388.HK/history/?filter=div"
+      },
+      "retrievedAt": "2026-09-05T23:39:55Z"
+    },
+    {
       "id": "yahoo:AMZP:2026-03-11",
       "symbol": "AMZP",
       "name": "Kurv Yield Premium Strategy Amazon (AMZN) ETF",
@@ -118762,6 +119102,26 @@
         "url": "https://finance.yahoo.com/quote/QLDY/history/?filter=div"
       },
       "retrievedAt": "2026-12-24T02:24:55Z"
+    },
+    {
+      "id": "yahoo:RAND:2026-03-11",
+      "symbol": "RAND",
+      "name": "Rand Capital Corporation Common Stock",
+      "market": "us",
+      "declarationDate": null,
+      "exDividendDate": "2026-03-11",
+      "recordDate": null,
+      "paymentDate": "2026-03-11",
+      "amountPerShare": 0.29,
+      "currency": "USD",
+      "eligibleShares": null,
+      "estimatedHoldingAmount": null,
+      "status": "paid",
+      "source": {
+        "provider": "Yahoo Finance dividend history",
+        "url": "https://finance.yahoo.com/quote/RAND/history/?filter=div"
+      },
+      "retrievedAt": "2026-09-09T23:52:50Z"
     },
     {
       "id": "yahoo:RDTY:2026-03-11",
@@ -122744,6 +123104,26 @@
       "retrievedAt": "2026-09-05T04:36:07Z"
     },
     {
+      "id": "yahoo:0U95:2026-03-13",
+      "symbol": "0U95",
+      "name": "Essent Group Ltd.",
+      "market": "uk",
+      "declarationDate": null,
+      "exDividendDate": "2026-03-13",
+      "recordDate": null,
+      "paymentDate": "2026-03-13",
+      "amountPerShare": 0.35,
+      "currency": "USD",
+      "eligibleShares": null,
+      "estimatedHoldingAmount": null,
+      "status": "paid",
+      "source": {
+        "provider": "Yahoo Finance dividend history",
+        "url": "https://finance.yahoo.com/quote/0U95.L/history/?filter=div"
+      },
+      "retrievedAt": "2026-09-08T23:57:55Z"
+    },
+    {
       "id": "yahoo:0U96:2026-03-13",
       "symbol": "0U96",
       "name": "Everest Group, Ltd.",
@@ -123562,26 +123942,6 @@
         "url": "https://finance.yahoo.com/quote/BOE/history/?filter=div"
       },
       "retrievedAt": "2026-09-06T23:33:32Z"
-    },
-    {
-      "id": "yahoo:BPOPM:2026-03-13",
-      "symbol": "BPOPM",
-      "name": "Popular Inc. Popular Capital Trust II - 6.125% Cumulative Monthly Income Trust Preferred Securities",
-      "market": "us",
-      "declarationDate": null,
-      "exDividendDate": "2026-03-13",
-      "recordDate": null,
-      "paymentDate": "2026-03-13",
-      "amountPerShare": 0.128,
-      "currency": "USD",
-      "eligibleShares": null,
-      "estimatedHoldingAmount": null,
-      "status": "paid",
-      "source": {
-        "provider": "Yahoo Finance dividend history",
-        "url": "https://finance.yahoo.com/quote/BPOPM/history/?filter=div"
-      },
-      "retrievedAt": "2026-09-05T04:36:07Z"
     },
     {
       "id": "yahoo:BST:2026-03-13",
@@ -124864,6 +125224,26 @@
       "retrievedAt": "2026-09-08T00:02:02Z"
     },
     {
+      "id": "yahoo:GECCG:2026-03-13",
+      "symbol": "GECCG",
+      "name": "Great Elm Capital Corp. 7.75% Notes Due 2030",
+      "market": "us",
+      "declarationDate": null,
+      "exDividendDate": "2026-03-13",
+      "recordDate": null,
+      "paymentDate": "2026-03-13",
+      "amountPerShare": 0.484,
+      "currency": "USD",
+      "eligibleShares": null,
+      "estimatedHoldingAmount": null,
+      "status": "paid",
+      "source": {
+        "provider": "Yahoo Finance dividend history",
+        "url": "https://finance.yahoo.com/quote/GECCG/history/?filter=div"
+      },
+      "retrievedAt": "2026-09-08T00:02:02Z"
+    },
+    {
       "id": "yahoo:GECCH:2026-03-13",
       "symbol": "GECCH",
       "name": "Great Elm Capital Corp. 8.125% Notes Due 2029",
@@ -124902,6 +125282,26 @@
         "url": "https://finance.yahoo.com/quote/GECCI/history/?filter=div"
       },
       "retrievedAt": "2026-09-08T00:02:02Z"
+    },
+    {
+      "id": "yahoo:GEGGL:2026-03-13",
+      "symbol": "GEGGL",
+      "name": "Great Elm Group Inc.  7.25% Notes due 2027",
+      "market": "us",
+      "declarationDate": null,
+      "exDividendDate": "2026-03-13",
+      "recordDate": null,
+      "paymentDate": "2026-03-13",
+      "amountPerShare": 0.453,
+      "currency": "USD",
+      "eligibleShares": null,
+      "estimatedHoldingAmount": null,
+      "status": "paid",
+      "source": {
+        "provider": "Yahoo Finance dividend history",
+        "url": "https://finance.yahoo.com/quote/GEGGL/history/?filter=div"
+      },
+      "retrievedAt": "2026-09-08T23:57:55Z"
     },
     {
       "id": "yahoo:GFI:2026-03-13",
@@ -124960,6 +125360,46 @@
       "source": {
         "provider": "Yahoo Finance dividend history",
         "url": "https://finance.yahoo.com/quote/GILD/history/?filter=div"
+      },
+      "retrievedAt": "2026-09-08T00:02:02Z"
+    },
+    {
+      "id": "yahoo:GJO:2026-03-13",
+      "symbol": "GJO",
+      "name": "Synthetic Fixed-Income Securities Inc. on behalf of STRATS(SM) Trust for Wal-Mart Stores Inc. Securities Series 2004-5",
+      "market": "us",
+      "declarationDate": null,
+      "exDividendDate": "2026-03-13",
+      "recordDate": null,
+      "paymentDate": "2026-03-13",
+      "amountPerShare": 0.092,
+      "currency": "USD",
+      "eligibleShares": null,
+      "estimatedHoldingAmount": null,
+      "status": "paid",
+      "source": {
+        "provider": "Yahoo Finance dividend history",
+        "url": "https://finance.yahoo.com/quote/GJO/history/?filter=div"
+      },
+      "retrievedAt": "2026-09-08T23:57:55Z"
+    },
+    {
+      "id": "yahoo:GJR:2026-03-13",
+      "symbol": "GJR",
+      "name": "Synthetic Fixed-Income Securities Inc. STRATS Trust for Procter&Gamble Securities Series 2006-1",
+      "market": "us",
+      "declarationDate": null,
+      "exDividendDate": "2026-03-13",
+      "recordDate": null,
+      "paymentDate": "2026-03-13",
+      "amountPerShare": 0.084,
+      "currency": "USD",
+      "eligibleShares": null,
+      "estimatedHoldingAmount": null,
+      "status": "paid",
+      "source": {
+        "provider": "Yahoo Finance dividend history",
+        "url": "https://finance.yahoo.com/quote/GJR/history/?filter=div"
       },
       "retrievedAt": "2026-09-08T00:02:02Z"
     },
@@ -126920,6 +127360,26 @@
       "source": {
         "provider": "Yahoo Finance dividend history",
         "url": "https://finance.yahoo.com/quote/OXLCI/history/?filter=div"
+      },
+      "retrievedAt": "2026-09-05T04:36:07Z"
+    },
+    {
+      "id": "yahoo:OXLCL:2026-03-13",
+      "symbol": "OXLCL",
+      "name": "Oxford Lane Capital Corp. 6.75% Notes due 2031",
+      "market": "us",
+      "declarationDate": null,
+      "exDividendDate": "2026-03-13",
+      "recordDate": null,
+      "paymentDate": "2026-03-13",
+      "amountPerShare": 0.422,
+      "currency": "USD",
+      "eligibleShares": null,
+      "estimatedHoldingAmount": null,
+      "status": "paid",
+      "source": {
+        "provider": "Yahoo Finance dividend history",
+        "url": "https://finance.yahoo.com/quote/OXLCL/history/?filter=div"
       },
       "retrievedAt": "2026-09-05T04:36:07Z"
     },
@@ -131040,6 +131500,26 @@
       "source": {
         "provider": "Yahoo Finance dividend history",
         "url": "https://finance.yahoo.com/quote/OCCI/history/?filter=div"
+      },
+      "retrievedAt": "2026-09-08T23:57:55Z"
+    },
+    {
+      "id": "yahoo:OCCIM:2026-03-16",
+      "symbol": "OCCIM",
+      "name": "OFS Credit Company Inc. 7.875% Series F Term Preferred Stock",
+      "market": "us",
+      "declarationDate": null,
+      "exDividendDate": "2026-03-16",
+      "recordDate": null,
+      "paymentDate": "2026-03-16",
+      "amountPerShare": 0.164,
+      "currency": "USD",
+      "eligibleShares": null,
+      "estimatedHoldingAmount": null,
+      "status": "paid",
+      "source": {
+        "provider": "Yahoo Finance dividend history",
+        "url": "https://finance.yahoo.com/quote/OCCIM/history/?filter=div"
       },
       "retrievedAt": "2026-09-08T23:57:55Z"
     },
@@ -140544,6 +141024,26 @@
       "retrievedAt": "2026-09-08T00:02:02Z"
     },
     {
+      "id": "yahoo:0YTR:2026-03-20",
+      "symbol": "0YTR",
+      "name": "Wyndham Hotels & Resorts, Inc.",
+      "market": "uk",
+      "declarationDate": null,
+      "exDividendDate": "2026-03-20",
+      "recordDate": null,
+      "paymentDate": "2026-03-20",
+      "amountPerShare": 0.43,
+      "currency": "USD",
+      "eligibleShares": null,
+      "estimatedHoldingAmount": null,
+      "status": "paid",
+      "source": {
+        "provider": "Yahoo Finance dividend history",
+        "url": "https://finance.yahoo.com/quote/0YTR.L/history/?filter=div"
+      },
+      "retrievedAt": "2026-09-05T04:36:07Z"
+    },
+    {
       "id": "yahoo:ACCO:2026-03-20",
       "symbol": "ACCO",
       "name": "Acco Brands Corporation Common Stock",
@@ -142362,6 +142862,26 @@
         "url": "https://finance.yahoo.com/quote/GARA/history/?filter=div"
       },
       "retrievedAt": "2026-12-21T01:05:20Z"
+    },
+    {
+      "id": "yahoo:GBLI:2026-03-20",
+      "symbol": "GBLI",
+      "name": "Global Indemnity Group LLC Class A Common Stock",
+      "market": "us",
+      "declarationDate": null,
+      "exDividendDate": "2026-03-20",
+      "recordDate": null,
+      "paymentDate": "2026-03-20",
+      "amountPerShare": 0.35,
+      "currency": "USD",
+      "eligibleShares": null,
+      "estimatedHoldingAmount": null,
+      "status": "paid",
+      "source": {
+        "provider": "Yahoo Finance dividend history",
+        "url": "https://finance.yahoo.com/quote/GBLI/history/?filter=div"
+      },
+      "retrievedAt": "2026-09-08T00:02:02Z"
     },
     {
       "id": "yahoo:GIAX:2026-03-20",
@@ -155122,6 +155642,26 @@
         "url": "https://finance.yahoo.com/quote/NAIL/history/?filter=div"
       },
       "retrievedAt": "2026-12-23T02:08:34Z"
+    },
+    {
+      "id": "yahoo:NEN:2026-03-24",
+      "symbol": "NEN",
+      "name": "New England Realty Associates Limited Partnership Class A Depositary Receipts Evidencing Units of Limited Partnership",
+      "market": "us",
+      "declarationDate": null,
+      "exDividendDate": "2026-03-24",
+      "recordDate": null,
+      "paymentDate": "2026-03-24",
+      "amountPerShare": 0.4,
+      "currency": "USD",
+      "eligibleShares": null,
+      "estimatedHoldingAmount": null,
+      "status": "paid",
+      "source": {
+        "provider": "Yahoo Finance dividend history",
+        "url": "https://finance.yahoo.com/quote/NEN/history/?filter=div"
+      },
+      "retrievedAt": "2026-09-08T23:57:55Z"
     },
     {
       "id": "yahoo:NEWT:2026-03-24",
@@ -180084,6 +180624,26 @@
       "retrievedAt": "2026-09-06T23:33:32Z"
     },
     {
+      "id": "yahoo:BANFP:2026-03-31",
+      "symbol": "BANFP",
+      "name": "BancFirst Corporation - BFC Capital Trust II Cumulative Trust Preferred Securities",
+      "market": "us",
+      "declarationDate": null,
+      "exDividendDate": "2026-03-31",
+      "recordDate": null,
+      "paymentDate": "2026-03-31",
+      "amountPerShare": 0.45,
+      "currency": "USD",
+      "eligibleShares": null,
+      "estimatedHoldingAmount": null,
+      "status": "paid",
+      "source": {
+        "provider": "Yahoo Finance dividend history",
+        "url": "https://finance.yahoo.com/quote/BANFP/history/?filter=div"
+      },
+      "retrievedAt": "2026-09-08T23:57:55Z"
+    },
+    {
       "id": "yahoo:BDIV:2026-03-31",
       "symbol": "BDIV",
       "name": "AAM Brentview Dividend Growth ETF",
@@ -181822,6 +182382,26 @@
         "url": "https://finance.yahoo.com/quote/GHI/history/?filter=div"
       },
       "retrievedAt": "2026-09-05T23:39:55Z"
+    },
+    {
+      "id": "yahoo:GJT:2026-03-31",
+      "symbol": "GJT",
+      "name": "Synthetic Fixed-Income Securities Inc. Floating Rate Structured Repackaged Asset-Backed Trust Securities Certificates Series 2006-3",
+      "market": "us",
+      "declarationDate": null,
+      "exDividendDate": "2026-03-31",
+      "recordDate": null,
+      "paymentDate": "2026-03-31",
+      "amountPerShare": 0.093,
+      "currency": "USD",
+      "eligibleShares": null,
+      "estimatedHoldingAmount": null,
+      "status": "paid",
+      "source": {
+        "provider": "Yahoo Finance dividend history",
+        "url": "https://finance.yahoo.com/quote/GJT/history/?filter=div"
+      },
+      "retrievedAt": "2026-09-08T00:02:02Z"
     },
     {
       "id": "yahoo:GMOC:2026-03-31",
@@ -198304,6 +198884,26 @@
       "retrievedAt": "2026-09-08T23:57:55Z"
     },
     {
+      "id": "yahoo:0LSO:2026-04-02",
+      "symbol": "0LSO",
+      "name": "Wabash National Corporation",
+      "market": "uk",
+      "declarationDate": null,
+      "exDividendDate": "2026-04-02",
+      "recordDate": null,
+      "paymentDate": "2026-04-02",
+      "amountPerShare": 0.08,
+      "currency": "USD",
+      "eligibleShares": null,
+      "estimatedHoldingAmount": null,
+      "status": "paid",
+      "source": {
+        "provider": "Yahoo Finance dividend history",
+        "url": "https://finance.yahoo.com/quote/0LSO.L/history/?filter=div"
+      },
+      "retrievedAt": "2026-09-05T02:53:09Z"
+    },
+    {
       "id": "yahoo:0QF8:2026-04-02",
       "symbol": "0QF8",
       "name": "Aktia Bank Plc Class A",
@@ -198320,26 +198920,6 @@
       "source": {
         "provider": "Yahoo Finance dividend history",
         "url": "https://finance.yahoo.com/quote/0QF8.L/history/?filter=div"
-      },
-      "retrievedAt": "2026-09-05T04:36:07Z"
-    },
-    {
-      "id": "yahoo:0R6M:2026-04-02",
-      "symbol": "0R6M",
-      "name": "Intershop Holding AG",
-      "market": "uk",
-      "declarationDate": null,
-      "exDividendDate": "2026-04-02",
-      "recordDate": null,
-      "paymentDate": "2026-04-02",
-      "amountPerShare": 6.0,
-      "currency": "CHF",
-      "eligibleShares": null,
-      "estimatedHoldingAmount": null,
-      "status": "paid",
-      "source": {
-        "provider": "Yahoo Finance dividend history",
-        "url": "https://finance.yahoo.com/quote/0R6M.L/history/?filter=div"
       },
       "retrievedAt": "2026-09-05T04:36:07Z"
     },
@@ -201004,26 +201584,6 @@
       "retrievedAt": "2026-09-09T23:52:50Z"
     },
     {
-      "id": "yahoo:RTAI:2026-04-02",
-      "symbol": "RTAI",
-      "name": "Rareview Tax Advantaged Income ETF",
-      "market": "us",
-      "declarationDate": null,
-      "exDividendDate": "2026-04-02",
-      "recordDate": null,
-      "paymentDate": "2026-04-02",
-      "amountPerShare": 0.083,
-      "currency": "USD",
-      "eligibleShares": null,
-      "estimatedHoldingAmount": null,
-      "status": "paid",
-      "source": {
-        "provider": "Yahoo Finance dividend history",
-        "url": "https://finance.yahoo.com/quote/RTAI/history/?filter=div"
-      },
-      "retrievedAt": "2026-12-25T02:14:50Z"
-    },
-    {
       "id": "yahoo:RTRE:2026-04-02",
       "symbol": "RTRE",
       "name": "Rareview Total Return Bond ETF",
@@ -202900,6 +203460,26 @@
       "source": {
         "provider": "Yahoo Finance dividend history",
         "url": "https://finance.yahoo.com/quote/0QO8.L/history/?filter=div"
+      },
+      "retrievedAt": "2026-09-05T04:36:07Z"
+    },
+    {
+      "id": "yahoo:0R8X:2026-04-07",
+      "symbol": "0R8X",
+      "name": "PLAZZA AG Class A",
+      "market": "uk",
+      "declarationDate": null,
+      "exDividendDate": "2026-04-07",
+      "recordDate": null,
+      "paymentDate": "2026-04-07",
+      "amountPerShare": 10.0,
+      "currency": "CHF",
+      "eligibleShares": null,
+      "estimatedHoldingAmount": null,
+      "status": "paid",
+      "source": {
+        "provider": "Yahoo Finance dividend history",
+        "url": "https://finance.yahoo.com/quote/0R8X.L/history/?filter=div"
       },
       "retrievedAt": "2026-09-05T04:36:07Z"
     },
@@ -208944,6 +209524,26 @@
       "retrievedAt": "2026-09-05T04:36:07Z"
     },
     {
+      "id": "yahoo:0N2C:2026-04-13",
+      "symbol": "0N2C",
+      "name": "Wereldhave Belgium SCA",
+      "market": "uk",
+      "declarationDate": null,
+      "exDividendDate": "2026-04-13",
+      "recordDate": null,
+      "paymentDate": "2026-04-13",
+      "amountPerShare": 2.905,
+      "currency": "EUR",
+      "eligibleShares": null,
+      "estimatedHoldingAmount": null,
+      "status": "paid",
+      "source": {
+        "provider": "Yahoo Finance dividend history",
+        "url": "https://finance.yahoo.com/quote/0N2C.L/history/?filter=div"
+      },
+      "retrievedAt": "2026-09-05T04:36:07Z"
+    },
+    {
       "id": "yahoo:0QM5:2026-04-13",
       "symbol": "0QM5",
       "name": "Emmi AG",
@@ -210884,6 +211484,46 @@
       "retrievedAt": "2026-12-21T01:05:20Z"
     },
     {
+      "id": "yahoo:GJO:2026-04-14",
+      "symbol": "GJO",
+      "name": "Synthetic Fixed-Income Securities Inc. on behalf of STRATS(SM) Trust for Wal-Mart Stores Inc. Securities Series 2004-5",
+      "market": "us",
+      "declarationDate": null,
+      "exDividendDate": "2026-04-14",
+      "recordDate": null,
+      "paymentDate": "2026-04-14",
+      "amountPerShare": 0.092,
+      "currency": "USD",
+      "eligibleShares": null,
+      "estimatedHoldingAmount": null,
+      "status": "paid",
+      "source": {
+        "provider": "Yahoo Finance dividend history",
+        "url": "https://finance.yahoo.com/quote/GJO/history/?filter=div"
+      },
+      "retrievedAt": "2026-09-08T23:57:55Z"
+    },
+    {
+      "id": "yahoo:GJR:2026-04-14",
+      "symbol": "GJR",
+      "name": "Synthetic Fixed-Income Securities Inc. STRATS Trust for Procter&Gamble Securities Series 2006-1",
+      "market": "us",
+      "declarationDate": null,
+      "exDividendDate": "2026-04-14",
+      "recordDate": null,
+      "paymentDate": "2026-04-14",
+      "amountPerShare": 0.094,
+      "currency": "USD",
+      "eligibleShares": null,
+      "estimatedHoldingAmount": null,
+      "status": "paid",
+      "source": {
+        "provider": "Yahoo Finance dividend history",
+        "url": "https://finance.yahoo.com/quote/GJR/history/?filter=div"
+      },
+      "retrievedAt": "2026-09-08T00:02:02Z"
+    },
+    {
       "id": "yahoo:GJS:2026-04-14",
       "symbol": "GJS",
       "name": "Goldman Sachs Group Securities STRATS Trust for Goldman Sachs Group Securities Series 2006-2",
@@ -212624,26 +213264,6 @@
       "retrievedAt": "2026-09-06T23:33:32Z"
     },
     {
-      "id": "yahoo:BPOPM:2026-04-15",
-      "symbol": "BPOPM",
-      "name": "Popular Inc. Popular Capital Trust II - 6.125% Cumulative Monthly Income Trust Preferred Securities",
-      "market": "us",
-      "declarationDate": null,
-      "exDividendDate": "2026-04-15",
-      "recordDate": null,
-      "paymentDate": "2026-04-15",
-      "amountPerShare": 0.128,
-      "currency": "USD",
-      "eligibleShares": null,
-      "estimatedHoldingAmount": null,
-      "status": "paid",
-      "source": {
-        "provider": "Yahoo Finance dividend history",
-        "url": "https://finance.yahoo.com/quote/BPOPM/history/?filter=div"
-      },
-      "retrievedAt": "2026-09-05T04:36:07Z"
-    },
-    {
       "id": "yahoo:BPRE:2026-04-15",
       "symbol": "BPRE",
       "name": "Bluerock Private Real Estate Fund Common Shares of Beneficial Interest",
@@ -212700,6 +213320,26 @@
       "source": {
         "provider": "Yahoo Finance dividend history",
         "url": "https://finance.yahoo.com/quote/BSTZ/history/?filter=div"
+      },
+      "retrievedAt": "2026-09-06T23:33:32Z"
+    },
+    {
+      "id": "yahoo:BTSGU:2026-04-15",
+      "symbol": "BTSGU",
+      "name": "BrightSpring Health Services Inc. Tangible Equity Unit",
+      "market": "us",
+      "declarationDate": null,
+      "exDividendDate": "2026-04-15",
+      "recordDate": null,
+      "paymentDate": "2026-04-15",
+      "amountPerShare": 0.844,
+      "currency": "USD",
+      "eligibleShares": null,
+      "estimatedHoldingAmount": null,
+      "status": "paid",
+      "source": {
+        "provider": "Yahoo Finance dividend history",
+        "url": "https://finance.yahoo.com/quote/BTSGU/history/?filter=div"
       },
       "retrievedAt": "2026-09-06T23:33:32Z"
     },
@@ -214964,6 +215604,26 @@
       "retrievedAt": "2026-09-08T23:57:55Z"
     },
     {
+      "id": "yahoo:OCCIM:2026-04-15",
+      "symbol": "OCCIM",
+      "name": "OFS Credit Company Inc. 7.875% Series F Term Preferred Stock",
+      "market": "us",
+      "declarationDate": null,
+      "exDividendDate": "2026-04-15",
+      "recordDate": null,
+      "paymentDate": "2026-04-15",
+      "amountPerShare": 0.164,
+      "currency": "USD",
+      "eligibleShares": null,
+      "estimatedHoldingAmount": null,
+      "status": "paid",
+      "source": {
+        "provider": "Yahoo Finance dividend history",
+        "url": "https://finance.yahoo.com/quote/OCCIM/history/?filter=div"
+      },
+      "retrievedAt": "2026-09-08T23:57:55Z"
+    },
+    {
       "id": "yahoo:OCCIN:2026-04-15",
       "symbol": "OCCIN",
       "name": "OFS Credit Company Inc. 5.25% Series E Term Preferred Stock Due 2026",
@@ -215022,6 +215682,26 @@
         "url": "https://finance.yahoo.com/quote/OPP/history/?filter=div"
       },
       "retrievedAt": "2026-09-08T00:02:02Z"
+    },
+    {
+      "id": "yahoo:OXSQG:2026-04-15",
+      "symbol": "OXSQG",
+      "name": "Oxford Square Capital Corp. 5.50% Notes due 2028",
+      "market": "us",
+      "declarationDate": null,
+      "exDividendDate": "2026-04-15",
+      "recordDate": null,
+      "paymentDate": "2026-04-15",
+      "amountPerShare": 0.344,
+      "currency": "USD",
+      "eligibleShares": null,
+      "estimatedHoldingAmount": null,
+      "status": "paid",
+      "source": {
+        "provider": "Yahoo Finance dividend history",
+        "url": "https://finance.yahoo.com/quote/OXSQG/history/?filter=div"
+      },
+      "retrievedAt": "2026-09-10T23:47:18Z"
     },
     {
       "id": "yahoo:OXSQH:2026-04-15",
@@ -215220,6 +215900,26 @@
       "source": {
         "provider": "Yahoo Finance dividend history",
         "url": "https://finance.yahoo.com/quote/REGCO/history/?filter=div"
+      },
+      "retrievedAt": "2026-09-09T23:52:50Z"
+    },
+    {
+      "id": "yahoo:REGCP:2026-04-15",
+      "symbol": "REGCP",
+      "name": "Regency Centers Corporation 6.25% Series A Cumulative Redeemable Preferred Stock",
+      "market": "us",
+      "declarationDate": null,
+      "exDividendDate": "2026-04-15",
+      "recordDate": null,
+      "paymentDate": "2026-04-15",
+      "amountPerShare": 0.391,
+      "currency": "USD",
+      "eligibleShares": null,
+      "estimatedHoldingAmount": null,
+      "status": "paid",
+      "source": {
+        "provider": "Yahoo Finance dividend history",
+        "url": "https://finance.yahoo.com/quote/REGCP/history/?filter=div"
       },
       "retrievedAt": "2026-09-09T23:52:50Z"
     },
@@ -219960,6 +220660,26 @@
       "source": {
         "provider": "Yahoo Finance dividend history",
         "url": "https://finance.yahoo.com/quote/0P59.L/history/?filter=div"
+      },
+      "retrievedAt": "2026-09-05T04:36:07Z"
+    },
+    {
+      "id": "yahoo:0QKN:2026-04-20",
+      "symbol": "0QKN",
+      "name": "Chocoladefabriken Lindt & Spruengli AG",
+      "market": "uk",
+      "declarationDate": null,
+      "exDividendDate": "2026-04-20",
+      "recordDate": null,
+      "paymentDate": "2026-04-20",
+      "amountPerShare": 1800.0,
+      "currency": "CHF",
+      "eligibleShares": null,
+      "estimatedHoldingAmount": null,
+      "status": "paid",
+      "source": {
+        "provider": "Yahoo Finance dividend history",
+        "url": "https://finance.yahoo.com/quote/0QKN.L/history/?filter=div"
       },
       "retrievedAt": "2026-09-05T04:36:07Z"
     },
@@ -225004,6 +225724,26 @@
       "retrievedAt": "2026-12-21T01:05:20Z"
     },
     {
+      "id": "yahoo:HTLM:2026-04-22",
+      "symbol": "HTLM",
+      "name": "HomesToLife Ltd Ordinary Shares",
+      "market": "us",
+      "declarationDate": null,
+      "exDividendDate": "2026-04-22",
+      "recordDate": null,
+      "paymentDate": "2026-04-22",
+      "amountPerShare": 0.065,
+      "currency": "USD",
+      "eligibleShares": null,
+      "estimatedHoldingAmount": null,
+      "status": "paid",
+      "source": {
+        "provider": "Yahoo Finance dividend history",
+        "url": "https://finance.yahoo.com/quote/HTLM/history/?filter=div"
+      },
+      "retrievedAt": "2026-09-08T00:02:02Z"
+    },
+    {
       "id": "yahoo:IAUI:2026-04-22",
       "symbol": "IAUI",
       "name": "NEOS Gold High Income ETF",
@@ -225580,6 +226320,26 @@
       "source": {
         "provider": "Yahoo Finance dividend history",
         "url": "https://finance.yahoo.com/quote/SND/history/?filter=div"
+      },
+      "retrievedAt": "2026-09-09T23:52:50Z"
+    },
+    {
+      "id": "yahoo:SOGP:2026-04-22",
+      "symbol": "SOGP",
+      "name": "Sound Group Inc. American Depositary Shares",
+      "market": "us",
+      "declarationDate": null,
+      "exDividendDate": "2026-04-22",
+      "recordDate": null,
+      "paymentDate": "2026-04-22",
+      "amountPerShare": 1.2,
+      "currency": "USD",
+      "eligibleShares": null,
+      "estimatedHoldingAmount": null,
+      "status": "paid",
+      "source": {
+        "provider": "Yahoo Finance dividend history",
+        "url": "https://finance.yahoo.com/quote/SOGP/history/?filter=div"
       },
       "retrievedAt": "2026-09-09T23:52:50Z"
     },
@@ -230580,6 +231340,26 @@
       "source": {
         "provider": "Yahoo Finance dividend history",
         "url": "https://finance.yahoo.com/quote/0R4P.L/history/?filter=div"
+      },
+      "retrievedAt": "2026-09-05T04:36:07Z"
+    },
+    {
+      "id": "yahoo:0R4W:2026-04-27",
+      "symbol": "0R4W",
+      "name": "Multitude AG",
+      "market": "uk",
+      "declarationDate": null,
+      "exDividendDate": "2026-04-27",
+      "recordDate": null,
+      "paymentDate": "2026-04-27",
+      "amountPerShare": 0.55,
+      "currency": "EUR",
+      "eligibleShares": null,
+      "estimatedHoldingAmount": null,
+      "status": "paid",
+      "source": {
+        "provider": "Yahoo Finance dividend history",
+        "url": "https://finance.yahoo.com/quote/0R4W.L/history/?filter=div"
       },
       "retrievedAt": "2026-09-05T04:36:07Z"
     },
@@ -237824,6 +238604,26 @@
       "retrievedAt": "2026-09-05T02:53:09Z"
     },
     {
+      "id": "yahoo:0LD4:2026-04-30",
+      "symbol": "0LD4",
+      "name": "Tanger Inc.",
+      "market": "uk",
+      "declarationDate": null,
+      "exDividendDate": "2026-04-30",
+      "recordDate": null,
+      "paymentDate": "2026-04-30",
+      "amountPerShare": 0.3125,
+      "currency": "USD",
+      "eligibleShares": null,
+      "estimatedHoldingAmount": null,
+      "status": "paid",
+      "source": {
+        "provider": "Yahoo Finance dividend history",
+        "url": "https://finance.yahoo.com/quote/0LD4.L/history/?filter=div"
+      },
+      "retrievedAt": "2026-09-05T02:53:09Z"
+    },
+    {
       "id": "yahoo:0LD9:2026-04-30",
       "symbol": "0LD9",
       "name": "Targa Resources Corp.",
@@ -239680,6 +240480,26 @@
       "source": {
         "provider": "Yahoo Finance dividend history",
         "url": "https://finance.yahoo.com/quote/GEN.L/history/?filter=div"
+      },
+      "retrievedAt": "2026-09-08T00:02:02Z"
+    },
+    {
+      "id": "yahoo:GJT:2026-04-30",
+      "symbol": "GJT",
+      "name": "Synthetic Fixed-Income Securities Inc. Floating Rate Structured Repackaged Asset-Backed Trust Securities Certificates Series 2006-3",
+      "market": "us",
+      "declarationDate": null,
+      "exDividendDate": "2026-04-30",
+      "recordDate": null,
+      "paymentDate": "2026-04-30",
+      "amountPerShare": 0.094,
+      "currency": "USD",
+      "eligibleShares": null,
+      "estimatedHoldingAmount": null,
+      "status": "paid",
+      "source": {
+        "provider": "Yahoo Finance dividend history",
+        "url": "https://finance.yahoo.com/quote/GJT/history/?filter=div"
       },
       "retrievedAt": "2026-09-08T00:02:02Z"
     },
@@ -256744,26 +257564,6 @@
       "retrievedAt": "2026-12-25T02:14:50Z"
     },
     {
-      "id": "yahoo:RTAI:2026-05-04",
-      "symbol": "RTAI",
-      "name": "Rareview Tax Advantaged Income ETF",
-      "market": "us",
-      "declarationDate": null,
-      "exDividendDate": "2026-05-04",
-      "recordDate": null,
-      "paymentDate": "2026-05-04",
-      "amountPerShare": 0.087,
-      "currency": "USD",
-      "eligibleShares": null,
-      "estimatedHoldingAmount": null,
-      "status": "paid",
-      "source": {
-        "provider": "Yahoo Finance dividend history",
-        "url": "https://finance.yahoo.com/quote/RTAI/history/?filter=div"
-      },
-      "retrievedAt": "2026-12-25T02:14:50Z"
-    },
-    {
       "id": "yahoo:RTRE:2026-05-04",
       "symbol": "RTRE",
       "name": "Rareview Total Return Bond ETF",
@@ -257042,6 +257842,26 @@
         "url": "https://finance.yahoo.com/quote/0LC3.L/history/?filter=div"
       },
       "retrievedAt": "2026-09-05T02:53:09Z"
+    },
+    {
+      "id": "yahoo:0MEL:2026-05-05",
+      "symbol": "0MEL",
+      "name": "Deceuninck nv",
+      "market": "uk",
+      "declarationDate": null,
+      "exDividendDate": "2026-05-05",
+      "recordDate": null,
+      "paymentDate": "2026-05-05",
+      "amountPerShare": 0.063,
+      "currency": "EUR",
+      "eligibleShares": null,
+      "estimatedHoldingAmount": null,
+      "status": "paid",
+      "source": {
+        "provider": "Yahoo Finance dividend history",
+        "url": "https://finance.yahoo.com/quote/0MEL.L/history/?filter=div"
+      },
+      "retrievedAt": "2026-09-05T04:36:07Z"
     },
     {
       "id": "yahoo:0QY4:2026-05-05",
@@ -261544,26 +262364,6 @@
       "retrievedAt": "2026-09-11T23:56:24Z"
     },
     {
-      "id": "yahoo:0BQE:2026-05-08",
-      "symbol": "0BQE",
-      "name": "KSB SE & Co. KGaA Vorz.Akt. ohne Stimmrecht",
-      "market": "uk",
-      "declarationDate": null,
-      "exDividendDate": "2026-05-08",
-      "recordDate": null,
-      "paymentDate": "2026-05-08",
-      "amountPerShare": 26.76,
-      "currency": "EUR",
-      "eligibleShares": null,
-      "estimatedHoldingAmount": null,
-      "status": "paid",
-      "source": {
-        "provider": "Yahoo Finance dividend history",
-        "url": "https://finance.yahoo.com/quote/0BQE.L/history/?filter=div"
-      },
-      "retrievedAt": "2026-09-05T02:53:09Z"
-    },
-    {
       "id": "yahoo:0GMG:2026-05-08",
       "symbol": "0GMG",
       "name": "Addnode Group AB Class B",
@@ -261620,6 +262420,26 @@
       "source": {
         "provider": "Yahoo Finance dividend history",
         "url": "https://finance.yahoo.com/quote/0HEC.L/history/?filter=div"
+      },
+      "retrievedAt": "2026-09-05T02:53:09Z"
+    },
+    {
+      "id": "yahoo:0HM0:2026-05-08",
+      "symbol": "0HM0",
+      "name": "VGP NV",
+      "market": "uk",
+      "declarationDate": null,
+      "exDividendDate": "2026-05-08",
+      "recordDate": null,
+      "paymentDate": "2026-05-08",
+      "amountPerShare": 2.38,
+      "currency": "EUR",
+      "eligibleShares": null,
+      "estimatedHoldingAmount": null,
+      "status": "paid",
+      "source": {
+        "provider": "Yahoo Finance dividend history",
+        "url": "https://finance.yahoo.com/quote/0HM0.L/history/?filter=div"
       },
       "retrievedAt": "2026-09-05T02:53:09Z"
     },
@@ -264144,6 +264964,46 @@
       "retrievedAt": "2026-09-05T02:53:09Z"
     },
     {
+      "id": "yahoo:0MT8:2026-05-11",
+      "symbol": "0MT8",
+      "name": "Draegerwerk AG & Co. KGaA",
+      "market": "uk",
+      "declarationDate": null,
+      "exDividendDate": "2026-05-11",
+      "recordDate": null,
+      "paymentDate": "2026-05-11",
+      "amountPerShare": 2.21,
+      "currency": "EUR",
+      "eligibleShares": null,
+      "estimatedHoldingAmount": null,
+      "status": "paid",
+      "source": {
+        "provider": "Yahoo Finance dividend history",
+        "url": "https://finance.yahoo.com/quote/0MT8.L/history/?filter=div"
+      },
+      "retrievedAt": "2026-09-05T04:36:07Z"
+    },
+    {
+      "id": "yahoo:0NGP:2026-05-11",
+      "symbol": "0NGP",
+      "name": "Home Invest Belgium SA",
+      "market": "uk",
+      "declarationDate": null,
+      "exDividendDate": "2026-05-11",
+      "recordDate": null,
+      "paymentDate": "2026-05-11",
+      "amountPerShare": 0.842,
+      "currency": "EUR",
+      "eligibleShares": null,
+      "estimatedHoldingAmount": null,
+      "status": "paid",
+      "source": {
+        "provider": "Yahoo Finance dividend history",
+        "url": "https://finance.yahoo.com/quote/0NGP.L/history/?filter=div"
+      },
+      "retrievedAt": "2026-09-05T04:36:07Z"
+    },
+    {
       "id": "yahoo:0NNC:2026-05-11",
       "symbol": "0NNC",
       "name": "Zignago Vetro SpA",
@@ -264584,6 +265444,26 @@
       "retrievedAt": "2026-09-06T23:33:32Z"
     },
     {
+      "id": "yahoo:CCEC:2026-05-11",
+      "symbol": "CCEC",
+      "name": "Capital Clean Energy Carriers Corp. Common Share",
+      "market": "us",
+      "declarationDate": null,
+      "exDividendDate": "2026-05-11",
+      "recordDate": null,
+      "paymentDate": "2026-05-11",
+      "amountPerShare": 0.15,
+      "currency": "USD",
+      "eligibleShares": null,
+      "estimatedHoldingAmount": null,
+      "status": "paid",
+      "source": {
+        "provider": "Yahoo Finance dividend history",
+        "url": "https://finance.yahoo.com/quote/CCEC/history/?filter=div"
+      },
+      "retrievedAt": "2026-09-06T23:33:32Z"
+    },
+    {
       "id": "yahoo:CHCT:2026-05-11",
       "symbol": "CHCT",
       "name": "Community Healthcare Trust Incorporated Common Stock",
@@ -264742,6 +265622,26 @@
         "url": "https://finance.yahoo.com/quote/DINO/history/?filter=div"
       },
       "retrievedAt": "2026-09-05T23:39:55Z"
+    },
+    {
+      "id": "yahoo:DIT:2026-05-11",
+      "symbol": "DIT",
+      "name": "AMCON Distributing Company Common Stock",
+      "market": "us",
+      "declarationDate": null,
+      "exDividendDate": "2026-05-11",
+      "recordDate": null,
+      "paymentDate": "2026-05-11",
+      "amountPerShare": 0.12,
+      "currency": "USD",
+      "eligibleShares": null,
+      "estimatedHoldingAmount": null,
+      "status": "paid",
+      "source": {
+        "provider": "Yahoo Finance dividend history",
+        "url": "https://finance.yahoo.com/quote/DIT/history/?filter=div"
+      },
+      "retrievedAt": "2026-09-08T00:02:02Z"
     },
     {
       "id": "yahoo:EAD:2026-05-11",
@@ -270284,6 +271184,46 @@
       "retrievedAt": "2026-09-08T00:02:02Z"
     },
     {
+      "id": "yahoo:GJO:2026-05-14",
+      "symbol": "GJO",
+      "name": "Synthetic Fixed-Income Securities Inc. on behalf of STRATS(SM) Trust for Wal-Mart Stores Inc. Securities Series 2004-5",
+      "market": "us",
+      "declarationDate": null,
+      "exDividendDate": "2026-05-14",
+      "recordDate": null,
+      "paymentDate": "2026-05-14",
+      "amountPerShare": 0.092,
+      "currency": "USD",
+      "eligibleShares": null,
+      "estimatedHoldingAmount": null,
+      "status": "paid",
+      "source": {
+        "provider": "Yahoo Finance dividend history",
+        "url": "https://finance.yahoo.com/quote/GJO/history/?filter=div"
+      },
+      "retrievedAt": "2026-09-08T23:57:55Z"
+    },
+    {
+      "id": "yahoo:GJR:2026-05-14",
+      "symbol": "GJR",
+      "name": "Synthetic Fixed-Income Securities Inc. STRATS Trust for Procter&Gamble Securities Series 2006-1",
+      "market": "us",
+      "declarationDate": null,
+      "exDividendDate": "2026-05-14",
+      "recordDate": null,
+      "paymentDate": "2026-05-14",
+      "amountPerShare": 0.09,
+      "currency": "USD",
+      "eligibleShares": null,
+      "estimatedHoldingAmount": null,
+      "status": "paid",
+      "source": {
+        "provider": "Yahoo Finance dividend history",
+        "url": "https://finance.yahoo.com/quote/GJR/history/?filter=div"
+      },
+      "retrievedAt": "2026-09-08T00:02:02Z"
+    },
+    {
       "id": "yahoo:GJS:2026-05-14",
       "symbol": "GJS",
       "name": "Goldman Sachs Group Securities STRATS Trust for Goldman Sachs Group Securities Series 2006-2",
@@ -271202,6 +272142,26 @@
         "url": "https://finance.yahoo.com/quote/PYPY/history/?filter=div"
       },
       "retrievedAt": "2026-12-24T02:24:55Z"
+    },
+    {
+      "id": "yahoo:PYT:2026-05-14",
+      "symbol": "PYT",
+      "name": "PPlus Tr GSC-2 Tr Ctf Fltg Rate",
+      "market": "us",
+      "declarationDate": null,
+      "exDividendDate": "2026-05-14",
+      "recordDate": null,
+      "paymentDate": "2026-05-14",
+      "amountPerShare": 0.288,
+      "currency": "USD",
+      "eligibleShares": null,
+      "estimatedHoldingAmount": null,
+      "status": "paid",
+      "source": {
+        "provider": "Yahoo Finance dividend history",
+        "url": "https://finance.yahoo.com/quote/PYT/history/?filter=div"
+      },
+      "retrievedAt": "2026-09-09T23:52:50Z"
     },
     {
       "id": "yahoo:QDTE:2026-05-14",
@@ -272444,6 +273404,26 @@
       "retrievedAt": "2026-09-05T02:53:09Z"
     },
     {
+      "id": "yahoo:0IPY:2026-05-15",
+      "symbol": "0IPY",
+      "name": "Aubay SA",
+      "market": "uk",
+      "declarationDate": null,
+      "exDividendDate": "2026-05-15",
+      "recordDate": null,
+      "paymentDate": "2026-05-15",
+      "amountPerShare": 0.8,
+      "currency": "EUR",
+      "eligibleShares": null,
+      "estimatedHoldingAmount": null,
+      "status": "paid",
+      "source": {
+        "provider": "Yahoo Finance dividend history",
+        "url": "https://finance.yahoo.com/quote/0IPY.L/history/?filter=div"
+      },
+      "retrievedAt": "2026-09-05T02:53:09Z"
+    },
+    {
       "id": "yahoo:0J4X:2026-05-15",
       "symbol": "0J4X",
       "name": "Hershey Company",
@@ -272602,6 +273582,26 @@
         "url": "https://finance.yahoo.com/quote/0Q1G.L/history/?filter=div"
       },
       "retrievedAt": "2026-11-25T04:50:30Z"
+    },
+    {
+      "id": "yahoo:0QM2:2026-05-15",
+      "symbol": "0QM2",
+      "name": "Berner Kantonalbank AG",
+      "market": "uk",
+      "declarationDate": null,
+      "exDividendDate": "2026-05-15",
+      "recordDate": null,
+      "paymentDate": "2026-05-15",
+      "amountPerShare": 10.8,
+      "currency": "CHF",
+      "eligibleShares": null,
+      "estimatedHoldingAmount": null,
+      "status": "paid",
+      "source": {
+        "provider": "Yahoo Finance dividend history",
+        "url": "https://finance.yahoo.com/quote/0QM2.L/history/?filter=div"
+      },
+      "retrievedAt": "2026-09-05T04:36:07Z"
     },
     {
       "id": "yahoo:0QM4:2026-05-15",
@@ -273564,26 +274564,6 @@
       "retrievedAt": "2026-09-06T23:33:32Z"
     },
     {
-      "id": "yahoo:BPOPM:2026-05-15",
-      "symbol": "BPOPM",
-      "name": "Popular Inc. Popular Capital Trust II - 6.125% Cumulative Monthly Income Trust Preferred Securities",
-      "market": "us",
-      "declarationDate": null,
-      "exDividendDate": "2026-05-15",
-      "recordDate": null,
-      "paymentDate": "2026-05-15",
-      "amountPerShare": 0.128,
-      "currency": "USD",
-      "eligibleShares": null,
-      "estimatedHoldingAmount": null,
-      "status": "paid",
-      "source": {
-        "provider": "Yahoo Finance dividend history",
-        "url": "https://finance.yahoo.com/quote/BPOPM/history/?filter=div"
-      },
-      "retrievedAt": "2026-09-05T04:36:07Z"
-    },
-    {
       "id": "yahoo:BRKRP:2026-05-15",
       "symbol": "BRKRP",
       "name": "Bruker Corporation 6.375% Mandatory Convertible Preferred Stock Series A",
@@ -273824,6 +274804,26 @@
       "retrievedAt": "2026-09-06T23:33:32Z"
     },
     {
+      "id": "yahoo:CCNEP:2026-05-15",
+      "symbol": "CCNEP",
+      "name": "CNB Financial Corporation Depositary Shares each representing a 1/40th ownership interest in a share of 7.125% Series A Fixed-Rate Non-Cumulative Perpetual Preferred Stock",
+      "market": "us",
+      "declarationDate": null,
+      "exDividendDate": "2026-05-15",
+      "recordDate": null,
+      "paymentDate": "2026-05-15",
+      "amountPerShare": 0.445,
+      "currency": "USD",
+      "eligibleShares": null,
+      "estimatedHoldingAmount": null,
+      "status": "paid",
+      "source": {
+        "provider": "Yahoo Finance dividend history",
+        "url": "https://finance.yahoo.com/quote/CCNEP/history/?filter=div"
+      },
+      "retrievedAt": "2026-09-06T23:33:32Z"
+    },
+    {
       "id": "yahoo:CEG:2026-05-15",
       "symbol": "CEG",
       "name": "Constellation Energy Corporation Common Stock",
@@ -274000,6 +275000,26 @@
       "source": {
         "provider": "Yahoo Finance dividend history",
         "url": "https://finance.yahoo.com/quote/CNOB/history/?filter=div"
+      },
+      "retrievedAt": "2026-09-06T23:33:32Z"
+    },
+    {
+      "id": "yahoo:CNOBP:2026-05-15",
+      "symbol": "CNOBP",
+      "name": "ConnectOne Bancorp Inc. Depositary Shares each representing a 1/40th interest in a share of 5.25% Fixed-Rate Reset Non-Cumulative Perpetual Preferred Stock Series A",
+      "market": "us",
+      "declarationDate": null,
+      "exDividendDate": "2026-05-15",
+      "recordDate": null,
+      "paymentDate": "2026-05-15",
+      "amountPerShare": 0.328,
+      "currency": "USD",
+      "eligibleShares": null,
+      "estimatedHoldingAmount": null,
+      "status": "paid",
+      "source": {
+        "provider": "Yahoo Finance dividend history",
+        "url": "https://finance.yahoo.com/quote/CNOBP/history/?filter=div"
       },
       "retrievedAt": "2026-09-06T23:33:32Z"
     },
@@ -277084,6 +278104,26 @@
       "retrievedAt": "2026-09-08T23:57:55Z"
     },
     {
+      "id": "yahoo:OCCIM:2026-05-15",
+      "symbol": "OCCIM",
+      "name": "OFS Credit Company Inc. 7.875% Series F Term Preferred Stock",
+      "market": "us",
+      "declarationDate": null,
+      "exDividendDate": "2026-05-15",
+      "recordDate": null,
+      "paymentDate": "2026-05-15",
+      "amountPerShare": 0.164,
+      "currency": "USD",
+      "eligibleShares": null,
+      "estimatedHoldingAmount": null,
+      "status": "paid",
+      "source": {
+        "provider": "Yahoo Finance dividend history",
+        "url": "https://finance.yahoo.com/quote/OCCIM/history/?filter=div"
+      },
+      "retrievedAt": "2026-09-08T23:57:55Z"
+    },
+    {
       "id": "yahoo:OCCIN:2026-05-15",
       "symbol": "OCCIN",
       "name": "OFS Credit Company Inc. 5.25% Series E Term Preferred Stock Due 2026",
@@ -277800,26 +278840,6 @@
       "source": {
         "provider": "Yahoo Finance dividend history",
         "url": "https://finance.yahoo.com/quote/RWAYI/history/?filter=div"
-      },
-      "retrievedAt": "2026-09-09T23:52:50Z"
-    },
-    {
-      "id": "yahoo:RWAYL:2026-05-15",
-      "symbol": "RWAYL",
-      "name": "Runway Growth Finance Corp. 7.50% Notes due 2027",
-      "market": "us",
-      "declarationDate": null,
-      "exDividendDate": "2026-05-15",
-      "recordDate": null,
-      "paymentDate": "2026-05-15",
-      "amountPerShare": 0.469,
-      "currency": "USD",
-      "eligibleShares": null,
-      "estimatedHoldingAmount": null,
-      "status": "paid",
-      "source": {
-        "provider": "Yahoo Finance dividend history",
-        "url": "https://finance.yahoo.com/quote/RWAYL/history/?filter=div"
       },
       "retrievedAt": "2026-09-09T23:52:50Z"
     },
@@ -278964,6 +279984,26 @@
       "retrievedAt": "2026-09-05T02:53:09Z"
     },
     {
+      "id": "yahoo:0KAV:2026-05-18",
+      "symbol": "0KAV",
+      "name": "Arnoldo Mondadori Editore S.p.A.",
+      "market": "uk",
+      "declarationDate": null,
+      "exDividendDate": "2026-05-18",
+      "recordDate": null,
+      "paymentDate": "2026-05-18",
+      "amountPerShare": 0.077,
+      "currency": "EUR",
+      "eligibleShares": null,
+      "estimatedHoldingAmount": null,
+      "status": "paid",
+      "source": {
+        "provider": "Yahoo Finance dividend history",
+        "url": "https://finance.yahoo.com/quote/0KAV.L/history/?filter=div"
+      },
+      "retrievedAt": "2026-09-05T02:53:09Z"
+    },
+    {
       "id": "yahoo:0KHZ:2026-05-18",
       "symbol": "0KHZ",
       "name": "Phillips 66",
@@ -279100,6 +280140,26 @@
       "source": {
         "provider": "Yahoo Finance dividend history",
         "url": "https://finance.yahoo.com/quote/0OQ2.L/history/?filter=div"
+      },
+      "retrievedAt": "2026-09-05T04:36:07Z"
+    },
+    {
+      "id": "yahoo:0Q7U:2026-05-18",
+      "symbol": "0Q7U",
+      "name": "Fluxys Belgium SA Class D",
+      "market": "uk",
+      "declarationDate": null,
+      "exDividendDate": "2026-05-18",
+      "recordDate": null,
+      "paymentDate": "2026-05-18",
+      "amountPerShare": 0.98,
+      "currency": "EUR",
+      "eligibleShares": null,
+      "estimatedHoldingAmount": null,
+      "status": "paid",
+      "source": {
+        "provider": "Yahoo Finance dividend history",
+        "url": "https://finance.yahoo.com/quote/0Q7U.L/history/?filter=div"
       },
       "retrievedAt": "2026-09-05T04:36:07Z"
     },
@@ -282904,6 +283964,26 @@
       "retrievedAt": "2026-09-05T02:53:09Z"
     },
     {
+      "id": "yahoo:0JAX:2026-05-19",
+      "symbol": "0JAX",
+      "name": "Innospec Inc.",
+      "market": "uk",
+      "declarationDate": null,
+      "exDividendDate": "2026-05-19",
+      "recordDate": null,
+      "paymentDate": "2026-05-19",
+      "amountPerShare": 0.92,
+      "currency": "USD",
+      "eligibleShares": null,
+      "estimatedHoldingAmount": null,
+      "status": "paid",
+      "source": {
+        "provider": "Yahoo Finance dividend history",
+        "url": "https://finance.yahoo.com/quote/0JAX.L/history/?filter=div"
+      },
+      "retrievedAt": "2026-09-05T02:53:09Z"
+    },
+    {
       "id": "yahoo:0LOZ:2026-05-19",
       "symbol": "0LOZ",
       "name": "VeriSign, Inc.",
@@ -284300,6 +285380,26 @@
       "source": {
         "provider": "Yahoo Finance dividend history",
         "url": "https://finance.yahoo.com/quote/0HHB.L/history/?filter=div"
+      },
+      "retrievedAt": "2026-09-05T02:53:09Z"
+    },
+    {
+      "id": "yahoo:0HJH:2026-05-20",
+      "symbol": "0HJH",
+      "name": "Autoliv Inc.",
+      "market": "uk",
+      "declarationDate": null,
+      "exDividendDate": "2026-05-20",
+      "recordDate": null,
+      "paymentDate": "2026-05-20",
+      "amountPerShare": 0.87,
+      "currency": "USD",
+      "eligibleShares": null,
+      "estimatedHoldingAmount": null,
+      "status": "paid",
+      "source": {
+        "provider": "Yahoo Finance dividend history",
+        "url": "https://finance.yahoo.com/quote/0HJH.L/history/?filter=div"
       },
       "retrievedAt": "2026-09-05T02:53:09Z"
     },
@@ -291124,6 +292224,26 @@
       "retrievedAt": "2026-09-05T02:53:09Z"
     },
     {
+      "id": "yahoo:0IRN:2026-05-22",
+      "symbol": "0IRN",
+      "name": "Fortune Brands Innovations, Inc.",
+      "market": "uk",
+      "declarationDate": null,
+      "exDividendDate": "2026-05-22",
+      "recordDate": null,
+      "paymentDate": "2026-05-22",
+      "amountPerShare": 0.26,
+      "currency": "USD",
+      "eligibleShares": null,
+      "estimatedHoldingAmount": null,
+      "status": "paid",
+      "source": {
+        "provider": "Yahoo Finance dividend history",
+        "url": "https://finance.yahoo.com/quote/0IRN.L/history/?filter=div"
+      },
+      "retrievedAt": "2026-09-05T02:53:09Z"
+    },
+    {
       "id": "yahoo:0IUS:2026-05-22",
       "symbol": "0IUS",
       "name": "Genie Energy Ltd. Class B",
@@ -293702,6 +294822,26 @@
         "url": "https://finance.yahoo.com/quote/0L77.L/history/?filter=div"
       },
       "retrievedAt": "2026-09-05T02:53:09Z"
+    },
+    {
+      "id": "yahoo:0OG5:2026-05-26",
+      "symbol": "0OG5",
+      "name": "Burelle S.A.",
+      "market": "uk",
+      "declarationDate": null,
+      "exDividendDate": "2026-05-26",
+      "recordDate": null,
+      "paymentDate": "2026-05-26",
+      "amountPerShare": 17.0,
+      "currency": "EUR",
+      "eligibleShares": null,
+      "estimatedHoldingAmount": null,
+      "status": "paid",
+      "source": {
+        "provider": "Yahoo Finance dividend history",
+        "url": "https://finance.yahoo.com/quote/0OG5.L/history/?filter=div"
+      },
+      "retrievedAt": "2026-09-10T23:47:18Z"
     },
     {
       "id": "yahoo:0QKP:2026-05-26",
@@ -297642,6 +298782,26 @@
         "url": "https://finance.yahoo.com/quote/QQQH/history/?filter=div"
       },
       "retrievedAt": "2026-12-24T02:24:55Z"
+    },
+    {
+      "id": "yahoo:RAND:2026-05-27",
+      "symbol": "RAND",
+      "name": "Rand Capital Corporation Common Stock",
+      "market": "us",
+      "declarationDate": null,
+      "exDividendDate": "2026-05-27",
+      "recordDate": null,
+      "paymentDate": "2026-05-27",
+      "amountPerShare": 0.29,
+      "currency": "USD",
+      "eligibleShares": null,
+      "estimatedHoldingAmount": null,
+      "status": "paid",
+      "source": {
+        "provider": "Yahoo Finance dividend history",
+        "url": "https://finance.yahoo.com/quote/RAND/history/?filter=div"
+      },
+      "retrievedAt": "2026-09-09T23:52:50Z"
     },
     {
       "id": "yahoo:RBA:2026-05-27",
@@ -306124,6 +307284,26 @@
       "retrievedAt": "2026-12-21T01:05:20Z"
     },
     {
+      "id": "yahoo:GJT:2026-05-29",
+      "symbol": "GJT",
+      "name": "Synthetic Fixed-Income Securities Inc. Floating Rate Structured Repackaged Asset-Backed Trust Securities Certificates Series 2006-3",
+      "market": "us",
+      "declarationDate": null,
+      "exDividendDate": "2026-05-29",
+      "recordDate": null,
+      "paymentDate": "2026-05-29",
+      "amountPerShare": 0.093,
+      "currency": "USD",
+      "eligibleShares": null,
+      "estimatedHoldingAmount": null,
+      "status": "paid",
+      "source": {
+        "provider": "Yahoo Finance dividend history",
+        "url": "https://finance.yahoo.com/quote/GJT/history/?filter=div"
+      },
+      "retrievedAt": "2026-09-08T00:02:02Z"
+    },
+    {
       "id": "yahoo:GLW:2026-05-29",
       "symbol": "GLW",
       "name": "Corning Incorporated Common Stock",
@@ -307380,6 +308560,26 @@
       "source": {
         "provider": "Yahoo Finance dividend history",
         "url": "https://finance.yahoo.com/quote/NBHC/history/?filter=div"
+      },
+      "retrievedAt": "2026-09-08T23:57:55Z"
+    },
+    {
+      "id": "yahoo:NEWTG:2026-05-29",
+      "symbol": "NEWTG",
+      "name": "NewtekOne Inc. 8.50% Fixed Rate Senior Notes due 2029",
+      "market": "us",
+      "declarationDate": null,
+      "exDividendDate": "2026-05-29",
+      "recordDate": null,
+      "paymentDate": "2026-05-29",
+      "amountPerShare": 0.531,
+      "currency": "USD",
+      "eligibleShares": null,
+      "estimatedHoldingAmount": null,
+      "status": "paid",
+      "source": {
+        "provider": "Yahoo Finance dividend history",
+        "url": "https://finance.yahoo.com/quote/NEWTG/history/?filter=div"
       },
       "retrievedAt": "2026-09-08T23:57:55Z"
     },
@@ -309364,26 +310564,6 @@
       "retrievedAt": "2026-09-05T04:36:07Z"
     },
     {
-      "id": "yahoo:0O9Y:2026-06-01",
-      "symbol": "0O9Y",
-      "name": "HighCo SA",
-      "market": "uk",
-      "declarationDate": null,
-      "exDividendDate": "2026-06-01",
-      "recordDate": null,
-      "paymentDate": "2026-06-01",
-      "amountPerShare": 0.25,
-      "currency": "EUR",
-      "eligibleShares": null,
-      "estimatedHoldingAmount": null,
-      "status": "paid",
-      "source": {
-        "provider": "Yahoo Finance dividend history",
-        "url": "https://finance.yahoo.com/quote/0O9Y.L/history/?filter=div"
-      },
-      "retrievedAt": "2026-09-05T04:36:07Z"
-    },
-    {
       "id": "yahoo:0QS4:2026-06-01",
       "symbol": "0QS4",
       "name": "Thurgauer Kantonalbank",
@@ -309500,6 +310680,26 @@
       "source": {
         "provider": "Yahoo Finance dividend history",
         "url": "https://finance.yahoo.com/quote/0R3G.L/history/?filter=div"
+      },
+      "retrievedAt": "2026-09-08T23:57:55Z"
+    },
+    {
+      "id": "yahoo:0U95:2026-06-01",
+      "symbol": "0U95",
+      "name": "Essent Group Ltd.",
+      "market": "uk",
+      "declarationDate": null,
+      "exDividendDate": "2026-06-01",
+      "recordDate": null,
+      "paymentDate": "2026-06-01",
+      "amountPerShare": 0.35,
+      "currency": "USD",
+      "eligibleShares": null,
+      "estimatedHoldingAmount": null,
+      "status": "paid",
+      "source": {
+        "provider": "Yahoo Finance dividend history",
+        "url": "https://finance.yahoo.com/quote/0U95.L/history/?filter=div"
       },
       "retrievedAt": "2026-09-08T23:57:55Z"
     },
@@ -323144,6 +324344,26 @@
       "retrievedAt": "2026-09-05T02:53:09Z"
     },
     {
+      "id": "yahoo:0F8V:2026-06-02",
+      "symbol": "0F8V",
+      "name": "AKWEL SA",
+      "market": "uk",
+      "declarationDate": null,
+      "exDividendDate": "2026-06-02",
+      "recordDate": null,
+      "paymentDate": "2026-06-02",
+      "amountPerShare": 0.3,
+      "currency": "EUR",
+      "eligibleShares": null,
+      "estimatedHoldingAmount": null,
+      "status": "paid",
+      "source": {
+        "provider": "Yahoo Finance dividend history",
+        "url": "https://finance.yahoo.com/quote/0F8V.L/history/?filter=div"
+      },
+      "retrievedAt": "2026-09-05T02:53:09Z"
+    },
+    {
       "id": "yahoo:0HFN:2026-06-02",
       "symbol": "0HFN",
       "name": "Analog Devices, Inc.",
@@ -324304,26 +325524,6 @@
       "retrievedAt": "2026-09-09T23:52:50Z"
     },
     {
-      "id": "yahoo:RTAI:2026-06-02",
-      "symbol": "RTAI",
-      "name": "Rareview Tax Advantaged Income ETF",
-      "market": "us",
-      "declarationDate": null,
-      "exDividendDate": "2026-06-02",
-      "recordDate": null,
-      "paymentDate": "2026-06-02",
-      "amountPerShare": 0.085,
-      "currency": "USD",
-      "eligibleShares": null,
-      "estimatedHoldingAmount": null,
-      "status": "paid",
-      "source": {
-        "provider": "Yahoo Finance dividend history",
-        "url": "https://finance.yahoo.com/quote/RTAI/history/?filter=div"
-      },
-      "retrievedAt": "2026-12-25T02:14:50Z"
-    },
-    {
       "id": "yahoo:RTRE:2026-06-02",
       "symbol": "RTRE",
       "name": "Rareview Total Return Bond ETF",
@@ -324684,6 +325884,26 @@
       "retrievedAt": "2026-09-05T02:53:09Z"
     },
     {
+      "id": "yahoo:0KEC:2026-06-03",
+      "symbol": "0KEC",
+      "name": "PJT Partners, Inc. Class A",
+      "market": "uk",
+      "declarationDate": null,
+      "exDividendDate": "2026-06-03",
+      "recordDate": null,
+      "paymentDate": "2026-06-03",
+      "amountPerShare": 0.25,
+      "currency": "USD",
+      "eligibleShares": null,
+      "estimatedHoldingAmount": null,
+      "status": "paid",
+      "source": {
+        "provider": "Yahoo Finance dividend history",
+        "url": "https://finance.yahoo.com/quote/0KEC.L/history/?filter=div"
+      },
+      "retrievedAt": "2026-09-05T02:53:09Z"
+    },
+    {
       "id": "yahoo:0KEQ:2026-06-03",
       "symbol": "0KEQ",
       "name": "PVH Corp.",
@@ -324722,6 +325942,46 @@
         "url": "https://finance.yahoo.com/quote/0L9Q.L/history/?filter=div"
       },
       "retrievedAt": "2026-09-05T02:53:09Z"
+    },
+    {
+      "id": "yahoo:0O1O:2026-06-03",
+      "symbol": "0O1O",
+      "name": "Vetoquinol SA",
+      "market": "uk",
+      "declarationDate": null,
+      "exDividendDate": "2026-06-03",
+      "recordDate": null,
+      "paymentDate": "2026-06-03",
+      "amountPerShare": 0.93,
+      "currency": "EUR",
+      "eligibleShares": null,
+      "estimatedHoldingAmount": null,
+      "status": "paid",
+      "source": {
+        "provider": "Yahoo Finance dividend history",
+        "url": "https://finance.yahoo.com/quote/0O1O.L/history/?filter=div"
+      },
+      "retrievedAt": "2026-09-08T00:02:02Z"
+    },
+    {
+      "id": "yahoo:0OQQ:2026-06-03",
+      "symbol": "0OQQ",
+      "name": "Infotel SA",
+      "market": "uk",
+      "declarationDate": null,
+      "exDividendDate": "2026-06-03",
+      "recordDate": null,
+      "paymentDate": "2026-06-03",
+      "amountPerShare": 2.0,
+      "currency": "EUR",
+      "eligibleShares": null,
+      "estimatedHoldingAmount": null,
+      "status": "paid",
+      "source": {
+        "provider": "Yahoo Finance dividend history",
+        "url": "https://finance.yahoo.com/quote/0OQQ.L/history/?filter=div"
+      },
+      "retrievedAt": "2026-09-05T04:36:07Z"
     },
     {
       "id": "yahoo:0R23:2026-06-03",
@@ -333044,6 +334304,26 @@
       "retrievedAt": "2026-09-05T04:36:07Z"
     },
     {
+      "id": "yahoo:0RHU:2026-06-09",
+      "symbol": "0RHU",
+      "name": "Flughafen Wien AG",
+      "market": "uk",
+      "declarationDate": null,
+      "exDividendDate": "2026-06-09",
+      "recordDate": null,
+      "paymentDate": "2026-06-09",
+      "amountPerShare": 1.65,
+      "currency": "EUR",
+      "eligibleShares": null,
+      "estimatedHoldingAmount": null,
+      "status": "paid",
+      "source": {
+        "provider": "Yahoo Finance dividend history",
+        "url": "https://finance.yahoo.com/quote/0RHU.L/history/?filter=div"
+      },
+      "retrievedAt": "2026-09-08T00:02:02Z"
+    },
+    {
       "id": "yahoo:ABI:2026-06-09",
       "symbol": "ABI",
       "name": "VictoryShares Pioneer Asset-Based Income ETF",
@@ -334964,6 +336244,46 @@
       "retrievedAt": "2026-12-27T01:25:03Z"
     },
     {
+      "id": "yahoo:0GWJ:2026-06-10",
+      "symbol": "0GWJ",
+      "name": "Clinica Baviera SA",
+      "market": "uk",
+      "declarationDate": null,
+      "exDividendDate": "2026-06-10",
+      "recordDate": null,
+      "paymentDate": "2026-06-10",
+      "amountPerShare": 1.2717,
+      "currency": "EUR",
+      "eligibleShares": null,
+      "estimatedHoldingAmount": null,
+      "status": "paid",
+      "source": {
+        "provider": "Yahoo Finance dividend history",
+        "url": "https://finance.yahoo.com/quote/0GWJ.L/history/?filter=div"
+      },
+      "retrievedAt": "2026-09-05T02:53:09Z"
+    },
+    {
+      "id": "yahoo:0GX2:2026-06-10",
+      "symbol": "0GX2",
+      "name": "Neurones SA",
+      "market": "uk",
+      "declarationDate": null,
+      "exDividendDate": "2026-06-10",
+      "recordDate": null,
+      "paymentDate": "2026-06-10",
+      "amountPerShare": 1.4,
+      "currency": "EUR",
+      "eligibleShares": null,
+      "estimatedHoldingAmount": null,
+      "status": "paid",
+      "source": {
+        "provider": "Yahoo Finance dividend history",
+        "url": "https://finance.yahoo.com/quote/0GX2.L/history/?filter=div"
+      },
+      "retrievedAt": "2026-09-05T02:53:09Z"
+    },
+    {
       "id": "yahoo:0HG8:2026-06-10",
       "symbol": "0HG8",
       "name": "Elevance Health, Inc.",
@@ -335162,6 +336482,26 @@
         "url": "https://finance.yahoo.com/quote/0KEJ.L/history/?filter=div"
       },
       "retrievedAt": "2026-09-05T02:53:09Z"
+    },
+    {
+      "id": "yahoo:0NYT:2026-06-10",
+      "symbol": "0NYT",
+      "name": "MEMSCAP SA",
+      "market": "uk",
+      "declarationDate": null,
+      "exDividendDate": "2026-06-10",
+      "recordDate": null,
+      "paymentDate": "2026-06-10",
+      "amountPerShare": 0.066,
+      "currency": "EUR",
+      "eligibleShares": null,
+      "estimatedHoldingAmount": null,
+      "status": "paid",
+      "source": {
+        "provider": "Yahoo Finance dividend history",
+        "url": "https://finance.yahoo.com/quote/0NYT.L/history/?filter=div"
+      },
+      "retrievedAt": "2026-09-05T04:36:07Z"
     },
     {
       "id": "yahoo:0OA4:2026-06-10",
@@ -336702,6 +338042,26 @@
         "url": "https://finance.yahoo.com/quote/YOU/history/?filter=div"
       },
       "retrievedAt": "2026-09-10T23:47:18Z"
+    },
+    {
+      "id": "yahoo:0FCT:2026-06-11",
+      "symbol": "0FCT",
+      "name": "Masterflex SE",
+      "market": "uk",
+      "declarationDate": null,
+      "exDividendDate": "2026-06-11",
+      "recordDate": null,
+      "paymentDate": "2026-06-11",
+      "amountPerShare": 0.3,
+      "currency": "EUR",
+      "eligibleShares": null,
+      "estimatedHoldingAmount": null,
+      "status": "paid",
+      "source": {
+        "provider": "Yahoo Finance dividend history",
+        "url": "https://finance.yahoo.com/quote/0FCT.L/history/?filter=div"
+      },
+      "retrievedAt": "2026-09-05T02:53:09Z"
     },
     {
       "id": "yahoo:0ILW:2026-06-11",
@@ -340744,6 +342104,66 @@
       "retrievedAt": "2026-12-21T01:05:20Z"
     },
     {
+      "id": "yahoo:GJH:2026-06-12",
+      "symbol": "GJH",
+      "name": "Synthetic Fixed-Income Securities Inc 6.375% (STRATS) Cl A-1",
+      "market": "us",
+      "declarationDate": null,
+      "exDividendDate": "2026-06-12",
+      "recordDate": null,
+      "paymentDate": "2026-06-12",
+      "amountPerShare": 0.319,
+      "currency": "USD",
+      "eligibleShares": null,
+      "estimatedHoldingAmount": null,
+      "status": "paid",
+      "source": {
+        "provider": "Yahoo Finance dividend history",
+        "url": "https://finance.yahoo.com/quote/GJH/history/?filter=div"
+      },
+      "retrievedAt": "2026-09-08T00:02:02Z"
+    },
+    {
+      "id": "yahoo:GJO:2026-06-12",
+      "symbol": "GJO",
+      "name": "Synthetic Fixed-Income Securities Inc. on behalf of STRATS(SM) Trust for Wal-Mart Stores Inc. Securities Series 2004-5",
+      "market": "us",
+      "declarationDate": null,
+      "exDividendDate": "2026-06-12",
+      "recordDate": null,
+      "paymentDate": "2026-06-12",
+      "amountPerShare": 0.092,
+      "currency": "USD",
+      "eligibleShares": null,
+      "estimatedHoldingAmount": null,
+      "status": "paid",
+      "source": {
+        "provider": "Yahoo Finance dividend history",
+        "url": "https://finance.yahoo.com/quote/GJO/history/?filter=div"
+      },
+      "retrievedAt": "2026-09-08T23:57:55Z"
+    },
+    {
+      "id": "yahoo:GJR:2026-06-12",
+      "symbol": "GJR",
+      "name": "Synthetic Fixed-Income Securities Inc. STRATS Trust for Procter&Gamble Securities Series 2006-1",
+      "market": "us",
+      "declarationDate": null,
+      "exDividendDate": "2026-06-12",
+      "recordDate": null,
+      "paymentDate": "2026-06-12",
+      "amountPerShare": 0.093,
+      "currency": "USD",
+      "eligibleShares": null,
+      "estimatedHoldingAmount": null,
+      "status": "paid",
+      "source": {
+        "provider": "Yahoo Finance dividend history",
+        "url": "https://finance.yahoo.com/quote/GJR/history/?filter=div"
+      },
+      "retrievedAt": "2026-09-08T00:02:02Z"
+    },
+    {
       "id": "yahoo:GJS:2026-06-12",
       "symbol": "GJS",
       "name": "Goldman Sachs Group Securities STRATS Trust for Goldman Sachs Group Securities Series 2006-2",
@@ -341864,26 +343284,6 @@
       "retrievedAt": "2026-09-05T02:53:09Z"
     },
     {
-      "id": "yahoo:0HZW:2026-06-15",
-      "symbol": "0HZW",
-      "name": "Viel & Cie SA",
-      "market": "uk",
-      "declarationDate": null,
-      "exDividendDate": "2026-06-15",
-      "recordDate": null,
-      "paymentDate": "2026-06-15",
-      "amountPerShare": 0.54,
-      "currency": "EUR",
-      "eligibleShares": null,
-      "estimatedHoldingAmount": null,
-      "status": "paid",
-      "source": {
-        "provider": "Yahoo Finance dividend history",
-        "url": "https://finance.yahoo.com/quote/0HZW.L/history/?filter=div"
-      },
-      "retrievedAt": "2026-09-05T02:53:09Z"
-    },
-    {
       "id": "yahoo:0I4W:2026-06-15",
       "symbol": "0I4W",
       "name": "Crown Castle Inc.",
@@ -342400,6 +343800,26 @@
       "source": {
         "provider": "Yahoo Finance dividend history",
         "url": "https://finance.yahoo.com/quote/0Y7S.L/history/?filter=div"
+      },
+      "retrievedAt": "2026-09-05T04:36:07Z"
+    },
+    {
+      "id": "yahoo:0YTR:2026-06-15",
+      "symbol": "0YTR",
+      "name": "Wyndham Hotels & Resorts, Inc.",
+      "market": "uk",
+      "declarationDate": null,
+      "exDividendDate": "2026-06-15",
+      "recordDate": null,
+      "paymentDate": "2026-06-15",
+      "amountPerShare": 0.43,
+      "currency": "USD",
+      "eligibleShares": null,
+      "estimatedHoldingAmount": null,
+      "status": "paid",
+      "source": {
+        "provider": "Yahoo Finance dividend history",
+        "url": "https://finance.yahoo.com/quote/0YTR.L/history/?filter=div"
       },
       "retrievedAt": "2026-09-05T04:36:07Z"
     },
@@ -343722,26 +345142,6 @@
         "url": "https://finance.yahoo.com/quote/BPAY/history/?filter=div"
       },
       "retrievedAt": "2026-12-19T01:20:55Z"
-    },
-    {
-      "id": "yahoo:BPOPM:2026-06-15",
-      "symbol": "BPOPM",
-      "name": "Popular Inc. Popular Capital Trust II - 6.125% Cumulative Monthly Income Trust Preferred Securities",
-      "market": "us",
-      "declarationDate": null,
-      "exDividendDate": "2026-06-15",
-      "recordDate": null,
-      "paymentDate": "2026-06-15",
-      "amountPerShare": 0.128,
-      "currency": "USD",
-      "eligibleShares": null,
-      "estimatedHoldingAmount": null,
-      "status": "paid",
-      "source": {
-        "provider": "Yahoo Finance dividend history",
-        "url": "https://finance.yahoo.com/quote/BPOPM/history/?filter=div"
-      },
-      "retrievedAt": "2026-09-05T04:36:07Z"
     },
     {
       "id": "yahoo:BST:2026-06-15",
@@ -347024,6 +348424,26 @@
       "retrievedAt": "2026-09-08T00:02:02Z"
     },
     {
+      "id": "yahoo:GECCG:2026-06-15",
+      "symbol": "GECCG",
+      "name": "Great Elm Capital Corp. 7.75% Notes Due 2030",
+      "market": "us",
+      "declarationDate": null,
+      "exDividendDate": "2026-06-15",
+      "recordDate": null,
+      "paymentDate": "2026-06-15",
+      "amountPerShare": 0.479,
+      "currency": "USD",
+      "eligibleShares": null,
+      "estimatedHoldingAmount": null,
+      "status": "paid",
+      "source": {
+        "provider": "Yahoo Finance dividend history",
+        "url": "https://finance.yahoo.com/quote/GECCG/history/?filter=div"
+      },
+      "retrievedAt": "2026-09-08T00:02:02Z"
+    },
+    {
       "id": "yahoo:GECCH:2026-06-15",
       "symbol": "GECCH",
       "name": "Great Elm Capital Corp. 8.125% Notes Due 2029",
@@ -347062,6 +348482,26 @@
         "url": "https://finance.yahoo.com/quote/GECCI/history/?filter=div"
       },
       "retrievedAt": "2026-09-08T00:02:02Z"
+    },
+    {
+      "id": "yahoo:GEGGL:2026-06-15",
+      "symbol": "GEGGL",
+      "name": "Great Elm Group Inc.  7.25% Notes due 2027",
+      "market": "us",
+      "declarationDate": null,
+      "exDividendDate": "2026-06-15",
+      "recordDate": null,
+      "paymentDate": "2026-06-15",
+      "amountPerShare": 0.448,
+      "currency": "USD",
+      "eligibleShares": null,
+      "estimatedHoldingAmount": null,
+      "status": "paid",
+      "source": {
+        "provider": "Yahoo Finance dividend history",
+        "url": "https://finance.yahoo.com/quote/GEGGL/history/?filter=div"
+      },
+      "retrievedAt": "2026-09-08T23:57:55Z"
     },
     {
       "id": "yahoo:GGN:2026-06-15",
@@ -351184,6 +352624,26 @@
       "retrievedAt": "2026-09-08T23:57:55Z"
     },
     {
+      "id": "yahoo:NEN:2026-06-15",
+      "symbol": "NEN",
+      "name": "New England Realty Associates Limited Partnership Class A Depositary Receipts Evidencing Units of Limited Partnership",
+      "market": "us",
+      "declarationDate": null,
+      "exDividendDate": "2026-06-15",
+      "recordDate": null,
+      "paymentDate": "2026-06-15",
+      "amountPerShare": 0.4,
+      "currency": "USD",
+      "eligibleShares": null,
+      "estimatedHoldingAmount": null,
+      "status": "paid",
+      "source": {
+        "provider": "Yahoo Finance dividend history",
+        "url": "https://finance.yahoo.com/quote/NEN/history/?filter=div"
+      },
+      "retrievedAt": "2026-09-08T23:57:55Z"
+    },
+    {
       "id": "yahoo:NEU:2026-06-15",
       "symbol": "NEU",
       "name": "NewMarket Corp Common Stock",
@@ -351824,6 +353284,26 @@
       "retrievedAt": "2026-09-08T23:57:55Z"
     },
     {
+      "id": "yahoo:OCCIM:2026-06-15",
+      "symbol": "OCCIM",
+      "name": "OFS Credit Company Inc. 7.875% Series F Term Preferred Stock",
+      "market": "us",
+      "declarationDate": null,
+      "exDividendDate": "2026-06-15",
+      "recordDate": null,
+      "paymentDate": "2026-06-15",
+      "amountPerShare": 0.164,
+      "currency": "USD",
+      "eligibleShares": null,
+      "estimatedHoldingAmount": null,
+      "status": "paid",
+      "source": {
+        "provider": "Yahoo Finance dividend history",
+        "url": "https://finance.yahoo.com/quote/OCCIM/history/?filter=div"
+      },
+      "retrievedAt": "2026-09-08T23:57:55Z"
+    },
+    {
       "id": "yahoo:OCCIN:2026-06-15",
       "symbol": "OCCIN",
       "name": "OFS Credit Company Inc. 5.25% Series E Term Preferred Stock Due 2026",
@@ -351980,6 +353460,26 @@
       "source": {
         "provider": "Yahoo Finance dividend history",
         "url": "https://finance.yahoo.com/quote/OXLCI/history/?filter=div"
+      },
+      "retrievedAt": "2026-09-05T04:36:07Z"
+    },
+    {
+      "id": "yahoo:OXLCL:2026-06-15",
+      "symbol": "OXLCL",
+      "name": "Oxford Lane Capital Corp. 6.75% Notes due 2031",
+      "market": "us",
+      "declarationDate": null,
+      "exDividendDate": "2026-06-15",
+      "recordDate": null,
+      "paymentDate": "2026-06-15",
+      "amountPerShare": 0.422,
+      "currency": "USD",
+      "eligibleShares": null,
+      "estimatedHoldingAmount": null,
+      "status": "paid",
+      "source": {
+        "provider": "Yahoo Finance dividend history",
+        "url": "https://finance.yahoo.com/quote/OXLCL/history/?filter=div"
       },
       "retrievedAt": "2026-09-05T04:36:07Z"
     },
@@ -356884,26 +358384,6 @@
       "retrievedAt": "2026-12-28T02:08:44Z"
     },
     {
-      "id": "yahoo:0G2C:2026-06-17",
-      "symbol": "0G2C",
-      "name": "Societe Marseillaise du Tunnel Prado Carenage SA",
-      "market": "uk",
-      "declarationDate": null,
-      "exDividendDate": "2026-06-17",
-      "recordDate": null,
-      "paymentDate": "2026-06-17",
-      "amountPerShare": 2.3,
-      "currency": "EUR",
-      "eligibleShares": null,
-      "estimatedHoldingAmount": null,
-      "status": "paid",
-      "source": {
-        "provider": "Yahoo Finance dividend history",
-        "url": "https://finance.yahoo.com/quote/0G2C.L/history/?filter=div"
-      },
-      "retrievedAt": "2026-09-08T00:02:02Z"
-    },
-    {
       "id": "yahoo:0J72:2026-06-17",
       "symbol": "0J72",
       "name": "Huntington Bancshares Incorporated",
@@ -360864,6 +362344,26 @@
       "retrievedAt": "2026-09-08T00:02:02Z"
     },
     {
+      "id": "yahoo:GBLI:2026-06-18",
+      "symbol": "GBLI",
+      "name": "Global Indemnity Group LLC Class A Common Stock",
+      "market": "us",
+      "declarationDate": null,
+      "exDividendDate": "2026-06-18",
+      "recordDate": null,
+      "paymentDate": "2026-06-18",
+      "amountPerShare": 0.35,
+      "currency": "USD",
+      "eligibleShares": null,
+      "estimatedHoldingAmount": null,
+      "status": "paid",
+      "source": {
+        "provider": "Yahoo Finance dividend history",
+        "url": "https://finance.yahoo.com/quote/GBLI/history/?filter=div"
+      },
+      "retrievedAt": "2026-09-08T00:02:02Z"
+    },
+    {
       "id": "yahoo:GDXY:2026-06-18",
       "symbol": "GDXY",
       "name": "YieldMax Gold Miners Option Income Strategy ETF",
@@ -361340,6 +362840,26 @@
       "source": {
         "provider": "Yahoo Finance dividend history",
         "url": "https://finance.yahoo.com/quote/IOYY/history/?filter=div"
+      },
+      "retrievedAt": "2026-12-22T03:16:16Z"
+    },
+    {
+      "id": "yahoo:IPB:2026-06-18",
+      "symbol": "IPB",
+      "name": "Merrill Lynch & Co., Inc. 6.0518% Index Plus Trust Certificates Series 2003-1",
+      "market": "us",
+      "declarationDate": null,
+      "exDividendDate": "2026-06-18",
+      "recordDate": null,
+      "paymentDate": "2026-06-18",
+      "amountPerShare": 0.757,
+      "currency": "USD",
+      "eligibleShares": null,
+      "estimatedHoldingAmount": null,
+      "status": "paid",
+      "source": {
+        "provider": "Yahoo Finance dividend history",
+        "url": "https://finance.yahoo.com/quote/IPB/history/?filter=div"
       },
       "retrievedAt": "2026-12-22T03:16:16Z"
     },
@@ -372120,6 +373640,26 @@
       "source": {
         "provider": "Yahoo Finance dividend history",
         "url": "https://finance.yahoo.com/quote/0N9P.L/history/?filter=div"
+      },
+      "retrievedAt": "2026-09-05T04:36:07Z"
+    },
+    {
+      "id": "yahoo:0OPN:2026-06-23",
+      "symbol": "0OPN",
+      "name": "Compagnie de l'Odet SE",
+      "market": "uk",
+      "declarationDate": null,
+      "exDividendDate": "2026-06-23",
+      "recordDate": null,
+      "paymentDate": "2026-06-23",
+      "amountPerShare": 4.8,
+      "currency": "EUR",
+      "eligibleShares": null,
+      "estimatedHoldingAmount": null,
+      "status": "paid",
+      "source": {
+        "provider": "Yahoo Finance dividend history",
+        "url": "https://finance.yahoo.com/quote/0OPN.L/history/?filter=div"
       },
       "retrievedAt": "2026-09-05T04:36:07Z"
     },
@@ -395184,26 +396724,6 @@
       "retrievedAt": "2026-09-05T02:53:09Z"
     },
     {
-      "id": "yahoo:0HDQ:2026-06-29",
-      "symbol": "0HDQ",
-      "name": "Synergie SA",
-      "market": "uk",
-      "declarationDate": null,
-      "exDividendDate": "2026-06-29",
-      "recordDate": null,
-      "paymentDate": "2026-06-29",
-      "amountPerShare": 0.6,
-      "currency": "EUR",
-      "eligibleShares": null,
-      "estimatedHoldingAmount": null,
-      "status": "paid",
-      "source": {
-        "provider": "Yahoo Finance dividend history",
-        "url": "https://finance.yahoo.com/quote/0HDQ.L/history/?filter=div"
-      },
-      "retrievedAt": "2026-09-05T02:53:09Z"
-    },
-    {
       "id": "yahoo:0IIB:2026-06-29",
       "symbol": "0IIB",
       "name": "Vivmark Residential",
@@ -395240,6 +396760,26 @@
       "source": {
         "provider": "Yahoo Finance dividend history",
         "url": "https://finance.yahoo.com/quote/0NMO.L/history/?filter=div"
+      },
+      "retrievedAt": "2026-09-08T23:57:55Z"
+    },
+    {
+      "id": "yahoo:0NZN:2026-06-29",
+      "symbol": "0NZN",
+      "name": "Robertet SA",
+      "market": "uk",
+      "declarationDate": null,
+      "exDividendDate": "2026-06-29",
+      "recordDate": null,
+      "paymentDate": "2026-06-29",
+      "amountPerShare": 12.0,
+      "currency": "EUR",
+      "eligibleShares": null,
+      "estimatedHoldingAmount": null,
+      "status": "paid",
+      "source": {
+        "provider": "Yahoo Finance dividend history",
+        "url": "https://finance.yahoo.com/quote/0NZN.L/history/?filter=div"
       },
       "retrievedAt": "2026-09-08T23:57:55Z"
     },
@@ -404124,6 +405664,26 @@
       "retrievedAt": "2026-09-06T23:33:32Z"
     },
     {
+      "id": "yahoo:BANFP:2026-06-30",
+      "symbol": "BANFP",
+      "name": "BancFirst Corporation - BFC Capital Trust II Cumulative Trust Preferred Securities",
+      "market": "us",
+      "declarationDate": null,
+      "exDividendDate": "2026-06-30",
+      "recordDate": null,
+      "paymentDate": "2026-06-30",
+      "amountPerShare": 0.45,
+      "currency": "USD",
+      "eligibleShares": null,
+      "estimatedHoldingAmount": null,
+      "status": "paid",
+      "source": {
+        "provider": "Yahoo Finance dividend history",
+        "url": "https://finance.yahoo.com/quote/BANFP/history/?filter=div"
+      },
+      "retrievedAt": "2026-09-08T23:57:55Z"
+    },
+    {
       "id": "yahoo:BDIV:2026-06-30",
       "symbol": "BDIV",
       "name": "AAM Brentview Dividend Growth ETF",
@@ -406162,6 +407722,26 @@
         "url": "https://finance.yahoo.com/quote/GHI/history/?filter=div"
       },
       "retrievedAt": "2026-09-05T23:39:55Z"
+    },
+    {
+      "id": "yahoo:GJT:2026-06-30",
+      "symbol": "GJT",
+      "name": "Synthetic Fixed-Income Securities Inc. Floating Rate Structured Repackaged Asset-Backed Trust Securities Certificates Series 2006-3",
+      "market": "us",
+      "declarationDate": null,
+      "exDividendDate": "2026-06-30",
+      "recordDate": null,
+      "paymentDate": "2026-06-30",
+      "amountPerShare": 0.094,
+      "currency": "USD",
+      "eligibleShares": null,
+      "estimatedHoldingAmount": null,
+      "status": "paid",
+      "source": {
+        "provider": "Yahoo Finance dividend history",
+        "url": "https://finance.yahoo.com/quote/GJT/history/?filter=div"
+      },
+      "retrievedAt": "2026-09-08T00:02:02Z"
     },
     {
       "id": "yahoo:GMOC:2026-06-30",
@@ -410064,6 +411644,26 @@
       "retrievedAt": "2026-09-10T23:47:18Z"
     },
     {
+      "id": "yahoo:0F8T:2026-07-01",
+      "symbol": "0F8T",
+      "name": "HEXAOM SA",
+      "market": "uk",
+      "declarationDate": null,
+      "exDividendDate": "2026-07-01",
+      "recordDate": null,
+      "paymentDate": "2026-07-01",
+      "amountPerShare": 0.8,
+      "currency": "EUR",
+      "eligibleShares": null,
+      "estimatedHoldingAmount": null,
+      "status": "paid",
+      "source": {
+        "provider": "Yahoo Finance dividend history",
+        "url": "https://finance.yahoo.com/quote/0F8T.L/history/?filter=div"
+      },
+      "retrievedAt": "2026-09-05T02:53:09Z"
+    },
+    {
       "id": "yahoo:0H9N:2026-07-01",
       "symbol": "0H9N",
       "name": "AECOM",
@@ -410160,6 +411760,26 @@
       "source": {
         "provider": "Yahoo Finance dividend history",
         "url": "https://finance.yahoo.com/quote/0IL1.L/history/?filter=div"
+      },
+      "retrievedAt": "2026-09-05T02:53:09Z"
+    },
+    {
+      "id": "yahoo:0IX0:2026-07-01",
+      "symbol": "0IX0",
+      "name": "GL events SA",
+      "market": "uk",
+      "declarationDate": null,
+      "exDividendDate": "2026-07-01",
+      "recordDate": null,
+      "paymentDate": "2026-07-01",
+      "amountPerShare": 1.0,
+      "currency": "EUR",
+      "eligibleShares": null,
+      "estimatedHoldingAmount": null,
+      "status": "paid",
+      "source": {
+        "provider": "Yahoo Finance dividend history",
+        "url": "https://finance.yahoo.com/quote/0IX0.L/history/?filter=div"
       },
       "retrievedAt": "2026-09-05T02:53:09Z"
     },
@@ -424124,6 +425744,26 @@
       "retrievedAt": "2026-09-05T02:53:09Z"
     },
     {
+      "id": "yahoo:0LSO:2026-07-02",
+      "symbol": "0LSO",
+      "name": "Wabash National Corporation",
+      "market": "uk",
+      "declarationDate": null,
+      "exDividendDate": "2026-07-02",
+      "recordDate": null,
+      "paymentDate": "2026-07-02",
+      "amountPerShare": 0.08,
+      "currency": "USD",
+      "eligibleShares": null,
+      "estimatedHoldingAmount": null,
+      "status": "paid",
+      "source": {
+        "provider": "Yahoo Finance dividend history",
+        "url": "https://finance.yahoo.com/quote/0LSO.L/history/?filter=div"
+      },
+      "retrievedAt": "2026-09-05T02:53:09Z"
+    },
+    {
       "id": "yahoo:ABM:2026-07-02",
       "symbol": "ABM",
       "name": "ABM Industries Incorporated Common Stock",
@@ -427102,26 +428742,6 @@
         "url": "https://finance.yahoo.com/quote/RSG/history/?filter=div"
       },
       "retrievedAt": "2026-09-09T23:52:50Z"
-    },
-    {
-      "id": "yahoo:RTAI:2026-07-02",
-      "symbol": "RTAI",
-      "name": "Rareview Tax Advantaged Income ETF",
-      "market": "us",
-      "declarationDate": null,
-      "exDividendDate": "2026-07-02",
-      "recordDate": null,
-      "paymentDate": "2026-07-02",
-      "amountPerShare": 0.082,
-      "currency": "USD",
-      "eligibleShares": null,
-      "estimatedHoldingAmount": null,
-      "status": "paid",
-      "source": {
-        "provider": "Yahoo Finance dividend history",
-        "url": "https://finance.yahoo.com/quote/RTAI/history/?filter=div"
-      },
-      "retrievedAt": "2026-12-25T02:14:50Z"
     },
     {
       "id": "yahoo:RTRE:2026-07-02",
@@ -430584,24 +432204,24 @@
       "retrievedAt": "2026-09-05T04:36:07Z"
     },
     {
-      "id": "yahoo:0OR2:2026-07-08",
-      "symbol": "0OR2",
-      "name": "LNA Sante SA",
+      "id": "yahoo:0OG6:2026-07-08",
+      "symbol": "0OG6",
+      "name": "Seche Environnement SA",
       "market": "uk",
       "declarationDate": null,
       "exDividendDate": "2026-07-08",
       "recordDate": null,
       "paymentDate": "2026-07-08",
-      "amountPerShare": 0.95,
+      "amountPerShare": 1.2,
       "currency": "EUR",
       "eligibleShares": null,
       "estimatedHoldingAmount": null,
       "status": "paid",
       "source": {
         "provider": "Yahoo Finance dividend history",
-        "url": "https://finance.yahoo.com/quote/0OR2.L/history/?filter=div"
+        "url": "https://finance.yahoo.com/quote/0OG6.L/history/?filter=div"
       },
-      "retrievedAt": "2026-09-05T04:36:07Z"
+      "retrievedAt": "2026-09-08T00:02:02Z"
     },
     {
       "id": "yahoo:AGGA:2026-07-08",
@@ -435584,26 +437204,6 @@
       "retrievedAt": "2026-09-05T02:53:09Z"
     },
     {
-      "id": "yahoo:0IWU:2026-07-13",
-      "symbol": "0IWU",
-      "name": "Fabasoft AG",
-      "market": "uk",
-      "declarationDate": null,
-      "exDividendDate": "2026-07-13",
-      "recordDate": null,
-      "paymentDate": "2026-07-13",
-      "amountPerShare": 0.5,
-      "currency": "EUR",
-      "eligibleShares": null,
-      "estimatedHoldingAmount": null,
-      "status": "paid",
-      "source": {
-        "provider": "Yahoo Finance dividend history",
-        "url": "https://finance.yahoo.com/quote/0IWU.L/history/?filter=div"
-      },
-      "retrievedAt": "2026-09-08T23:57:55Z"
-    },
-    {
       "id": "yahoo:0J5Z:2026-07-13",
       "symbol": "0J5Z",
       "name": "Hormel Foods Corporation",
@@ -437464,6 +439064,46 @@
       "retrievedAt": "2026-12-21T01:05:20Z"
     },
     {
+      "id": "yahoo:GJO:2026-07-14",
+      "symbol": "GJO",
+      "name": "Synthetic Fixed-Income Securities Inc. on behalf of STRATS(SM) Trust for Wal-Mart Stores Inc. Securities Series 2004-5",
+      "market": "us",
+      "declarationDate": null,
+      "exDividendDate": "2026-07-14",
+      "recordDate": null,
+      "paymentDate": "2026-07-14",
+      "amountPerShare": 0.092,
+      "currency": "USD",
+      "eligibleShares": null,
+      "estimatedHoldingAmount": null,
+      "status": "paid",
+      "source": {
+        "provider": "Yahoo Finance dividend history",
+        "url": "https://finance.yahoo.com/quote/GJO/history/?filter=div"
+      },
+      "retrievedAt": "2026-09-08T23:57:55Z"
+    },
+    {
+      "id": "yahoo:GJR:2026-07-14",
+      "symbol": "GJR",
+      "name": "Synthetic Fixed-Income Securities Inc. STRATS Trust for Procter&Gamble Securities Series 2006-1",
+      "market": "us",
+      "declarationDate": null,
+      "exDividendDate": "2026-07-14",
+      "recordDate": null,
+      "paymentDate": "2026-07-14",
+      "amountPerShare": 0.092,
+      "currency": "USD",
+      "eligibleShares": null,
+      "estimatedHoldingAmount": null,
+      "status": "paid",
+      "source": {
+        "provider": "Yahoo Finance dividend history",
+        "url": "https://finance.yahoo.com/quote/GJR/history/?filter=div"
+      },
+      "retrievedAt": "2026-09-08T00:02:02Z"
+    },
+    {
       "id": "yahoo:GJS:2026-07-14",
       "symbol": "GJS",
       "name": "Goldman Sachs Group Securities STRATS Trust for Goldman Sachs Group Securities Series 2006-2",
@@ -439064,26 +440704,6 @@
       "retrievedAt": "2026-09-06T23:33:32Z"
     },
     {
-      "id": "yahoo:BPOPM:2026-07-15",
-      "symbol": "BPOPM",
-      "name": "Popular Inc. Popular Capital Trust II - 6.125% Cumulative Monthly Income Trust Preferred Securities",
-      "market": "us",
-      "declarationDate": null,
-      "exDividendDate": "2026-07-15",
-      "recordDate": null,
-      "paymentDate": "2026-07-15",
-      "amountPerShare": 0.128,
-      "currency": "USD",
-      "eligibleShares": null,
-      "estimatedHoldingAmount": null,
-      "status": "paid",
-      "source": {
-        "provider": "Yahoo Finance dividend history",
-        "url": "https://finance.yahoo.com/quote/BPOPM/history/?filter=div"
-      },
-      "retrievedAt": "2026-09-05T04:36:07Z"
-    },
-    {
       "id": "yahoo:BST:2026-07-15",
       "symbol": "BST",
       "name": "BlackRock Science and Technology Trust Common Shares of Beneficial Interest",
@@ -439120,6 +440740,26 @@
       "source": {
         "provider": "Yahoo Finance dividend history",
         "url": "https://finance.yahoo.com/quote/BSTZ/history/?filter=div"
+      },
+      "retrievedAt": "2026-09-06T23:33:32Z"
+    },
+    {
+      "id": "yahoo:BTSGU:2026-07-15",
+      "symbol": "BTSGU",
+      "name": "BrightSpring Health Services Inc. Tangible Equity Unit",
+      "market": "us",
+      "declarationDate": null,
+      "exDividendDate": "2026-07-15",
+      "recordDate": null,
+      "paymentDate": "2026-07-15",
+      "amountPerShare": 0.844,
+      "currency": "USD",
+      "eligibleShares": null,
+      "estimatedHoldingAmount": null,
+      "status": "paid",
+      "source": {
+        "provider": "Yahoo Finance dividend history",
+        "url": "https://finance.yahoo.com/quote/BTSGU/history/?filter=div"
       },
       "retrievedAt": "2026-09-06T23:33:32Z"
     },
@@ -440644,6 +442284,26 @@
       "retrievedAt": "2026-09-08T23:57:55Z"
     },
     {
+      "id": "yahoo:MLCIL:2026-07-15",
+      "symbol": "MLCIL",
+      "name": "Mount Logan Capital Inc. 8.00% Notes Due 2031",
+      "market": "us",
+      "declarationDate": null,
+      "exDividendDate": "2026-07-15",
+      "recordDate": null,
+      "paymentDate": "2026-07-15",
+      "amountPerShare": 0.5,
+      "currency": "USD",
+      "eligibleShares": null,
+      "estimatedHoldingAmount": null,
+      "status": "paid",
+      "source": {
+        "provider": "Yahoo Finance dividend history",
+        "url": "https://finance.yahoo.com/quote/MLCIL/history/?filter=div"
+      },
+      "retrievedAt": "2026-09-05T23:39:55Z"
+    },
+    {
       "id": "yahoo:MMD:2026-07-15",
       "symbol": "MMD",
       "name": "NYLIM MacKay DefinedTerm Muni Opportunities Fund Common Shares",
@@ -441564,6 +443224,26 @@
       "retrievedAt": "2026-09-08T23:57:55Z"
     },
     {
+      "id": "yahoo:OCCIM:2026-07-15",
+      "symbol": "OCCIM",
+      "name": "OFS Credit Company Inc. 7.875% Series F Term Preferred Stock",
+      "market": "us",
+      "declarationDate": null,
+      "exDividendDate": "2026-07-15",
+      "recordDate": null,
+      "paymentDate": "2026-07-15",
+      "amountPerShare": 0.164,
+      "currency": "USD",
+      "eligibleShares": null,
+      "estimatedHoldingAmount": null,
+      "status": "paid",
+      "source": {
+        "provider": "Yahoo Finance dividend history",
+        "url": "https://finance.yahoo.com/quote/OCCIM/history/?filter=div"
+      },
+      "retrievedAt": "2026-09-08T23:57:55Z"
+    },
+    {
       "id": "yahoo:OCCIN:2026-07-15",
       "symbol": "OCCIN",
       "name": "OFS Credit Company Inc. 5.25% Series E Term Preferred Stock Due 2026",
@@ -441622,6 +443302,26 @@
         "url": "https://finance.yahoo.com/quote/OPP/history/?filter=div"
       },
       "retrievedAt": "2026-09-08T00:02:02Z"
+    },
+    {
+      "id": "yahoo:OXSQG:2026-07-15",
+      "symbol": "OXSQG",
+      "name": "Oxford Square Capital Corp. 5.50% Notes due 2028",
+      "market": "us",
+      "declarationDate": null,
+      "exDividendDate": "2026-07-15",
+      "recordDate": null,
+      "paymentDate": "2026-07-15",
+      "amountPerShare": 0.344,
+      "currency": "USD",
+      "eligibleShares": null,
+      "estimatedHoldingAmount": null,
+      "status": "paid",
+      "source": {
+        "provider": "Yahoo Finance dividend history",
+        "url": "https://finance.yahoo.com/quote/OXSQG/history/?filter=div"
+      },
+      "retrievedAt": "2026-09-10T23:47:18Z"
     },
     {
       "id": "yahoo:OXSQH:2026-07-15",
@@ -443760,6 +445460,26 @@
       "source": {
         "provider": "Yahoo Finance dividend history",
         "url": "https://finance.yahoo.com/quote/REGCO/history/?filter=div"
+      },
+      "retrievedAt": "2026-09-09T23:52:50Z"
+    },
+    {
+      "id": "yahoo:REGCP:2026-07-16",
+      "symbol": "REGCP",
+      "name": "Regency Centers Corporation 6.25% Series A Cumulative Redeemable Preferred Stock",
+      "market": "us",
+      "declarationDate": null,
+      "exDividendDate": "2026-07-16",
+      "recordDate": null,
+      "paymentDate": "2026-07-16",
+      "amountPerShare": 0.391,
+      "currency": "USD",
+      "eligibleShares": null,
+      "estimatedHoldingAmount": null,
+      "status": "paid",
+      "source": {
+        "provider": "Yahoo Finance dividend history",
+        "url": "https://finance.yahoo.com/quote/REGCP/history/?filter=div"
       },
       "retrievedAt": "2026-09-09T23:52:50Z"
     },
@@ -464904,6 +466624,26 @@
       "retrievedAt": "2026-09-05T02:53:09Z"
     },
     {
+      "id": "yahoo:0LD4:2026-07-31",
+      "symbol": "0LD4",
+      "name": "Tanger Inc.",
+      "market": "uk",
+      "declarationDate": null,
+      "exDividendDate": "2026-07-31",
+      "recordDate": null,
+      "paymentDate": "2026-07-31",
+      "amountPerShare": 0.3125,
+      "currency": "USD",
+      "eligibleShares": null,
+      "estimatedHoldingAmount": null,
+      "status": "paid",
+      "source": {
+        "provider": "Yahoo Finance dividend history",
+        "url": "https://finance.yahoo.com/quote/0LD4.L/history/?filter=div"
+      },
+      "retrievedAt": "2026-09-05T02:53:09Z"
+    },
+    {
       "id": "yahoo:0LD9:2026-07-31",
       "symbol": "0LD9",
       "name": "Targa Resources Corp.",
@@ -466722,6 +468462,26 @@
         "url": "https://finance.yahoo.com/quote/GIAX/history/?filter=div"
       },
       "retrievedAt": "2026-12-21T01:05:20Z"
+    },
+    {
+      "id": "yahoo:GJT:2026-07-31",
+      "symbol": "GJT",
+      "name": "Synthetic Fixed-Income Securities Inc. Floating Rate Structured Repackaged Asset-Backed Trust Securities Certificates Series 2006-3",
+      "market": "us",
+      "declarationDate": null,
+      "exDividendDate": "2026-07-31",
+      "recordDate": null,
+      "paymentDate": "2026-07-31",
+      "amountPerShare": 0.096,
+      "currency": "USD",
+      "eligibleShares": null,
+      "estimatedHoldingAmount": null,
+      "status": "paid",
+      "source": {
+        "provider": "Yahoo Finance dividend history",
+        "url": "https://finance.yahoo.com/quote/GJT/history/?filter=div"
+      },
+      "retrievedAt": "2026-09-08T00:02:02Z"
     },
     {
       "id": "yahoo:GMOC:2026-07-31",
@@ -482404,6 +484164,26 @@
       "retrievedAt": "2026-12-20T00:35:16Z"
     },
     {
+      "id": "yahoo:CCEC:2026-08-04",
+      "symbol": "CCEC",
+      "name": "Capital Clean Energy Carriers Corp. Common Share",
+      "market": "us",
+      "declarationDate": null,
+      "exDividendDate": "2026-08-04",
+      "recordDate": null,
+      "paymentDate": "2026-08-04",
+      "amountPerShare": 0.15,
+      "currency": "USD",
+      "eligibleShares": null,
+      "estimatedHoldingAmount": null,
+      "status": "paid",
+      "source": {
+        "provider": "Yahoo Finance dividend history",
+        "url": "https://finance.yahoo.com/quote/CCEC/history/?filter=div"
+      },
+      "retrievedAt": "2026-09-06T23:33:32Z"
+    },
+    {
       "id": "yahoo:CIVB:2026-08-04",
       "symbol": "CIVB",
       "name": "Civista Bancshares Inc. Common Stock",
@@ -483340,26 +485120,6 @@
       "source": {
         "provider": "Yahoo Finance dividend history",
         "url": "https://finance.yahoo.com/quote/RMME/history/?filter=div"
-      },
-      "retrievedAt": "2026-12-25T02:14:50Z"
-    },
-    {
-      "id": "yahoo:RTAI:2026-08-04",
-      "symbol": "RTAI",
-      "name": "Rareview Tax Advantaged Income ETF",
-      "market": "us",
-      "declarationDate": null,
-      "exDividendDate": "2026-08-04",
-      "recordDate": null,
-      "paymentDate": "2026-08-04",
-      "amountPerShare": 0.082,
-      "currency": "USD",
-      "eligibleShares": null,
-      "estimatedHoldingAmount": null,
-      "status": "paid",
-      "source": {
-        "provider": "Yahoo Finance dividend history",
-        "url": "https://finance.yahoo.com/quote/RTAI/history/?filter=div"
       },
       "retrievedAt": "2026-12-25T02:14:50Z"
     },
@@ -488160,6 +489920,26 @@
       "source": {
         "provider": "Yahoo Finance dividend history",
         "url": "https://finance.yahoo.com/quote/DAN/history/?filter=div"
+      },
+      "retrievedAt": "2026-09-08T00:02:02Z"
+    },
+    {
+      "id": "yahoo:DIT:2026-08-07",
+      "symbol": "DIT",
+      "name": "AMCON Distributing Company Common Stock",
+      "market": "us",
+      "declarationDate": null,
+      "exDividendDate": "2026-08-07",
+      "recordDate": null,
+      "paymentDate": "2026-08-07",
+      "amountPerShare": 0.12,
+      "currency": "USD",
+      "eligibleShares": null,
+      "estimatedHoldingAmount": null,
+      "status": "paid",
+      "source": {
+        "provider": "Yahoo Finance dividend history",
+        "url": "https://finance.yahoo.com/quote/DIT/history/?filter=div"
       },
       "retrievedAt": "2026-09-08T00:02:02Z"
     },
@@ -498524,26 +500304,6 @@
       "retrievedAt": "2026-09-06T23:33:32Z"
     },
     {
-      "id": "yahoo:BPOPM:2026-08-14",
-      "symbol": "BPOPM",
-      "name": "Popular Inc. Popular Capital Trust II - 6.125% Cumulative Monthly Income Trust Preferred Securities",
-      "market": "us",
-      "declarationDate": null,
-      "exDividendDate": "2026-08-14",
-      "recordDate": null,
-      "paymentDate": "2026-08-14",
-      "amountPerShare": 0.128,
-      "currency": "USD",
-      "eligibleShares": null,
-      "estimatedHoldingAmount": null,
-      "status": "paid",
-      "source": {
-        "provider": "Yahoo Finance dividend history",
-        "url": "https://finance.yahoo.com/quote/BPOPM/history/?filter=div"
-      },
-      "retrievedAt": "2026-09-05T04:36:07Z"
-    },
-    {
       "id": "yahoo:BRKRP:2026-08-14",
       "symbol": "BRKRP",
       "name": "Bruker Corporation 6.375% Mandatory Convertible Preferred Stock Series A",
@@ -498784,6 +500544,26 @@
       "retrievedAt": "2026-09-06T23:33:32Z"
     },
     {
+      "id": "yahoo:CCNEP:2026-08-14",
+      "symbol": "CCNEP",
+      "name": "CNB Financial Corporation Depositary Shares each representing a 1/40th ownership interest in a share of 7.125% Series A Fixed-Rate Non-Cumulative Perpetual Preferred Stock",
+      "market": "us",
+      "declarationDate": null,
+      "exDividendDate": "2026-08-14",
+      "recordDate": null,
+      "paymentDate": "2026-08-14",
+      "amountPerShare": 0.445,
+      "currency": "USD",
+      "eligibleShares": null,
+      "estimatedHoldingAmount": null,
+      "status": "paid",
+      "source": {
+        "provider": "Yahoo Finance dividend history",
+        "url": "https://finance.yahoo.com/quote/CCNEP/history/?filter=div"
+      },
+      "retrievedAt": "2026-09-06T23:33:32Z"
+    },
+    {
       "id": "yahoo:CF:2026-08-14",
       "symbol": "CF",
       "name": "CF Industries Holdings Inc. Common Stock",
@@ -498980,6 +500760,26 @@
       "source": {
         "provider": "Yahoo Finance dividend history",
         "url": "https://finance.yahoo.com/quote/CNOB/history/?filter=div"
+      },
+      "retrievedAt": "2026-09-06T23:33:32Z"
+    },
+    {
+      "id": "yahoo:CNOBP:2026-08-14",
+      "symbol": "CNOBP",
+      "name": "ConnectOne Bancorp Inc. Depositary Shares each representing a 1/40th interest in a share of 5.25% Fixed-Rate Reset Non-Cumulative Perpetual Preferred Stock Series A",
+      "market": "us",
+      "declarationDate": null,
+      "exDividendDate": "2026-08-14",
+      "recordDate": null,
+      "paymentDate": "2026-08-14",
+      "amountPerShare": 0.328,
+      "currency": "USD",
+      "eligibleShares": null,
+      "estimatedHoldingAmount": null,
+      "status": "paid",
+      "source": {
+        "provider": "Yahoo Finance dividend history",
+        "url": "https://finance.yahoo.com/quote/CNOBP/history/?filter=div"
       },
       "retrievedAt": "2026-09-06T23:33:32Z"
     },
@@ -499922,6 +501722,46 @@
         "url": "https://finance.yahoo.com/quote/GIB/history/?filter=div"
       },
       "retrievedAt": "2026-09-05T04:36:07Z"
+    },
+    {
+      "id": "yahoo:GJO:2026-08-14",
+      "symbol": "GJO",
+      "name": "Synthetic Fixed-Income Securities Inc. on behalf of STRATS(SM) Trust for Wal-Mart Stores Inc. Securities Series 2004-5",
+      "market": "us",
+      "declarationDate": null,
+      "exDividendDate": "2026-08-14",
+      "recordDate": null,
+      "paymentDate": "2026-08-14",
+      "amountPerShare": 0.094,
+      "currency": "USD",
+      "eligibleShares": null,
+      "estimatedHoldingAmount": null,
+      "status": "paid",
+      "source": {
+        "provider": "Yahoo Finance dividend history",
+        "url": "https://finance.yahoo.com/quote/GJO/history/?filter=div"
+      },
+      "retrievedAt": "2026-09-08T23:57:55Z"
+    },
+    {
+      "id": "yahoo:GJR:2026-08-14",
+      "symbol": "GJR",
+      "name": "Synthetic Fixed-Income Securities Inc. STRATS Trust for Procter&Gamble Securities Series 2006-1",
+      "market": "us",
+      "declarationDate": null,
+      "exDividendDate": "2026-08-14",
+      "recordDate": null,
+      "paymentDate": "2026-08-14",
+      "amountPerShare": 0.097,
+      "currency": "USD",
+      "eligibleShares": null,
+      "estimatedHoldingAmount": null,
+      "status": "paid",
+      "source": {
+        "provider": "Yahoo Finance dividend history",
+        "url": "https://finance.yahoo.com/quote/GJR/history/?filter=div"
+      },
+      "retrievedAt": "2026-09-08T00:02:02Z"
     },
     {
       "id": "yahoo:GJS:2026-08-14",
@@ -501924,6 +503764,26 @@
       "retrievedAt": "2026-09-08T23:57:55Z"
     },
     {
+      "id": "yahoo:OCCIM:2026-08-14",
+      "symbol": "OCCIM",
+      "name": "OFS Credit Company Inc. 7.875% Series F Term Preferred Stock",
+      "market": "us",
+      "declarationDate": null,
+      "exDividendDate": "2026-08-14",
+      "recordDate": null,
+      "paymentDate": "2026-08-14",
+      "amountPerShare": 0.164,
+      "currency": "USD",
+      "eligibleShares": null,
+      "estimatedHoldingAmount": null,
+      "status": "paid",
+      "source": {
+        "provider": "Yahoo Finance dividend history",
+        "url": "https://finance.yahoo.com/quote/OCCIM/history/?filter=div"
+      },
+      "retrievedAt": "2026-09-08T23:57:55Z"
+    },
+    {
       "id": "yahoo:OCCIN:2026-08-14",
       "symbol": "OCCIN",
       "name": "OFS Credit Company Inc. 5.25% Series E Term Preferred Stock Due 2026",
@@ -502260,6 +504120,26 @@
       "source": {
         "provider": "Yahoo Finance dividend history",
         "url": "https://finance.yahoo.com/quote/PSTL/history/?filter=div"
+      },
+      "retrievedAt": "2026-09-09T23:52:50Z"
+    },
+    {
+      "id": "yahoo:PYT:2026-08-14",
+      "symbol": "PYT",
+      "name": "PPlus Tr GSC-2 Tr Ctf Fltg Rate",
+      "market": "us",
+      "declarationDate": null,
+      "exDividendDate": "2026-08-14",
+      "recordDate": null,
+      "paymentDate": "2026-08-14",
+      "amountPerShare": 0.311,
+      "currency": "USD",
+      "eligibleShares": null,
+      "estimatedHoldingAmount": null,
+      "status": "paid",
+      "source": {
+        "provider": "Yahoo Finance dividend history",
+        "url": "https://finance.yahoo.com/quote/PYT/history/?filter=div"
       },
       "retrievedAt": "2026-09-09T23:52:50Z"
     },
@@ -502620,26 +504500,6 @@
       "source": {
         "provider": "Yahoo Finance dividend history",
         "url": "https://finance.yahoo.com/quote/RWAYI/history/?filter=div"
-      },
-      "retrievedAt": "2026-09-09T23:52:50Z"
-    },
-    {
-      "id": "yahoo:RWAYL:2026-08-14",
-      "symbol": "RWAYL",
-      "name": "Runway Growth Finance Corp. 7.50% Notes due 2027",
-      "market": "us",
-      "declarationDate": null,
-      "exDividendDate": "2026-08-14",
-      "recordDate": null,
-      "paymentDate": "2026-08-14",
-      "amountPerShare": 0.469,
-      "currency": "USD",
-      "eligibleShares": null,
-      "estimatedHoldingAmount": null,
-      "status": "paid",
-      "source": {
-        "provider": "Yahoo Finance dividend history",
-        "url": "https://finance.yahoo.com/quote/RWAYL/history/?filter=div"
       },
       "retrievedAt": "2026-09-09T23:52:50Z"
     },
@@ -513644,6 +515504,26 @@
       "retrievedAt": "2026-09-05T02:53:09Z"
     },
     {
+      "id": "yahoo:0IRN:2026-08-21",
+      "symbol": "0IRN",
+      "name": "Fortune Brands Innovations, Inc.",
+      "market": "uk",
+      "declarationDate": null,
+      "exDividendDate": "2026-08-21",
+      "recordDate": null,
+      "paymentDate": "2026-08-21",
+      "amountPerShare": 0.26,
+      "currency": "USD",
+      "eligibleShares": null,
+      "estimatedHoldingAmount": null,
+      "status": "paid",
+      "source": {
+        "provider": "Yahoo Finance dividend history",
+        "url": "https://finance.yahoo.com/quote/0IRN.L/history/?filter=div"
+      },
+      "retrievedAt": "2026-09-05T02:53:09Z"
+    },
+    {
       "id": "yahoo:0J5I:2026-08-21",
       "symbol": "0J5I",
       "name": "Hilton Worldwide Holdings Inc.",
@@ -520464,26 +522344,6 @@
       "retrievedAt": "2026-09-05T02:53:09Z"
     },
     {
-      "id": "yahoo:0RJ6:2026-08-25",
-      "symbol": "0RJ6",
-      "name": "LDC SA",
-      "market": "uk",
-      "declarationDate": null,
-      "exDividendDate": "2026-08-25",
-      "recordDate": null,
-      "paymentDate": "2026-08-25",
-      "amountPerShare": 2.25,
-      "currency": "EUR",
-      "eligibleShares": null,
-      "estimatedHoldingAmount": null,
-      "status": "paid",
-      "source": {
-        "provider": "Yahoo Finance dividend history",
-        "url": "https://finance.yahoo.com/quote/0RJ6.L/history/?filter=div"
-      },
-      "retrievedAt": "2026-09-08T00:02:02Z"
-    },
-    {
       "id": "yahoo:80941.HK:2026-08-25",
       "symbol": "80941.HK",
       "name": "China Mobile Limited",
@@ -522902,6 +524762,26 @@
         "url": "https://finance.yahoo.com/quote/QSIG/history/?filter=div"
       },
       "retrievedAt": "2026-12-24T02:24:55Z"
+    },
+    {
+      "id": "yahoo:RAND:2026-08-26",
+      "symbol": "RAND",
+      "name": "Rand Capital Corporation Common Stock",
+      "market": "us",
+      "declarationDate": null,
+      "exDividendDate": "2026-08-26",
+      "recordDate": null,
+      "paymentDate": "2026-08-26",
+      "amountPerShare": 0.29,
+      "currency": "USD",
+      "eligibleShares": null,
+      "estimatedHoldingAmount": null,
+      "status": "paid",
+      "source": {
+        "provider": "Yahoo Finance dividend history",
+        "url": "https://finance.yahoo.com/quote/RAND/history/?filter=div"
+      },
+      "retrievedAt": "2026-09-09T23:52:50Z"
     },
     {
       "id": "yahoo:RDTY:2026-08-26",
@@ -527424,6 +529304,26 @@
       "retrievedAt": "2026-09-05T02:53:09Z"
     },
     {
+      "id": "yahoo:0HJH:2026-08-28",
+      "symbol": "0HJH",
+      "name": "Autoliv Inc.",
+      "market": "uk",
+      "declarationDate": null,
+      "exDividendDate": "2026-08-28",
+      "recordDate": null,
+      "paymentDate": "2026-08-28",
+      "amountPerShare": 0.87,
+      "currency": "USD",
+      "eligibleShares": null,
+      "estimatedHoldingAmount": null,
+      "status": "paid",
+      "source": {
+        "provider": "Yahoo Finance dividend history",
+        "url": "https://finance.yahoo.com/quote/0HJH.L/history/?filter=div"
+      },
+      "retrievedAt": "2026-09-05T02:53:09Z"
+    },
+    {
       "id": "yahoo:0HQN:2026-08-28",
       "symbol": "0HQN",
       "name": "Cboe Global Markets Inc",
@@ -527822,6 +529722,26 @@
         "url": "https://finance.yahoo.com/quote/0S9E.L/history/?filter=div"
       },
       "retrievedAt": "2026-09-05T04:36:07Z"
+    },
+    {
+      "id": "yahoo:0U95:2026-08-28",
+      "symbol": "0U95",
+      "name": "Essent Group Ltd.",
+      "market": "uk",
+      "declarationDate": null,
+      "exDividendDate": "2026-08-28",
+      "recordDate": null,
+      "paymentDate": "2026-08-28",
+      "amountPerShare": 0.35,
+      "currency": "USD",
+      "eligibleShares": null,
+      "estimatedHoldingAmount": null,
+      "status": "paid",
+      "source": {
+        "provider": "Yahoo Finance dividend history",
+        "url": "https://finance.yahoo.com/quote/0U95.L/history/?filter=div"
+      },
+      "retrievedAt": "2026-09-08T23:57:55Z"
     },
     {
       "id": "yahoo:0UHC:2026-08-28",
@@ -533944,6 +535864,26 @@
       "retrievedAt": "2026-09-08T00:02:02Z"
     },
     {
+      "id": "yahoo:GJT:2026-08-31",
+      "symbol": "GJT",
+      "name": "Synthetic Fixed-Income Securities Inc. Floating Rate Structured Repackaged Asset-Backed Trust Securities Certificates Series 2006-3",
+      "market": "us",
+      "declarationDate": null,
+      "exDividendDate": "2026-08-31",
+      "recordDate": null,
+      "paymentDate": "2026-08-31",
+      "amountPerShare": 0.098,
+      "currency": "USD",
+      "eligibleShares": null,
+      "estimatedHoldingAmount": null,
+      "status": "paid",
+      "source": {
+        "provider": "Yahoo Finance dividend history",
+        "url": "https://finance.yahoo.com/quote/GJT/history/?filter=div"
+      },
+      "retrievedAt": "2026-09-08T00:02:02Z"
+    },
+    {
       "id": "yahoo:GLDN:2026-08-31",
       "symbol": "GLDN",
       "name": "Nicholas Gold Income ETF",
@@ -534464,6 +536404,26 @@
       "retrievedAt": "2026-12-22T03:16:16Z"
     },
     {
+      "id": "yahoo:KFFB:2026-08-31",
+      "symbol": "KFFB",
+      "name": "Kentucky First Federal Bancorp Common Stock",
+      "market": "us",
+      "declarationDate": null,
+      "exDividendDate": "2026-08-31",
+      "recordDate": null,
+      "paymentDate": "2026-08-31",
+      "amountPerShare": 0.05,
+      "currency": "USD",
+      "eligibleShares": null,
+      "estimatedHoldingAmount": null,
+      "status": "paid",
+      "source": {
+        "provider": "Yahoo Finance dividend history",
+        "url": "https://finance.yahoo.com/quote/KFFB/history/?filter=div"
+      },
+      "retrievedAt": "2026-09-08T23:57:55Z"
+    },
+    {
       "id": "yahoo:KHPI:2026-08-31",
       "symbol": "KHPI",
       "name": "Kensington Hedged Premium Income ETF",
@@ -534902,6 +536862,26 @@
         "url": "https://finance.yahoo.com/quote/NC/history/?filter=div"
       },
       "retrievedAt": "2026-09-08T00:02:02Z"
+    },
+    {
+      "id": "yahoo:NEWTG:2026-08-31",
+      "symbol": "NEWTG",
+      "name": "NewtekOne Inc. 8.50% Fixed Rate Senior Notes due 2029",
+      "market": "us",
+      "declarationDate": null,
+      "exDividendDate": "2026-08-31",
+      "recordDate": null,
+      "paymentDate": "2026-08-31",
+      "amountPerShare": 0.531,
+      "currency": "USD",
+      "eligibleShares": null,
+      "estimatedHoldingAmount": null,
+      "status": "paid",
+      "source": {
+        "provider": "Yahoo Finance dividend history",
+        "url": "https://finance.yahoo.com/quote/NEWTG/history/?filter=div"
+      },
+      "retrievedAt": "2026-09-08T23:57:55Z"
     },
     {
       "id": "yahoo:NEWTI:2026-08-31",
@@ -536782,6 +538762,26 @@
         "url": "https://finance.yahoo.com/quote/0R3G.L/history/?filter=div"
       },
       "retrievedAt": "2026-09-08T23:57:55Z"
+    },
+    {
+      "id": "yahoo:80388.HK:2026-09-01",
+      "symbol": "80388.HK",
+      "name": "Hong Kong Exchanges & Clearing Ltd.",
+      "market": "hk",
+      "declarationDate": null,
+      "exDividendDate": "2026-09-01",
+      "recordDate": null,
+      "paymentDate": "2026-09-01",
+      "amountPerShare": 6.373281,
+      "currency": "CNY",
+      "eligibleShares": null,
+      "estimatedHoldingAmount": null,
+      "status": "paid",
+      "source": {
+        "provider": "Yahoo Finance dividend history",
+        "url": "https://finance.yahoo.com/quote/80388.HK/history/?filter=div"
+      },
+      "retrievedAt": "2026-09-05T23:39:55Z"
     },
     {
       "id": "yahoo:AAAC:2026-09-01",
@@ -550144,6 +552144,26 @@
       "retrievedAt": "2026-09-05T02:53:09Z"
     },
     {
+      "id": "yahoo:0KEC:2026-09-02",
+      "symbol": "0KEC",
+      "name": "PJT Partners, Inc. Class A",
+      "market": "uk",
+      "declarationDate": null,
+      "exDividendDate": "2026-09-02",
+      "recordDate": null,
+      "paymentDate": "2026-09-02",
+      "amountPerShare": 0.25,
+      "currency": "USD",
+      "eligibleShares": null,
+      "estimatedHoldingAmount": null,
+      "status": "paid",
+      "source": {
+        "provider": "Yahoo Finance dividend history",
+        "url": "https://finance.yahoo.com/quote/0KEC.L/history/?filter=div"
+      },
+      "retrievedAt": "2026-09-05T02:53:09Z"
+    },
+    {
       "id": "yahoo:0KEQ:2026-09-02",
       "symbol": "0KEQ",
       "name": "PVH Corp.",
@@ -551680,26 +553700,6 @@
       "source": {
         "provider": "Yahoo Finance dividend history",
         "url": "https://finance.yahoo.com/quote/RNTY/history/?filter=div"
-      },
-      "retrievedAt": "2026-12-25T02:14:50Z"
-    },
-    {
-      "id": "yahoo:RTAI:2026-09-02",
-      "symbol": "RTAI",
-      "name": "Rareview Tax Advantaged Income ETF",
-      "market": "us",
-      "declarationDate": null,
-      "exDividendDate": "2026-09-02",
-      "recordDate": null,
-      "paymentDate": "2026-09-02",
-      "amountPerShare": 0.086,
-      "currency": "USD",
-      "eligibleShares": null,
-      "estimatedHoldingAmount": null,
-      "status": "paid",
-      "source": {
-        "provider": "Yahoo Finance dividend history",
-        "url": "https://finance.yahoo.com/quote/RTAI/history/?filter=div"
       },
       "retrievedAt": "2026-12-25T02:14:50Z"
     },
@@ -566904,6 +568904,26 @@
       "retrievedAt": "2026-09-05T02:53:09Z"
     },
     {
+      "id": "yahoo:0OJJ:2026-09-12",
+      "symbol": "0OJJ",
+      "name": "Actia Group",
+      "market": "uk",
+      "declarationDate": null,
+      "exDividendDate": "2026-09-12",
+      "recordDate": null,
+      "paymentDate": "2026-09-12",
+      "amountPerShare": 0.12,
+      "currency": "EUR",
+      "eligibleShares": null,
+      "estimatedHoldingAmount": null,
+      "status": "estimated",
+      "source": {
+        "provider": "Yahoo Finance discovery estimate",
+        "url": "https://finance.yahoo.com/quote/0OJJ.L/history/?filter=div"
+      },
+      "retrievedAt": "2026-09-05T04:36:07Z"
+    },
+    {
       "id": "yahoo:0QYN:2026-09-12",
       "symbol": "0QYN",
       "name": "B2Gold Corp.",
@@ -567522,26 +569542,6 @@
         "url": "https://finance.yahoo.com/quote/BOE/history/?filter=div"
       },
       "retrievedAt": "2026-09-06T23:33:32Z"
-    },
-    {
-      "id": "yahoo:BPOPM:2026-09-13",
-      "symbol": "BPOPM",
-      "name": "Popular Inc. Popular Capital Trust II - 6.125% Cumulative Monthly Income Trust Preferred Securities",
-      "market": "us",
-      "declarationDate": null,
-      "exDividendDate": "2026-09-13",
-      "recordDate": null,
-      "paymentDate": "2026-09-13",
-      "amountPerShare": 0.128,
-      "currency": "USD",
-      "eligibleShares": null,
-      "estimatedHoldingAmount": null,
-      "status": "estimated",
-      "source": {
-        "provider": "Yahoo Finance discovery estimate",
-        "url": "https://finance.yahoo.com/quote/BPOPM/history/?filter=div"
-      },
-      "retrievedAt": "2026-09-05T04:36:07Z"
     },
     {
       "id": "yahoo:BST:2026-09-13",
@@ -568624,6 +570624,26 @@
       "retrievedAt": "2026-09-08T23:57:55Z"
     },
     {
+      "id": "yahoo:OCCIM:2026-09-13",
+      "symbol": "OCCIM",
+      "name": "OFS Credit Company Inc. 7.875% Series F Term Preferred Stock",
+      "market": "us",
+      "declarationDate": null,
+      "exDividendDate": "2026-09-13",
+      "recordDate": null,
+      "paymentDate": "2026-09-13",
+      "amountPerShare": 0.164,
+      "currency": "USD",
+      "eligibleShares": null,
+      "estimatedHoldingAmount": null,
+      "status": "estimated",
+      "source": {
+        "provider": "Yahoo Finance discovery estimate",
+        "url": "https://finance.yahoo.com/quote/OCCIM/history/?filter=div"
+      },
+      "retrievedAt": "2026-09-08T23:57:55Z"
+    },
+    {
       "id": "yahoo:OCCIN:2026-09-13",
       "symbol": "OCCIN",
       "name": "OFS Credit Company Inc. 5.25% Series E Term Preferred Stock Due 2026",
@@ -569120,6 +571140,26 @@
       "source": {
         "provider": "Yahoo Finance discovery estimate",
         "url": "https://finance.yahoo.com/quote/0HHP.L/history/?filter=div"
+      },
+      "retrievedAt": "2026-09-05T02:53:09Z"
+    },
+    {
+      "id": "yahoo:0HSU:2026-09-14",
+      "symbol": "0HSU",
+      "name": "Camping World Holdings, Inc. Class A",
+      "market": "uk",
+      "declarationDate": null,
+      "exDividendDate": "2026-09-14",
+      "recordDate": null,
+      "paymentDate": "2026-09-14",
+      "amountPerShare": 0.125,
+      "currency": "USD",
+      "eligibleShares": null,
+      "estimatedHoldingAmount": null,
+      "status": "estimated",
+      "source": {
+        "provider": "Yahoo Finance discovery estimate",
+        "url": "https://finance.yahoo.com/quote/0HSU.L/history/?filter=div"
       },
       "retrievedAt": "2026-09-05T02:53:09Z"
     },
@@ -569640,6 +571680,26 @@
       "source": {
         "provider": "Yahoo Finance discovery estimate",
         "url": "https://finance.yahoo.com/quote/0Y7S.L/history/?filter=div"
+      },
+      "retrievedAt": "2026-09-05T04:36:07Z"
+    },
+    {
+      "id": "yahoo:0YTR:2026-09-14",
+      "symbol": "0YTR",
+      "name": "Wyndham Hotels & Resorts, Inc.",
+      "market": "uk",
+      "declarationDate": null,
+      "exDividendDate": "2026-09-14",
+      "recordDate": null,
+      "paymentDate": "2026-09-14",
+      "amountPerShare": 0.43,
+      "currency": "USD",
+      "eligibleShares": null,
+      "estimatedHoldingAmount": null,
+      "status": "estimated",
+      "source": {
+        "provider": "Yahoo Finance discovery estimate",
+        "url": "https://finance.yahoo.com/quote/0YTR.L/history/?filter=div"
       },
       "retrievedAt": "2026-09-05T04:36:07Z"
     },
@@ -571024,6 +573084,26 @@
       "retrievedAt": "2026-09-05T04:36:07Z"
     },
     {
+      "id": "yahoo:GEGGL:2026-09-14",
+      "symbol": "GEGGL",
+      "name": "Great Elm Group Inc.  7.25% Notes due 2027",
+      "market": "us",
+      "declarationDate": null,
+      "exDividendDate": "2026-09-14",
+      "recordDate": null,
+      "paymentDate": "2026-09-14",
+      "amountPerShare": 0.448,
+      "currency": "USD",
+      "eligibleShares": null,
+      "estimatedHoldingAmount": null,
+      "status": "estimated",
+      "source": {
+        "provider": "Yahoo Finance discovery estimate",
+        "url": "https://finance.yahoo.com/quote/GEGGL/history/?filter=div"
+      },
+      "retrievedAt": "2026-09-08T23:57:55Z"
+    },
+    {
       "id": "yahoo:GIL:2026-09-14",
       "symbol": "GIL",
       "name": "Gildan Activewear Inc. Class A Sub. Vot. Common Stock",
@@ -571040,6 +573120,46 @@
       "source": {
         "provider": "Yahoo Finance discovery estimate",
         "url": "https://finance.yahoo.com/quote/GIL/history/?filter=div"
+      },
+      "retrievedAt": "2026-09-08T00:02:02Z"
+    },
+    {
+      "id": "yahoo:GJO:2026-09-14",
+      "symbol": "GJO",
+      "name": "Synthetic Fixed-Income Securities Inc. on behalf of STRATS(SM) Trust for Wal-Mart Stores Inc. Securities Series 2004-5",
+      "market": "us",
+      "declarationDate": null,
+      "exDividendDate": "2026-09-14",
+      "recordDate": null,
+      "paymentDate": "2026-09-14",
+      "amountPerShare": 0.094,
+      "currency": "USD",
+      "eligibleShares": null,
+      "estimatedHoldingAmount": null,
+      "status": "estimated",
+      "source": {
+        "provider": "Yahoo Finance discovery estimate",
+        "url": "https://finance.yahoo.com/quote/GJO/history/?filter=div"
+      },
+      "retrievedAt": "2026-09-08T23:57:55Z"
+    },
+    {
+      "id": "yahoo:GJR:2026-09-14",
+      "symbol": "GJR",
+      "name": "Synthetic Fixed-Income Securities Inc. STRATS Trust for Procter&Gamble Securities Series 2006-1",
+      "market": "us",
+      "declarationDate": null,
+      "exDividendDate": "2026-09-14",
+      "recordDate": null,
+      "paymentDate": "2026-09-14",
+      "amountPerShare": 0.097,
+      "currency": "USD",
+      "eligibleShares": null,
+      "estimatedHoldingAmount": null,
+      "status": "estimated",
+      "source": {
+        "provider": "Yahoo Finance discovery estimate",
+        "url": "https://finance.yahoo.com/quote/GJR/history/?filter=div"
       },
       "retrievedAt": "2026-09-08T00:02:02Z"
     },
@@ -571960,6 +574080,26 @@
       "source": {
         "provider": "Yahoo Finance discovery estimate",
         "url": "https://finance.yahoo.com/quote/OXLCI/history/?filter=div"
+      },
+      "retrievedAt": "2026-09-05T04:36:07Z"
+    },
+    {
+      "id": "yahoo:OXLCL:2026-09-14",
+      "symbol": "OXLCL",
+      "name": "Oxford Lane Capital Corp. 6.75% Notes due 2031",
+      "market": "us",
+      "declarationDate": null,
+      "exDividendDate": "2026-09-14",
+      "recordDate": null,
+      "paymentDate": "2026-09-14",
+      "amountPerShare": 0.422,
+      "currency": "USD",
+      "eligibleShares": null,
+      "estimatedHoldingAmount": null,
+      "status": "estimated",
+      "source": {
+        "provider": "Yahoo Finance discovery estimate",
+        "url": "https://finance.yahoo.com/quote/OXLCL/history/?filter=div"
       },
       "retrievedAt": "2026-09-05T04:36:07Z"
     },
@@ -576064,6 +578204,26 @@
       "retrievedAt": "2026-09-08T23:57:55Z"
     },
     {
+      "id": "yahoo:LIVE:2026-09-15",
+      "symbol": "LIVE",
+      "name": "Live Ventures Incorporated Common Stock",
+      "market": "us",
+      "declarationDate": null,
+      "exDividendDate": "2026-09-15",
+      "recordDate": null,
+      "paymentDate": "2026-09-15",
+      "amountPerShare": 1.901141,
+      "currency": "USD",
+      "eligibleShares": null,
+      "estimatedHoldingAmount": null,
+      "status": "estimated",
+      "source": {
+        "provider": "Yahoo Finance discovery estimate",
+        "url": "https://finance.yahoo.com/quote/LIVE/history/?filter=div"
+      },
+      "retrievedAt": "2026-09-08T23:57:55Z"
+    },
+    {
       "id": "yahoo:LOB:2026-09-15",
       "symbol": "LOB",
       "name": "Live Oak Bancshares Inc. Common Stock",
@@ -579040,6 +581200,26 @@
       "source": {
         "provider": "Yahoo Finance discovery estimate",
         "url": "https://finance.yahoo.com/quote/GAB/history/?filter=div"
+      },
+      "retrievedAt": "2026-09-08T00:02:02Z"
+    },
+    {
+      "id": "yahoo:GBLI:2026-09-16",
+      "symbol": "GBLI",
+      "name": "Global Indemnity Group LLC Class A Common Stock",
+      "market": "us",
+      "declarationDate": null,
+      "exDividendDate": "2026-09-16",
+      "recordDate": null,
+      "paymentDate": "2026-09-16",
+      "amountPerShare": 0.35,
+      "currency": "USD",
+      "eligibleShares": null,
+      "estimatedHoldingAmount": null,
+      "status": "estimated",
+      "source": {
+        "provider": "Yahoo Finance discovery estimate",
+        "url": "https://finance.yahoo.com/quote/GBLI/history/?filter=div"
       },
       "retrievedAt": "2026-09-08T00:02:02Z"
     },
@@ -590862,6 +593042,26 @@
         "url": "https://finance.yahoo.com/quote/KCE/history/?filter=div"
       },
       "retrievedAt": "2026-12-22T03:16:16Z"
+    },
+    {
+      "id": "yahoo:KFFB:2026-09-21",
+      "symbol": "KFFB",
+      "name": "Kentucky First Federal Bancorp Common Stock",
+      "market": "us",
+      "declarationDate": null,
+      "exDividendDate": "2026-09-21",
+      "recordDate": null,
+      "paymentDate": "2026-09-21",
+      "amountPerShare": 0.05,
+      "currency": "USD",
+      "eligibleShares": null,
+      "estimatedHoldingAmount": null,
+      "status": "estimated",
+      "source": {
+        "provider": "Yahoo Finance discovery estimate",
+        "url": "https://finance.yahoo.com/quote/KFFB/history/?filter=div"
+      },
+      "retrievedAt": "2026-09-08T23:57:55Z"
     },
     {
       "id": "yahoo:KIE:2026-09-21",
@@ -622684,6 +624884,26 @@
       "retrievedAt": "2026-09-06T23:33:32Z"
     },
     {
+      "id": "yahoo:BANFP:2026-09-29",
+      "symbol": "BANFP",
+      "name": "BancFirst Corporation - BFC Capital Trust II Cumulative Trust Preferred Securities",
+      "market": "us",
+      "declarationDate": null,
+      "exDividendDate": "2026-09-29",
+      "recordDate": null,
+      "paymentDate": "2026-09-29",
+      "amountPerShare": 0.45,
+      "currency": "USD",
+      "eligibleShares": null,
+      "estimatedHoldingAmount": null,
+      "status": "estimated",
+      "source": {
+        "provider": "Yahoo Finance discovery estimate",
+        "url": "https://finance.yahoo.com/quote/BANFP/history/?filter=div"
+      },
+      "retrievedAt": "2026-09-08T23:57:55Z"
+    },
+    {
       "id": "yahoo:BDVG:2026-09-29",
       "symbol": "BDVG",
       "name": "IMGP Berkshire Dividend Growth ETF",
@@ -633084,6 +635304,26 @@
       "retrievedAt": "2026-09-08T23:57:55Z"
     },
     {
+      "id": "yahoo:NEN:2026-09-30",
+      "symbol": "NEN",
+      "name": "New England Realty Associates Limited Partnership Class A Depositary Receipts Evidencing Units of Limited Partnership",
+      "market": "us",
+      "declarationDate": null,
+      "exDividendDate": "2026-09-15",
+      "recordDate": null,
+      "paymentDate": "2026-09-30",
+      "amountPerShare": 0.4,
+      "currency": "USD",
+      "eligibleShares": null,
+      "estimatedHoldingAmount": null,
+      "status": "estimated",
+      "source": {
+        "provider": "Yahoo Finance discovery estimate",
+        "url": "https://finance.yahoo.com/quote/NEN/history/?filter=div"
+      },
+      "retrievedAt": "2026-09-08T23:57:55Z"
+    },
+    {
       "id": "yahoo:NHC:2026-09-30",
       "symbol": "NHC",
       "name": "National HealthCare Corporation Common Stock",
@@ -635520,6 +637760,26 @@
       "source": {
         "provider": "Yahoo Finance discovery estimate",
         "url": "https://finance.yahoo.com/quote/0L5A.L/history/?filter=div"
+      },
+      "retrievedAt": "2026-09-05T02:53:09Z"
+    },
+    {
+      "id": "yahoo:0LSO:2026-10-01",
+      "symbol": "0LSO",
+      "name": "Wabash National Corporation",
+      "market": "uk",
+      "declarationDate": null,
+      "exDividendDate": "2026-10-01",
+      "recordDate": null,
+      "paymentDate": "2026-10-01",
+      "amountPerShare": 0.08,
+      "currency": "USD",
+      "eligibleShares": null,
+      "estimatedHoldingAmount": null,
+      "status": "estimated",
+      "source": {
+        "provider": "Yahoo Finance discovery estimate",
+        "url": "https://finance.yahoo.com/quote/0LSO.L/history/?filter=div"
       },
       "retrievedAt": "2026-09-05T02:53:09Z"
     },
@@ -639962,6 +642222,26 @@
         "url": "https://finance.yahoo.com/quote/GINC/history/?filter=div"
       },
       "retrievedAt": "2026-12-21T01:05:20Z"
+    },
+    {
+      "id": "yahoo:GJT:2026-10-01",
+      "symbol": "GJT",
+      "name": "Synthetic Fixed-Income Securities Inc. Floating Rate Structured Repackaged Asset-Backed Trust Securities Certificates Series 2006-3",
+      "market": "us",
+      "declarationDate": null,
+      "exDividendDate": "2026-10-01",
+      "recordDate": null,
+      "paymentDate": "2026-10-01",
+      "amountPerShare": 0.098,
+      "currency": "USD",
+      "eligibleShares": null,
+      "estimatedHoldingAmount": null,
+      "status": "estimated",
+      "source": {
+        "provider": "Yahoo Finance discovery estimate",
+        "url": "https://finance.yahoo.com/quote/GJT/history/?filter=div"
+      },
+      "retrievedAt": "2026-09-08T00:02:02Z"
     },
     {
       "id": "yahoo:GMEY:2026-10-01",
@@ -652144,26 +654424,6 @@
       "retrievedAt": "2026-12-25T02:14:50Z"
     },
     {
-      "id": "yahoo:RTAI:2026-10-02",
-      "symbol": "RTAI",
-      "name": "Rareview Tax Advantaged Income ETF",
-      "market": "us",
-      "declarationDate": null,
-      "exDividendDate": "2026-10-02",
-      "recordDate": null,
-      "paymentDate": "2026-10-02",
-      "amountPerShare": 0.089,
-      "currency": "USD",
-      "eligibleShares": null,
-      "estimatedHoldingAmount": null,
-      "status": "paid",
-      "source": {
-        "provider": "Yahoo Finance dividend history",
-        "url": "https://finance.yahoo.com/quote/RTAI/history/?filter=div"
-      },
-      "retrievedAt": "2026-12-25T02:14:50Z"
-    },
-    {
       "id": "yahoo:RTRE:2026-10-02",
       "symbol": "RTRE",
       "name": "Rareview Total Return Bond ETF",
@@ -654182,6 +656442,26 @@
         "url": "https://finance.yahoo.com/quote/0IFJ.L/history/?filter=div"
       },
       "retrievedAt": "2026-09-05T02:53:09Z"
+    },
+    {
+      "id": "yahoo:0O80:2026-10-06",
+      "symbol": "0O80",
+      "name": "Monte-Carlo Societe des Bains de Mer SA",
+      "market": "uk",
+      "declarationDate": null,
+      "exDividendDate": "2026-10-06",
+      "recordDate": null,
+      "paymentDate": "2026-10-06",
+      "amountPerShare": 1.8,
+      "currency": "EUR",
+      "eligibleShares": null,
+      "estimatedHoldingAmount": null,
+      "status": "estimated",
+      "source": {
+        "provider": "Yahoo Finance discovery estimate",
+        "url": "https://finance.yahoo.com/quote/0O80.L/history/?filter=div"
+      },
+      "retrievedAt": "2026-09-05T04:36:07Z"
     },
     {
       "id": "yahoo:0UKI:2026-10-06",
@@ -660804,6 +663084,26 @@
       "retrievedAt": "2026-09-05T02:53:09Z"
     },
     {
+      "id": "yahoo:0OQX:2026-10-12",
+      "symbol": "0OQX",
+      "name": "Grammer AG",
+      "market": "uk",
+      "declarationDate": null,
+      "exDividendDate": "2026-10-12",
+      "recordDate": null,
+      "paymentDate": "2026-10-12",
+      "amountPerShare": 0.75,
+      "currency": "EUR",
+      "eligibleShares": null,
+      "estimatedHoldingAmount": null,
+      "status": "estimated",
+      "source": {
+        "provider": "Yahoo Finance discovery estimate",
+        "url": "https://finance.yahoo.com/quote/0OQX.L/history/?filter=div"
+      },
+      "retrievedAt": "2026-09-05T04:36:07Z"
+    },
+    {
       "id": "yahoo:CARR:2026-10-12",
       "symbol": "CARR",
       "name": "Carrier Global Corporation Common Stock",
@@ -662344,6 +664644,26 @@
       "retrievedAt": "2026-12-19T01:20:55Z"
     },
     {
+      "id": "yahoo:BTSGU:2026-10-14",
+      "symbol": "BTSGU",
+      "name": "BrightSpring Health Services Inc. Tangible Equity Unit",
+      "market": "us",
+      "declarationDate": null,
+      "exDividendDate": "2026-10-14",
+      "recordDate": null,
+      "paymentDate": "2026-10-14",
+      "amountPerShare": 0.844,
+      "currency": "USD",
+      "eligibleShares": null,
+      "estimatedHoldingAmount": null,
+      "status": "estimated",
+      "source": {
+        "provider": "Yahoo Finance discovery estimate",
+        "url": "https://finance.yahoo.com/quote/BTSGU/history/?filter=div"
+      },
+      "retrievedAt": "2026-09-06T23:33:32Z"
+    },
+    {
       "id": "yahoo:CAC:2026-10-14",
       "symbol": "CAC",
       "name": "Camden National Corporation Common Stock",
@@ -663120,6 +665440,26 @@
       "source": {
         "provider": "Yahoo Finance discovery estimate",
         "url": "https://finance.yahoo.com/quote/OFSSO/history/?filter=div"
+      },
+      "retrievedAt": "2026-09-10T23:47:18Z"
+    },
+    {
+      "id": "yahoo:OXSQG:2026-10-14",
+      "symbol": "OXSQG",
+      "name": "Oxford Square Capital Corp. 5.50% Notes due 2028",
+      "market": "us",
+      "declarationDate": null,
+      "exDividendDate": "2026-10-14",
+      "recordDate": null,
+      "paymentDate": "2026-10-14",
+      "amountPerShare": 0.344,
+      "currency": "USD",
+      "eligibleShares": null,
+      "estimatedHoldingAmount": null,
+      "status": "estimated",
+      "source": {
+        "provider": "Yahoo Finance discovery estimate",
+        "url": "https://finance.yahoo.com/quote/OXSQG/history/?filter=div"
       },
       "retrievedAt": "2026-09-10T23:47:18Z"
     },
@@ -667140,6 +669480,26 @@
       "source": {
         "provider": "Yahoo Finance discovery estimate",
         "url": "https://finance.yahoo.com/quote/REGCO/history/?filter=div"
+      },
+      "retrievedAt": "2026-09-09T23:52:50Z"
+    },
+    {
+      "id": "yahoo:REGCP:2026-10-16",
+      "symbol": "REGCP",
+      "name": "Regency Centers Corporation 6.25% Series A Cumulative Redeemable Preferred Stock",
+      "market": "us",
+      "declarationDate": null,
+      "exDividendDate": "2026-10-16",
+      "recordDate": null,
+      "paymentDate": "2026-10-16",
+      "amountPerShare": 0.391,
+      "currency": "USD",
+      "eligibleShares": null,
+      "estimatedHoldingAmount": null,
+      "status": "estimated",
+      "source": {
+        "provider": "Yahoo Finance discovery estimate",
+        "url": "https://finance.yahoo.com/quote/REGCP/history/?filter=div"
       },
       "retrievedAt": "2026-09-09T23:52:50Z"
     },
@@ -691364,6 +693724,26 @@
       "retrievedAt": "2026-09-05T02:53:09Z"
     },
     {
+      "id": "yahoo:0LD4:2026-10-31",
+      "symbol": "0LD4",
+      "name": "Tanger Inc.",
+      "market": "uk",
+      "declarationDate": null,
+      "exDividendDate": "2026-10-31",
+      "recordDate": null,
+      "paymentDate": "2026-10-31",
+      "amountPerShare": 0.3125,
+      "currency": "USD",
+      "eligibleShares": null,
+      "estimatedHoldingAmount": null,
+      "status": "estimated",
+      "source": {
+        "provider": "Yahoo Finance discovery estimate",
+        "url": "https://finance.yahoo.com/quote/0LD4.L/history/?filter=div"
+      },
+      "retrievedAt": "2026-09-05T02:53:09Z"
+    },
+    {
       "id": "yahoo:0LD9:2026-10-31",
       "symbol": "0LD9",
       "name": "Targa Resources Corp.",
@@ -704704,6 +707084,26 @@
       "retrievedAt": "2026-12-20T00:35:16Z"
     },
     {
+      "id": "yahoo:CCEC:2026-11-03",
+      "symbol": "CCEC",
+      "name": "Capital Clean Energy Carriers Corp. Common Share",
+      "market": "us",
+      "declarationDate": null,
+      "exDividendDate": "2026-11-03",
+      "recordDate": null,
+      "paymentDate": "2026-11-03",
+      "amountPerShare": 0.15,
+      "currency": "USD",
+      "eligibleShares": null,
+      "estimatedHoldingAmount": null,
+      "status": "estimated",
+      "source": {
+        "provider": "Yahoo Finance discovery estimate",
+        "url": "https://finance.yahoo.com/quote/CCEC/history/?filter=div"
+      },
+      "retrievedAt": "2026-09-06T23:33:32Z"
+    },
+    {
       "id": "yahoo:CIVB:2026-11-03",
       "symbol": "CIVB",
       "name": "Civista Bancshares Inc. Common Stock",
@@ -704782,6 +707182,26 @@
         "url": "https://finance.yahoo.com/quote/CPII/history/?filter=div"
       },
       "retrievedAt": "2026-12-21T01:05:20Z"
+    },
+    {
+      "id": "yahoo:DIT:2026-11-03",
+      "symbol": "DIT",
+      "name": "AMCON Distributing Company Common Stock",
+      "market": "us",
+      "declarationDate": null,
+      "exDividendDate": "2026-11-03",
+      "recordDate": null,
+      "paymentDate": "2026-11-03",
+      "amountPerShare": 0.12,
+      "currency": "USD",
+      "eligibleShares": null,
+      "estimatedHoldingAmount": null,
+      "status": "estimated",
+      "source": {
+        "provider": "Yahoo Finance discovery estimate",
+        "url": "https://finance.yahoo.com/quote/DIT/history/?filter=div"
+      },
+      "retrievedAt": "2026-09-08T00:02:02Z"
     },
     {
       "id": "yahoo:FCCO:2026-11-03",
@@ -710162,6 +712582,26 @@
         "url": "https://finance.yahoo.com/quote/BNJ/history/?filter=div"
       },
       "retrievedAt": "2026-09-06T23:33:32Z"
+    },
+    {
+      "id": "yahoo:BRID:2026-11-06",
+      "symbol": "BRID",
+      "name": "Bridgford Foods Corporation Common Stock",
+      "market": "us",
+      "declarationDate": null,
+      "exDividendDate": "2026-11-06",
+      "recordDate": null,
+      "paymentDate": "2026-11-06",
+      "amountPerShare": 0.05,
+      "currency": "USD",
+      "eligibleShares": null,
+      "estimatedHoldingAmount": null,
+      "status": "estimated",
+      "source": {
+        "provider": "Yahoo Finance discovery estimate",
+        "url": "https://finance.yahoo.com/quote/BRID/history/?filter=div"
+      },
+      "retrievedAt": "2026-09-05T04:36:07Z"
     },
     {
       "id": "yahoo:CCL:2026-11-06",
@@ -715864,6 +718304,26 @@
       "retrievedAt": "2026-09-08T23:57:55Z"
     },
     {
+      "id": "yahoo:SOGP:2026-11-11",
+      "symbol": "SOGP",
+      "name": "Sound Group Inc. American Depositary Shares",
+      "market": "us",
+      "declarationDate": null,
+      "exDividendDate": "2026-11-11",
+      "recordDate": null,
+      "paymentDate": "2026-11-11",
+      "amountPerShare": 1.2,
+      "currency": "USD",
+      "eligibleShares": null,
+      "estimatedHoldingAmount": null,
+      "status": "estimated",
+      "source": {
+        "provider": "Yahoo Finance discovery estimate",
+        "url": "https://finance.yahoo.com/quote/SOGP/history/?filter=div"
+      },
+      "retrievedAt": "2026-09-09T23:52:50Z"
+    },
+    {
       "id": "yahoo:ST:2026-11-11",
       "symbol": "ST",
       "name": "Sensata Technologies Holding plc Ordinary Shares",
@@ -720124,6 +722584,26 @@
       "retrievedAt": "2026-09-06T23:33:32Z"
     },
     {
+      "id": "yahoo:CCNEP:2026-11-13",
+      "symbol": "CCNEP",
+      "name": "CNB Financial Corporation Depositary Shares each representing a 1/40th ownership interest in a share of 7.125% Series A Fixed-Rate Non-Cumulative Perpetual Preferred Stock",
+      "market": "us",
+      "declarationDate": null,
+      "exDividendDate": "2026-11-13",
+      "recordDate": null,
+      "paymentDate": "2026-11-13",
+      "amountPerShare": 0.445,
+      "currency": "USD",
+      "eligibleShares": null,
+      "estimatedHoldingAmount": null,
+      "status": "estimated",
+      "source": {
+        "provider": "Yahoo Finance discovery estimate",
+        "url": "https://finance.yahoo.com/quote/CCNEP/history/?filter=div"
+      },
+      "retrievedAt": "2026-09-06T23:33:32Z"
+    },
+    {
       "id": "yahoo:CF:2026-11-13",
       "symbol": "CF",
       "name": "CF Industries Holdings Inc. Common Stock",
@@ -720200,6 +722680,26 @@
       "source": {
         "provider": "Yahoo Finance discovery estimate",
         "url": "https://finance.yahoo.com/quote/CNOB/history/?filter=div"
+      },
+      "retrievedAt": "2026-09-06T23:33:32Z"
+    },
+    {
+      "id": "yahoo:CNOBP:2026-11-13",
+      "symbol": "CNOBP",
+      "name": "ConnectOne Bancorp Inc. Depositary Shares each representing a 1/40th interest in a share of 5.25% Fixed-Rate Reset Non-Cumulative Perpetual Preferred Stock Series A",
+      "market": "us",
+      "declarationDate": null,
+      "exDividendDate": "2026-11-13",
+      "recordDate": null,
+      "paymentDate": "2026-11-13",
+      "amountPerShare": 0.328,
+      "currency": "USD",
+      "eligibleShares": null,
+      "estimatedHoldingAmount": null,
+      "status": "estimated",
+      "source": {
+        "provider": "Yahoo Finance discovery estimate",
+        "url": "https://finance.yahoo.com/quote/CNOBP/history/?filter=div"
       },
       "retrievedAt": "2026-09-06T23:33:32Z"
     },
@@ -722004,26 +724504,6 @@
       "retrievedAt": "2026-09-09T23:52:50Z"
     },
     {
-      "id": "yahoo:RWAYL:2026-11-13",
-      "symbol": "RWAYL",
-      "name": "Runway Growth Finance Corp. 7.50% Notes due 2027",
-      "market": "us",
-      "declarationDate": null,
-      "exDividendDate": "2026-11-13",
-      "recordDate": null,
-      "paymentDate": "2026-11-13",
-      "amountPerShare": 0.469,
-      "currency": "USD",
-      "eligibleShares": null,
-      "estimatedHoldingAmount": null,
-      "status": "estimated",
-      "source": {
-        "provider": "Yahoo Finance discovery estimate",
-        "url": "https://finance.yahoo.com/quote/RWAYL/history/?filter=div"
-      },
-      "retrievedAt": "2026-09-09T23:52:50Z"
-    },
-    {
       "id": "yahoo:RWTN:2026-11-13",
       "symbol": "RWTN",
       "name": "Redwood Trust Inc. 9.125% Senior Notes Due 2029",
@@ -722904,6 +725384,26 @@
       "retrievedAt": "2026-09-08T00:02:02Z"
     },
     {
+      "id": "yahoo:PYT:2026-11-14",
+      "symbol": "PYT",
+      "name": "PPlus Tr GSC-2 Tr Ctf Fltg Rate",
+      "market": "us",
+      "declarationDate": null,
+      "exDividendDate": "2026-11-14",
+      "recordDate": null,
+      "paymentDate": "2026-11-14",
+      "amountPerShare": 0.311,
+      "currency": "USD",
+      "eligibleShares": null,
+      "estimatedHoldingAmount": null,
+      "status": "estimated",
+      "source": {
+        "provider": "Yahoo Finance discovery estimate",
+        "url": "https://finance.yahoo.com/quote/PYT/history/?filter=div"
+      },
+      "retrievedAt": "2026-09-09T23:52:50Z"
+    },
+    {
       "id": "yahoo:RGR:2026-11-14",
       "symbol": "RGR",
       "name": "Sturm Ruger & Company Inc. Common Stock",
@@ -722980,6 +725480,26 @@
       "source": {
         "provider": "Yahoo Finance discovery estimate",
         "url": "https://finance.yahoo.com/quote/0HT4.L/history/?filter=div"
+      },
+      "retrievedAt": "2026-09-05T02:53:09Z"
+    },
+    {
+      "id": "yahoo:0IPY:2026-11-15",
+      "symbol": "0IPY",
+      "name": "Aubay SA",
+      "market": "uk",
+      "declarationDate": null,
+      "exDividendDate": "2026-11-15",
+      "recordDate": null,
+      "paymentDate": "2026-11-15",
+      "amountPerShare": 0.8,
+      "currency": "EUR",
+      "eligibleShares": null,
+      "estimatedHoldingAmount": null,
+      "status": "estimated",
+      "source": {
+        "provider": "Yahoo Finance discovery estimate",
+        "url": "https://finance.yahoo.com/quote/0IPY.L/history/?filter=div"
       },
       "retrievedAt": "2026-09-05T02:53:09Z"
     },
@@ -723280,6 +725800,26 @@
       "source": {
         "provider": "Yahoo Finance discovery estimate",
         "url": "https://finance.yahoo.com/quote/0K3S.L/history/?filter=div"
+      },
+      "retrievedAt": "2026-09-05T02:53:09Z"
+    },
+    {
+      "id": "yahoo:0KAV:2026-11-16",
+      "symbol": "0KAV",
+      "name": "Arnoldo Mondadori Editore S.p.A.",
+      "market": "uk",
+      "declarationDate": null,
+      "exDividendDate": "2026-11-16",
+      "recordDate": null,
+      "paymentDate": "2026-11-16",
+      "amountPerShare": 0.077,
+      "currency": "EUR",
+      "eligibleShares": null,
+      "estimatedHoldingAmount": null,
+      "status": "estimated",
+      "source": {
+        "provider": "Yahoo Finance discovery estimate",
+        "url": "https://finance.yahoo.com/quote/0KAV.L/history/?filter=div"
       },
       "retrievedAt": "2026-09-05T02:53:09Z"
     },
@@ -725002,6 +727542,26 @@
         "url": "https://finance.yahoo.com/quote/0ET5.L/history/?filter=div"
       },
       "retrievedAt": "2026-09-08T00:02:02Z"
+    },
+    {
+      "id": "yahoo:0JAX:2026-11-17",
+      "symbol": "0JAX",
+      "name": "Innospec Inc.",
+      "market": "uk",
+      "declarationDate": null,
+      "exDividendDate": "2026-11-17",
+      "recordDate": null,
+      "paymentDate": "2026-11-17",
+      "amountPerShare": 0.92,
+      "currency": "USD",
+      "eligibleShares": null,
+      "estimatedHoldingAmount": null,
+      "status": "estimated",
+      "source": {
+        "provider": "Yahoo Finance discovery estimate",
+        "url": "https://finance.yahoo.com/quote/0JAX.L/history/?filter=div"
+      },
+      "retrievedAt": "2026-09-05T02:53:09Z"
     },
     {
       "id": "yahoo:0R1M:2026-11-17",
@@ -730960,6 +733520,26 @@
       "source": {
         "provider": "Yahoo Finance discovery estimate",
         "url": "https://finance.yahoo.com/quote/0IRE.L/history/?filter=div"
+      },
+      "retrievedAt": "2026-09-05T02:53:09Z"
+    },
+    {
+      "id": "yahoo:0IRN:2026-11-20",
+      "symbol": "0IRN",
+      "name": "Fortune Brands Innovations, Inc.",
+      "market": "uk",
+      "declarationDate": null,
+      "exDividendDate": "2026-11-20",
+      "recordDate": null,
+      "paymentDate": "2026-11-20",
+      "amountPerShare": 0.26,
+      "currency": "USD",
+      "eligibleShares": null,
+      "estimatedHoldingAmount": null,
+      "status": "estimated",
+      "source": {
+        "provider": "Yahoo Finance discovery estimate",
+        "url": "https://finance.yahoo.com/quote/0IRN.L/history/?filter=div"
       },
       "retrievedAt": "2026-09-05T02:53:09Z"
     },
@@ -741724,6 +744304,26 @@
       "retrievedAt": "2026-12-24T02:24:55Z"
     },
     {
+      "id": "yahoo:RAND:2026-11-25",
+      "symbol": "RAND",
+      "name": "Rand Capital Corporation Common Stock",
+      "market": "us",
+      "declarationDate": null,
+      "exDividendDate": "2026-11-25",
+      "recordDate": null,
+      "paymentDate": "2026-11-25",
+      "amountPerShare": 0.29,
+      "currency": "USD",
+      "eligibleShares": null,
+      "estimatedHoldingAmount": null,
+      "status": "estimated",
+      "source": {
+        "provider": "Yahoo Finance discovery estimate",
+        "url": "https://finance.yahoo.com/quote/RAND/history/?filter=div"
+      },
+      "retrievedAt": "2026-09-09T23:52:50Z"
+    },
+    {
       "id": "yahoo:RDTE:2026-11-25",
       "symbol": "RDTE",
       "name": "Roundhill Russell 2000 0DTE Covered Call Strategy ETF",
@@ -743522,6 +746122,26 @@
         "url": "https://finance.yahoo.com/quote/0R2X.L/history/?filter=div"
       },
       "retrievedAt": "2026-09-05T04:36:07Z"
+    },
+    {
+      "id": "yahoo:0U95:2026-11-27",
+      "symbol": "0U95",
+      "name": "Essent Group Ltd.",
+      "market": "uk",
+      "declarationDate": null,
+      "exDividendDate": "2026-11-27",
+      "recordDate": null,
+      "paymentDate": "2026-11-27",
+      "amountPerShare": 0.35,
+      "currency": "USD",
+      "eligibleShares": null,
+      "estimatedHoldingAmount": null,
+      "status": "estimated",
+      "source": {
+        "provider": "Yahoo Finance discovery estimate",
+        "url": "https://finance.yahoo.com/quote/0U95.L/history/?filter=div"
+      },
+      "retrievedAt": "2026-09-08T23:57:55Z"
     },
     {
       "id": "yahoo:0UHC:2026-11-27",
@@ -752262,6 +754882,26 @@
         "url": "https://finance.yahoo.com/quote/NC/history/?filter=div"
       },
       "retrievedAt": "2026-09-08T00:02:02Z"
+    },
+    {
+      "id": "yahoo:NEWTG:2026-11-30",
+      "symbol": "NEWTG",
+      "name": "NewtekOne Inc. 8.50% Fixed Rate Senior Notes due 2029",
+      "market": "us",
+      "declarationDate": null,
+      "exDividendDate": "2026-11-30",
+      "recordDate": null,
+      "paymentDate": "2026-11-30",
+      "amountPerShare": 0.531,
+      "currency": "USD",
+      "eligibleShares": null,
+      "estimatedHoldingAmount": null,
+      "status": "estimated",
+      "source": {
+        "provider": "Yahoo Finance discovery estimate",
+        "url": "https://finance.yahoo.com/quote/NEWTG/history/?filter=div"
+      },
+      "retrievedAt": "2026-09-08T23:57:55Z"
     },
     {
       "id": "yahoo:NL:2026-11-30",
@@ -766664,6 +769304,26 @@
       "retrievedAt": "2026-09-05T02:53:09Z"
     },
     {
+      "id": "yahoo:0KEC:2026-12-02",
+      "symbol": "0KEC",
+      "name": "PJT Partners, Inc. Class A",
+      "market": "uk",
+      "declarationDate": null,
+      "exDividendDate": "2026-12-02",
+      "recordDate": null,
+      "paymentDate": "2026-12-02",
+      "amountPerShare": 0.25,
+      "currency": "USD",
+      "eligibleShares": null,
+      "estimatedHoldingAmount": null,
+      "status": "estimated",
+      "source": {
+        "provider": "Yahoo Finance discovery estimate",
+        "url": "https://finance.yahoo.com/quote/0KEC.L/history/?filter=div"
+      },
+      "retrievedAt": "2026-09-05T02:53:09Z"
+    },
+    {
       "id": "yahoo:0KEQ:2026-12-02",
       "symbol": "0KEQ",
       "name": "PVH Corp.",
@@ -768780,26 +771440,6 @@
       "source": {
         "provider": "Yahoo Finance dividend history",
         "url": "https://finance.yahoo.com/quote/RNTY/history/?filter=div"
-      },
-      "retrievedAt": "2026-12-25T02:14:50Z"
-    },
-    {
-      "id": "yahoo:RTAI:2026-12-02",
-      "symbol": "RTAI",
-      "name": "Rareview Tax Advantaged Income ETF",
-      "market": "us",
-      "declarationDate": null,
-      "exDividendDate": "2026-12-02",
-      "recordDate": null,
-      "paymentDate": "2026-12-02",
-      "amountPerShare": 0.093,
-      "currency": "USD",
-      "eligibleShares": null,
-      "estimatedHoldingAmount": null,
-      "status": "paid",
-      "source": {
-        "provider": "Yahoo Finance dividend history",
-        "url": "https://finance.yahoo.com/quote/RTAI/history/?filter=div"
       },
       "retrievedAt": "2026-12-25T02:14:50Z"
     },
@@ -774642,6 +777282,26 @@
         "url": "https://finance.yahoo.com/quote/0G29.L/history/?filter=div"
       },
       "retrievedAt": "2026-09-08T00:02:02Z"
+    },
+    {
+      "id": "yahoo:0HJH:2026-12-06",
+      "symbol": "0HJH",
+      "name": "Autoliv Inc.",
+      "market": "uk",
+      "declarationDate": null,
+      "exDividendDate": "2026-12-06",
+      "recordDate": null,
+      "paymentDate": "2026-12-06",
+      "amountPerShare": 0.87,
+      "currency": "USD",
+      "eligibleShares": null,
+      "estimatedHoldingAmount": null,
+      "status": "estimated",
+      "source": {
+        "provider": "Yahoo Finance discovery estimate",
+        "url": "https://finance.yahoo.com/quote/0HJH.L/history/?filter=div"
+      },
+      "retrievedAt": "2026-09-05T02:53:09Z"
     },
     {
       "id": "yahoo:0KO5:2026-12-06",
@@ -783002,6 +785662,26 @@
         "url": "https://finance.yahoo.com/quote/GIAX/history/?filter=div"
       },
       "retrievedAt": "2026-12-21T01:05:20Z"
+    },
+    {
+      "id": "yahoo:GJH:2026-12-11",
+      "symbol": "GJH",
+      "name": "Synthetic Fixed-Income Securities Inc 6.375% (STRATS) Cl A-1",
+      "market": "us",
+      "declarationDate": null,
+      "exDividendDate": "2026-12-11",
+      "recordDate": null,
+      "paymentDate": "2026-12-11",
+      "amountPerShare": 0.319,
+      "currency": "USD",
+      "eligibleShares": null,
+      "estimatedHoldingAmount": null,
+      "status": "estimated",
+      "source": {
+        "provider": "Yahoo Finance discovery estimate",
+        "url": "https://finance.yahoo.com/quote/GJH/history/?filter=div"
+      },
+      "retrievedAt": "2026-09-08T00:02:02Z"
     },
     {
       "id": "yahoo:GOLY:2026-12-11",
@@ -793484,6 +796164,26 @@
       "retrievedAt": "2026-09-09T23:52:50Z"
     },
     {
+      "id": "yahoo:RCG:2026-12-17",
+      "symbol": "RCG",
+      "name": "RENN Fund Inc Common Stock",
+      "market": "us",
+      "declarationDate": null,
+      "exDividendDate": "2026-12-17",
+      "recordDate": null,
+      "paymentDate": "2026-12-17",
+      "amountPerShare": 0.021,
+      "currency": "USD",
+      "eligibleShares": null,
+      "estimatedHoldingAmount": null,
+      "status": "estimated",
+      "source": {
+        "provider": "Yahoo Finance discovery estimate",
+        "url": "https://finance.yahoo.com/quote/RCG/history/?filter=div"
+      },
+      "retrievedAt": "2026-09-09T23:52:50Z"
+    },
+    {
       "id": "yahoo:STJ:2026-12-17",
       "symbol": "STJ",
       "name": "St. James's Place Plc",
@@ -796880,6 +799580,26 @@
       "source": {
         "provider": "Yahoo Finance dividend history",
         "url": "https://finance.yahoo.com/quote/IOYY/history/?filter=div"
+      },
+      "retrievedAt": "2026-12-22T03:16:16Z"
+    },
+    {
+      "id": "yahoo:IPB:2026-12-18",
+      "symbol": "IPB",
+      "name": "Merrill Lynch & Co., Inc. 6.0518% Index Plus Trust Certificates Series 2003-1",
+      "market": "us",
+      "declarationDate": null,
+      "exDividendDate": "2026-12-18",
+      "recordDate": null,
+      "paymentDate": "2026-12-18",
+      "amountPerShare": 0.756,
+      "currency": "USD",
+      "eligibleShares": null,
+      "estimatedHoldingAmount": null,
+      "status": "paid",
+      "source": {
+        "provider": "Yahoo Finance dividend history",
+        "url": "https://finance.yahoo.com/quote/IPB/history/?filter=div"
       },
       "retrievedAt": "2026-12-22T03:16:16Z"
     },
@@ -836142,6 +838862,26 @@
         "url": "https://finance.yahoo.com/quote/GCPB/history/?filter=div"
       },
       "retrievedAt": "2026-12-21T01:05:20Z"
+    },
+    {
+      "id": "yahoo:GECCG:2026-12-31",
+      "symbol": "GECCG",
+      "name": "Great Elm Capital Corp. 7.75% Notes Due 2030",
+      "market": "us",
+      "declarationDate": null,
+      "exDividendDate": "2026-12-31",
+      "recordDate": null,
+      "paymentDate": "2026-12-31",
+      "amountPerShare": 0.479,
+      "currency": "USD",
+      "eligibleShares": null,
+      "estimatedHoldingAmount": null,
+      "status": "estimated",
+      "source": {
+        "provider": "Yahoo Finance discovery estimate",
+        "url": "https://finance.yahoo.com/quote/GECCG/history/?filter=div"
+      },
+      "retrievedAt": "2026-09-08T00:02:02Z"
     },
     {
       "id": "yahoo:GECCI:2026-12-31",
