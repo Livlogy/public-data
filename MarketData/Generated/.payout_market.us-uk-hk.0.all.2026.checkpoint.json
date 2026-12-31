@@ -918687,10 +918687,98 @@
     ],
     "SPDI": [],
     "SPUR": [],
-    "GLTK": []
+    "GLTK": [],
+    "6155.HK": [],
+    "3917.HK": [],
+    "8593.HK": [],
+    "6678.HK": [],
+    "0RP6.L": [],
+    "0O4H.L": [],
+    "FISK": [
+      {
+        "id": "yahoo:FISK:2026-03-13",
+        "symbol": "FISK",
+        "name": "Empire State Realty OP, L.P. Series 250 Operating Partnership Units Representing Limited Partnership Interests",
+        "market": "us",
+        "declarationDate": null,
+        "exDividendDate": "2026-03-13",
+        "recordDate": null,
+        "paymentDate": "2026-03-13",
+        "amountPerShare": 0.035,
+        "currency": "USD",
+        "eligibleShares": null,
+        "estimatedHoldingAmount": null,
+        "status": "paid",
+        "source": {
+          "provider": "Yahoo Finance dividend history",
+          "url": "https://finance.yahoo.com/quote/FISK/history/?filter=div"
+        },
+        "retrievedAt": "2026-12-31T02:27:40Z"
+      },
+      {
+        "id": "yahoo:FISK:2026-06-15",
+        "symbol": "FISK",
+        "name": "Empire State Realty OP, L.P. Series 250 Operating Partnership Units Representing Limited Partnership Interests",
+        "market": "us",
+        "declarationDate": null,
+        "exDividendDate": "2026-06-15",
+        "recordDate": null,
+        "paymentDate": "2026-06-15",
+        "amountPerShare": 0.035,
+        "currency": "USD",
+        "eligibleShares": null,
+        "estimatedHoldingAmount": null,
+        "status": "paid",
+        "source": {
+          "provider": "Yahoo Finance dividend history",
+          "url": "https://finance.yahoo.com/quote/FISK/history/?filter=div"
+        },
+        "retrievedAt": "2026-12-31T02:27:40Z"
+      },
+      {
+        "id": "yahoo:FISK:2026-09-15",
+        "symbol": "FISK",
+        "name": "Empire State Realty OP, L.P. Series 250 Operating Partnership Units Representing Limited Partnership Interests",
+        "market": "us",
+        "declarationDate": null,
+        "exDividendDate": "2026-09-15",
+        "recordDate": null,
+        "paymentDate": "2026-09-15",
+        "amountPerShare": 0.035,
+        "currency": "USD",
+        "eligibleShares": null,
+        "estimatedHoldingAmount": null,
+        "status": "paid",
+        "source": {
+          "provider": "Yahoo Finance dividend history",
+          "url": "https://finance.yahoo.com/quote/FISK/history/?filter=div"
+        },
+        "retrievedAt": "2026-12-31T02:27:40Z"
+      },
+      {
+        "id": "yahoo:FISK:2026-12-28",
+        "symbol": "FISK",
+        "name": "Empire State Realty OP, L.P. Series 250 Operating Partnership Units Representing Limited Partnership Interests",
+        "market": "us",
+        "declarationDate": null,
+        "exDividendDate": "2026-12-28",
+        "recordDate": null,
+        "paymentDate": "2026-12-28",
+        "amountPerShare": 0.145,
+        "currency": "USD",
+        "eligibleShares": null,
+        "estimatedHoldingAmount": null,
+        "status": "paid",
+        "source": {
+          "provider": "Yahoo Finance dividend history",
+          "url": "https://finance.yahoo.com/quote/FISK/history/?filter=div"
+        },
+        "retrievedAt": "2026-12-31T02:27:40Z"
+      }
+    ]
   },
   "failed": [
-    "3917.HK",
+    "0MQA.L",
     "AGM.A",
     "AKO.B"
   ]
